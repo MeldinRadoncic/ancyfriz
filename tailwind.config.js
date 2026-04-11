@@ -6,15 +6,17 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'primary-blush': '#F7E4DC',       // Soft blush beige - main light background
-        'primary-charcoal': '#333333',   // Rich charcoal - dark text and navbar background
-        'accent-rose-gold': '#B78E74',   // Muted rose gold - CTA buttons and highlights
-        'neutral-pearl': '#FFFFFF',      // Pearl white - highlights and contrast
-        'accent-olive': '#A7A284',       // Olive green accent - subtle highlights
-        'neutral-gray': '#D9D7D2',       // Soft warm gray - alternate background
-        'neutral-beige': '#EDE5DA',      // Sandy beige - secondary light background
-        'button-yellow': '#FFD700',      // Bright yellow - button highlights
-        'button-black': '#000000',       // Black - button text
+        'primary-dark': '#0F1117',       // Deep navy - premium dark background
+        'primary-light': '#FFFFFF',      // Pure white - content background
+        'accent-gold': '#D4AF37',        // Luxurious gold - premium accents
+        'accent-emerald': '#2D5A3D',     // Deep emerald - sophisticated accent
+        'text-primary': '#1A1A1A',       // Nearly black text
+        'text-secondary': '#555555',     // Medium gray text
+        'text-light': '#F5F5F5',         // Light text on dark bg
+        'border-light': '#E5E5E5',       // Subtle borders
+        'bg-cream': '#FAFAFA',           // Warm off-white
+        'button-primary': '#D4AF37',     // Gold buttons
+        'button-dark': '#0F1117',        // Dark buttons
       },
       spacing: {
         '2': '0.5rem',
@@ -40,8 +42,9 @@ module.exports = {
         '5xl': '4rem',
       },
       fontFamily: {
-        sans: ['Montserrat', 'sans-serif'], // Modern and clean font
-        serif: ['Playfair Display', 'serif'], // Elegant serif for headers or special text
+        display: ['Cormorant Garamond', 'serif'], // Luxury display font - elegant, distinctive
+        sans: ['DM Sans', 'sans-serif'], // Modern, sophisticated body font
+        accent: ['Poppins', 'sans-serif'], // Clean, contemporary accent font
       },
       borderRadius: {
         'none': '0',
@@ -54,9 +57,17 @@ module.exports = {
         'full': '9999px',
       },
       boxShadow: {
-        'soft': '0 4px 6px rgba(0, 0, 0, 0.1)', // Soft shadow for modern effect
-        'medium': '0 6px 8px rgba(0, 0, 0, 0.15)', // Medium shadow for cards or CTAs
-        'large': '0 10px 15px rgba(0, 0, 0, 0.2)', // Larger shadow for emphasis
+        'xs': '0 2px 4px rgba(0, 0, 0, 0.05)',
+        'sm': '0 4px 8px rgba(0, 0, 0, 0.1)',
+        'md': '0 8px 16px rgba(0, 0, 0, 0.12)',
+        'lg': '0 12px 24px rgba(0, 0, 0, 0.15)',
+        'xl': '0 20px 40px rgba(0, 0, 0, 0.2)',
+        'gold-glow': '0 0 20px rgba(212, 175, 55, 0.3)',
+        'emerald-glow': '0 0 15px rgba(45, 90, 61, 0.2)',
+      },
+      backgroundImage: {
+        'gradient-luxury': 'linear-gradient(135deg, #0F1117 0%, #1A1A1A 100%)',
+        'gradient-gold': 'linear-gradient(135deg, #D4AF37 0%, #B8941F 100%)',
       },
     },
   },

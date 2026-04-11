@@ -5,92 +5,102 @@ import NavbarData from "../../../AppData/NavbarData";
 
 const Footer = () => {
   return (
-    <footer className='bg-primary-charcoal text-white py-8'>
-      <div className='container mx-auto flex flex-col lg:flex-row lg:justify-between text-center lg:text-left'>
-        {/* Visit Us Section */}
-        <div className='mb-6 lg:mb-0 flex flex-col'>
-          <h3 className='text-lg font-semibold mb-2 uppercase'>
-            Visit Us
-          </h3>
-          <p className='text-base'>
-            Paromlinska 33
-          </p>
-          <p className='text-base'>
-            Dolac Malta
-          </p>
-          <p className='text-base'>
-            Sarajevo
-          </p>
-          <p className='text-base'>
-            71000
-          </p>
-          <a
-            href='tel:+38762741146'
-            className='text-blue-400 hover:underline'>
-            +387 62 741-146
-          </a>
-          <a
-            href='mailto:ancyfriz005@gmail.com'
-            className='text-blue-400 hover:underline'>
-            ancyfriz005@gmail.com
-          </a>
-        </div>
-
-        {/* Working Hours Section */}
-        <div className='mb-6 lg:mb-0'>
-          <h3 className='text-lg font-semibold mb-2 uppercase'>
-            Working Hours
-          </h3>
-          <p>
-            Ponedljak - Subota: 9:00 -
-            18:00
-          </p>
-          <p>Nedelja: 10:00 - 14.00</p>
-          <p>Utorak: ZATVORENO</p>
-        </div>
-
-        {/* Pages Section */}
-        <div className='mb-6 lg:mb-0'>
-          <h3 className='text-lg font-semibold mb-2 uppercase'>
-            Pages
-          </h3>
-          <ul className='space-y-2'>
-            {NavbarData.map((page) => (
-              <li key={page.title}>
+    <footer className='bg-primary-dark text-text-light py-16 border-t border-accent-gold/30'>
+      <div className='container mx-auto px-6 sm:px-12 md:px-24'>
+        {/* Main Footer Content */}
+        <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12'>
+          {/* Brand Section */}
+          <div className='flex flex-col space-y-4'>
+            <h3 className='text-2xl font-serif text-accent-gold font-semibold'>
+              Ancy Friz
+            </h3>
+            <p className='text-text-light/70 font-light'>
+              Premium hair salon in Sarajevo, Bosnia and Herzegovina. Expert care and professional styling.
+            </p>
+            <div className='flex space-x-4'>
+              {SocialMediaData.map((social) => (
                 <a
-                  href={page.link}
-                  className='text-blue-400 hover:underline'>
-                  {page.title}
+                  key={social.id}
+                  href={social.link}
+                  title={social.title}
+                  target="_blank"
+                  rel="noreferrer"
+                  className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 text-2xl'
+                >
+                  {social.icon}
                 </a>
-              </li>
-            ))}
-          </ul>
+              ))}
+            </div>
+          </div>
+
+          {/* Visit Us Section */}
+          <div className='flex flex-col space-y-4'>
+            <h4 className='text-lg font-serif text-accent-gold font-semibold uppercase tracking-wide'>
+              Visit Us
+            </h4>
+            <div className='space-y-2 text-text-light/70'>
+              <p>Paromlinska 33</p>
+              <p>Dolac Malta</p>
+              <p>Sarajevo 71000</p>
+              <p>Bosnia and Herzegovina</p>
+            </div>
+            <a
+              href='tel:+38762741146'
+              className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium'>
+              +387 62 741-146
+            </a>
+            <a
+              href='mailto:ancyfriz005@gmail.com'
+              className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium break-all'>
+              ancyfriz005@gmail.com
+            </a>
+          </div>
+
+          {/* Working Hours Section */}
+          <div className='flex flex-col space-y-4'>
+            <h4 className='text-lg font-serif text-accent-gold font-semibold uppercase tracking-wide'>
+              Working Hours
+            </h4>
+            <div className='space-y-2 text-text-light/70'>
+              <p><span className='text-accent-gold'>Mon - Sat:</span> 9:00 - 18:00</p>
+              <p><span className='text-accent-gold'>Sunday:</span> 10:00 - 14:00</p>
+              <p><span className='text-accent-gold font-semibold'>Tuesday:</span> CLOSED</p>
+            </div>
+          </div>
+
+          {/* Quick Links */}
+          <div className='flex flex-col space-y-4'>
+            <h4 className='text-lg font-serif text-accent-gold font-semibold uppercase tracking-wide'>
+              Quick Links
+            </h4>
+            <ul className='space-y-2'>
+              {NavbarData.slice(0, 4).map((page) => (
+                <li key={page.title}>
+                  <a
+                    href={page.link}
+                    className='text-text-light/70 hover:text-accent-gold transition-colors duration-300'>
+                    {page.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
 
-        {/* Follow Us Section */}
-        <div>
-          <h3 className='text-lg font-semibold mb-2 uppercase'>
-            Follow Us
-          </h3>
-          <div className='flex justify-center lg:justify-start space-x-4'>
-            <ul className='flex gap-2'>
-              {SocialMediaData.map(
-                (social) => (
-                  <li key={social.id}>
-                    <a
-                      href={social.link}
-                      title={
-                        social.title
-                      }
-                      target="_blank"
-                      rel="noreferrer"
-                      >
-                      {social.icon}
-                    </a>
-                  </li>
-                ),
-              )}
-            </ul>
+        {/* Divider */}
+        <div className='luxury-divider my-12'></div>
+
+        {/* Bottom Footer */}
+        <div className='flex flex-col md:flex-row items-center justify-between text-text-light/60 text-sm space-y-4 md:space-y-0'>
+          <p>&copy; {new Date().getFullYear()} Ancy Friz. All rights reserved.</p>
+          <a href='/privacy-policy' className='hover:text-accent-gold transition-colors duration-300'>
+            Privacy Policy
+          </a>
+          <div className='flex items-center space-x-2'>
+            <span>Powered by</span>
+            <a href='https://appwizardpro.com' target='_blank' rel='noreferrer' className='text-accent-gold hover:text-emerald-glow font-semibold transition-colors'>
+              App Wizard
+            </a>
           </div>
         </div>
       </div>

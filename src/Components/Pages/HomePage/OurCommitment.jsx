@@ -1,37 +1,40 @@
-
 import Section from "../../Section";
 import SecondaryTitle from "../../Titles/SecondaryTitle";
 import Button from '../../Button'
 
 const OurCommitment = () => {
   return (
-    <Section className='bg-ourcommitment relative flex flex-col justify-center text-center'>
+    <Section className='bg-ourcommitment relative flex flex-col justify-center text-center py-20'>
       <div className='max-w-screen-xl mx-auto px-6 lg:px-16 flex flex-col space-y-12'>
+
+        {/* Accent Indicator */}
+        <div className='inline-block mx-auto mb-4'>
+          <span className='text-accent-gold text-sm uppercase font-semibold tracking-widest'>Our Promise</span>
+        </div>
+
         <SecondaryTitle
-          title='Naša Posvećenost Kvaliteti'
+          title='Committed to Excellence'
           animation='fade-left'
-          className='text-neutral-gray'
+          className='text-text-light drop-shadow-lg'
         />
 
-        <div className='text-neutral-gray w-full lg:px-6 lg:w-3/4 mx-auto'>
-          <p className='paragraph drop-shadow-md'>
-          Predani smo pružanju izvanrednih usluga koje ističu vašu ljepotu, uz vrhunsku pažnju prema detaljima i zadovoljstvo klijenata kao naš prioritet.
+        <div className='luxury-divider mx-auto'></div>
 
+        <div className='text-text-light w-full lg:w-3/4 mx-auto'>
+          <p className='paragraph drop-shadow-md text-lg'>
+            We are dedicated to providing exceptional services that enhance your natural beauty, with meticulous attention to detail and your satisfaction as our priority. Every client deserves premium care.
           </p>
         </div>
-        
-    
-      <div className='mt-12 drop-shadow-md w-full md:w-1/2 mx-auto'>
-      <Button
-        title='Saznajte Više'
-        link='/onama'
-        className='w-full bg-button-yellow'
 
-      />
-
+        {/* CTA Button */}
+        <div className='mt-12 drop-shadow-lg w-full md:w-auto mx-auto flex justify-center'>
+          <Button
+            title='Learn More About Us'
+            link='/about'
+            className='btn-primary px-12 py-4 text-lg'
+          />
+        </div>
       </div>
-      </div>
-      
     </Section>
   );
 };

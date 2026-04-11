@@ -6,22 +6,29 @@ const Card = ({
   title,
   description,
   icon,
-  className='',
+  className = '',
 }) => {
   return (
-    <div className={`flex px-12 shadow-md flex-col space-y-8 py-6 justify-center items-center rounded-lg mt-8 ${className}`} data-aos='fade-up'>
-      <div className='flex justify-center border-4 border-accent-rose-gold py-4 px-4 rounded-full'>
-        {icon}
-        </div>
-   <div className='w-full'>
- 
-        <ThirdTitle title={title} className='text-center'/>
-   </div>
-     <div className='w-full text-center'>
+    <div className={`flex flex-col space-y-6 py-8 justify-center items-center
+      text-center rounded-lg transition-all duration-300
+      ${className}`} data-aos='fade-up'>
 
-        <p className="paragraph text-neutral-pearl">{description}</p>
-     </div>
+      {/* Icon Container */}
+      <div className='flex justify-center items-center w-20 h-20 rounded-lg
+        border-2 border-accent-gold/40 bg-accent-gold/5
+        group-hover:border-accent-gold group-hover:bg-accent-gold/10
+        transition-all duration-300'>
+        <span className='text-4xl'>{icon}</span>
       </div>
+
+      {/* Title */}
+      <ThirdTitle title={title} className='text-text-primary' />
+
+      {/* Description */}
+      <p className="paragraph text-text-secondary">
+        {description}
+      </p>
+    </div>
   );
 };
 

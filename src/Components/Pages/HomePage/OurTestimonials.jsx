@@ -7,50 +7,68 @@ import SecondaryTitle from '../../Titles/SecondaryTitle';
 import ThirdTitle from '../../Titles/ThirdTitle';
 import RatingStars from '../../RatingStarts';
 
-
-
-
 const OurTestimonials = () => {
   // Slick carousel settings
   const settings = {
-    infinite: true,  // Loop the slides
-    speed: 500,      // Transition speed in ms
-    slidesToShow: 1, // Number of slides to show at once
-    slidesToScroll: 1, // Number of slides to scroll at once
-    autoplay: true,  // Auto-scroll the slides
-    autoplaySpeed: 3000,  // Time between auto-scrolling in ms
-    dots: true,      // Display navigation dots
-    arrows: false    // Hide next/prev arrows (optional)
+    infinite: true,
+    speed: 500,
+    slidesToShow: 1,
+    slidesToScroll: 1,
+    autoplay: true,
+    autoplaySpeed: 4000,
+    dots: true,
+    arrows: false,
+    customPaging: (i) => (
+      <div className='w-3 h-3 bg-accent-gold/50 rounded-full hover:bg-accent-gold transition-colors'></div>
+    ),
   };
 
   return (
-    <Section className="bg-primary-charcoal flex justify-center">
-        <div className='container '>
-            <div>
-                <SecondaryTitle
-                title='Sta drugi kazu o nama'
-                className='text-center text-neutral-gray'
-                />
-            </div>
-            <div className='px-6 sm:px-12 md:px-0  lg:px-24 lg:w-3/4 xlg:w-1/2 mx-auto'>
+    <Section className="bg-bg-cream py-20">
+      <div className='max-w-screen-xl mx-auto px-6 lg:px-16'>
 
-         
-      
-      <Slider {...settings}>
-        {OurTestimonialsData.map(testimonial => (
-          <div key={testimonial.id} className="text-center">
-            
-            <p className="paragraph text-neutral-gray">"{testimonial.description}"</p>
-            <ThirdTitle
-            title={testimonial.name}
-            className="text-accent-rose-gold"
-            />
-            <p className="text-neutral-gray">{testimonial.title}</p>
-            <RatingStars rating={testimonial.stars}/>
-          </div>
-        ))}
-      </Slider>
-      </div>
+        {/* Header */}
+        <div className='text-center mb-16'>
+          <span className='text-accent-gold text-sm uppercase font-semibold tracking-widest'>Client Reviews</span>
+          <SecondaryTitle
+            title='What Our Clients Say'
+            className='text-text-primary'
+            animation='fade-up'
+          />
+          <div className='luxury-divider mx-auto'></div>
+        </div>
+
+        {/* Testimonials Slider */}
+        <div className='px-6 sm:px-12 md:px-0 lg:px-24 lg:w-3/4 xlg:w-2/3 mx-auto'>
+          <Slider {...settings}>
+            {OurTestimonialsData.map(testimonial => (
+              <div key={testimonial.id} className="text-center py-8">
+
+                {/* Quote Mark */}
+                <p className='text-6xl text-accent-gold/20 mb-4'>"</p>
+
+                {/* Testimonial Text */}
+                <p className="paragraph text-text-secondary text-lg mb-8 italic">
+                  "{testimonial.description}"
+                </p>
+
+                {/* Stars */}
+                <div className='mb-6 flex justify-center'>
+                  <RatingStars rating={testimonial.stars} />
+                </div>
+
+                {/* Client Name */}
+                <ThirdTitle
+                  title={testimonial.name}
+                  className="text-accent-gold font-serif"
+                />
+
+                {/* Client Title */}
+                <p className="text-text-secondary font-light mt-2">{testimonial.title}</p>
+              </div>
+            ))}
+          </Slider>
+        </div>
       </div>
     </Section>
   );
