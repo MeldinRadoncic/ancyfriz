@@ -2,9 +2,11 @@ import React from "react";
 
 const Layout = ({ children }) => {
   return (
-    // Here we can change the layout of the whole website by changing margin or padding.
-
-    <main className='flex flex-col overflow-hidden'>
+    // Main layout wrapper - responsive container for all pages
+    // Mobile: centered, compact padding
+    // Tablet: normal spacing
+    // Desktop: full width with optimal spacing
+    <main className='flex flex-col overflow-hidden w-full h-full'>
       {children}
     </main>
   );

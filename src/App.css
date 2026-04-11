@@ -5,6 +5,9 @@
 /* Import global typography configuration */
 @import './styles/typography.css';
 
+/* Import mobile layout system for responsive centering */
+@import './styles/mobile-layout.css';
+
 /* ==================== GLOBAL STYLES ==================== */
 
 :root {
