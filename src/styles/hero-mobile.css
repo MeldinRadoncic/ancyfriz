@@ -44,7 +44,7 @@
   /* Hero section title - mobile optimization */
   .hero-banner h1,
   section h1 {
-    font-size: 2.25rem !important; /* Mobile: 36px */
+    font-size: 3rem !important; /* Mobile: 48px */
     line-height: 1.3 !important;
     margin-bottom: 0.75rem !important;
     text-align: center;
@@ -64,7 +64,7 @@
   /* Small screens optimization */
   .hero-banner h1,
   section h1 {
-    font-size: 2.5rem !important; /* Small: 40px */
+    font-size: 3.5rem !important; /* Small: 56px */
     line-height: 1.3 !important;
     margin-bottom: 0.75rem !important;
   }
@@ -359,7 +359,7 @@
 @media (max-width: 374px) {
   .hero-banner h1,
   section h1 {
-    font-size: 2rem !important; /* 32px */
+    font-size: 2.5rem !important; /* 40px */
   }
 
   .hero-banner p,
@@ -377,7 +377,7 @@
 @media (min-width: 430px) and (max-width: 639px) {
   .hero-banner h1,
   section h1 {
-    font-size: 2.25rem !important; /* 36px */
+    font-size: 3rem !important; /* 48px */
   }
 
   .hero-banner p {
