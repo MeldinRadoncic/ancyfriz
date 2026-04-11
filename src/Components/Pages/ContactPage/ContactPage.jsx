@@ -50,7 +50,7 @@ const ContactPage = () => {
             ? "http://localhost:5000/api/send-email"
             : `${apiUrl}/api/send-email`;
 
-        const response = await axios.post(apiEndpoint, values);
+        await axios.post(apiEndpoint, values);
 
         setSuccess(true);
         

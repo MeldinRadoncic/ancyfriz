@@ -2,7 +2,6 @@ import React from "react";
 
 import Section from "../../Section";
 import SecondaryTitle from "../../Titles/SecondaryTitle";
-import Card from "../../Card";
 import OurServicesData from "../../../AppData/OurServicesData";
 
 const OurServices = () => {

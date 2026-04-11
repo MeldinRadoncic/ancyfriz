@@ -28,13 +28,13 @@ const Gallery = () => {
               <img
                 className='object-cover w-full h-64 lg:h-80 rounded-xl shadow-lg hover:shadow-lg-gold transition-all duration-300 cursor-pointer'
                 src='./images/landing/hair1.webp'
-                alt='Long Hair First Image'
+                alt='Long Hair'
               />
               {/* Image 5 */}
               <img
                 className='object-cover object-top w-full h-32 lg:h-48 rounded-xl shadow-lg hover:shadow-lg-gold transition-all duration-300 cursor-pointer'
                 src='./images/landing/men.jpg'
-                alt='Image of the Man'
+                alt='Man'
               />
             </div>
 
