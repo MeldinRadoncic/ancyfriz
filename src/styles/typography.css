@@ -1,0 +1,351 @@
+/**
+ * Global Typography CSS Variables
+ *
+ * This file defines all typography as CSS variables that can be used
+ * throughout the project. These variables are derived from
+ * typography.config.js
+ *
+ * All typography is controlled from this single source.
+ */
+
+:root {
+  /* ==================== FONT FAMILIES ==================== */
+  --font-display: 'Cormorant Garamond', serif;
+  --font-sans: 'DM Sans', sans-serif;
+  --font-accent: 'Poppins', sans-serif;
+
+  /* ==================== FONT WEIGHTS ==================== */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* ==================== LINE HEIGHTS ==================== */
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.6;
+  --line-height-loose: 1.8;
+  --line-height-extra: 2;
+
+  /* ==================== LETTER SPACING ==================== */
+  --letter-spacing-tight: -0.5px;
+  --letter-spacing-normal: 0px;
+  --letter-spacing-wide: 0.5px;
+  --letter-spacing-wider: 1px;
+  --letter-spacing-widest: 2px;
+
+  /* ==================== HEADING SIZES - MOBILE (DEFAULT) ==================== */
+  --h1-size: 2.5rem;      /* 40px */
+  --h2-size: 2rem;        /* 32px */
+  --h3-size: 1.5rem;      /* 24px */
+  --h4-size: 1.25rem;     /* 20px */
+  --h5-size: 1.125rem;    /* 18px */
+  --h6-size: 1rem;        /* 16px */
+
+  /* ==================== BODY TEXT SIZES - MOBILE (DEFAULT) ==================== */
+  --body-size: 1rem;              /* 16px */
+  --paragraph-size: 1rem;         /* 16px */
+  --small-text-size: 0.875rem;    /* 14px */
+  --smaller-text-size: 0.75rem;   /* 12px */
+  --button-text-size: 1.125rem;   /* 18px */
+  --link-text-size: 1rem;         /* 16px */
+
+  /* ==================== HEADING COMPOSITION - MOBILE ==================== */
+  --h1-font-family: var(--font-display);
+  --h1-font-weight: var(--font-weight-bold);
+  --h1-line-height: var(--line-height-tight);
+  --h1-letter-spacing: var(--letter-spacing-tight);
+
+  --h2-font-family: var(--font-display);
+  --h2-font-weight: var(--font-weight-semibold);
+  --h2-line-height: var(--line-height-tight);
+  --h2-letter-spacing: var(--letter-spacing-tight);
+
+  --h3-font-family: var(--font-display);
+  --h3-font-weight: var(--font-weight-semibold);
+  --h3-line-height: var(--line-height-tight);
+  --h3-letter-spacing: var(--letter-spacing-tight);
+
+  --h4-font-family: var(--font-display);
+  --h4-font-weight: var(--font-weight-semibold);
+  --h4-line-height: var(--line-height-tight);
+  --h4-letter-spacing: var(--letter-spacing-normal);
+
+  --h5-font-family: var(--font-display);
+  --h5-font-weight: var(--font-weight-semibold);
+  --h5-line-height: var(--line-height-normal);
+  --h5-letter-spacing: var(--letter-spacing-normal);
+
+  --h6-font-family: var(--font-display);
+  --h6-font-weight: var(--font-weight-semibold);
+  --h6-line-height: var(--line-height-normal);
+  --h6-letter-spacing: var(--letter-spacing-normal);
+
+  /* ==================== BODY TEXT COMPOSITION ==================== */
+  --body-font-family: var(--font-sans);
+  --body-font-weight: var(--font-weight-normal);
+  --body-line-height: var(--line-height-relaxed);
+
+  --paragraph-font-family: var(--font-sans);
+  --paragraph-font-weight: var(--font-weight-normal);
+  --paragraph-line-height: var(--line-height-loose);
+
+  /* ==================== BUTTON TEXT COMPOSITION ==================== */
+  --button-font-family: var(--font-accent);
+  --button-font-weight: var(--font-weight-bold);
+  --button-line-height: var(--line-height-normal);
+  --button-letter-spacing: var(--letter-spacing-normal);
+
+  /* ==================== LINK TEXT COMPOSITION ==================== */
+  --link-font-family: var(--font-sans);
+  --link-font-weight: var(--font-weight-normal);
+  --link-line-height: var(--line-height-normal);
+  --link-text-decoration: none;
+}
+
+/* ==================== SMALL BREAKPOINT (640px) ==================== */
+@media (min-width: 640px) {
+  :root {
+    --h1-size: 3rem;        /* 48px */
+    --h2-size: 2.25rem;     /* 36px */
+    --h3-size: 1.875rem;    /* 30px */
+    --h4-size: 1.375rem;    /* 22px */
+    --h5-size: 1.125rem;    /* 18px */
+    --h6-size: 1rem;        /* 16px */
+
+    --body-size: 1.0625rem;         /* 17px */
+    --paragraph-size: 1.0625rem;    /* 17px */
+  }
+}
+
+/* ==================== MEDIUM BREAKPOINT (768px) ==================== */
+@media (min-width: 768px) {
+  :root {
+    --h1-size: 3.5rem;      /* 56px */
+    --h2-size: 2.5rem;      /* 40px */
+    --h3-size: 2rem;        /* 32px */
+    --h4-size: 1.5rem;      /* 24px */
+    --h5-size: 1.25rem;     /* 20px */
+    --h6-size: 1.125rem;    /* 18px */
+
+    --body-size: 1.125rem;          /* 18px */
+    --paragraph-size: 1.125rem;     /* 18px */
+  }
+}
+
+/* ==================== LARGE BREAKPOINT (1024px) ==================== */
+@media (min-width: 1024px) {
+  :root {
+    --h1-size: 4rem;        /* 64px */
+    --h2-size: 2.8rem;      /* 45px */
+    --h3-size: 2.2rem;      /* 35px */
+    --h4-size: 1.8rem;      /* 29px */
+    --h5-size: 1.5rem;      /* 24px */
+    --h6-size: 1.25rem;     /* 20px */
+
+    --body-size: 1.1rem;            /* 18px */
+    --paragraph-size: 1.2rem;       /* 19px */
+  }
+}
+
+/* ==================== EXTRA LARGE BREAKPOINT (1280px) ==================== */
+@media (min-width: 1280px) {
+  :root {
+    --h1-size: 4.5rem;      /* 72px */
+    --h2-size: 3rem;        /* 48px */
+    --h3-size: 2.5rem;      /* 40px */
+    --h4-size: 2rem;        /* 32px */
+    --h5-size: 1.75rem;     /* 28px */
+    --h6-size: 1.5rem;      /* 24px */
+
+    --body-size: 1.125rem;          /* 18px */
+    --paragraph-size: 1.25rem;      /* 20px */
+  }
+}
+
+/* ==================== 2X LARGE BREAKPOINT (1536px) ==================== */
+@media (min-width: 1536px) {
+  :root {
+    --h1-size: 5rem;        /* 80px */
+    --h2-size: 3.5rem;      /* 56px */
+    --h3-size: 2.75rem;     /* 44px */
+    --h4-size: 2.25rem;     /* 36px */
+    --h5-size: 1.875rem;    /* 30px */
+    --h6-size: 1.625rem;    /* 26px */
+
+    --body-size: 1.1875rem;         /* 19px */
+    --paragraph-size: 1.3rem;       /* 21px */
+  }
+}
+
+/* ==================== HEADING STYLES ==================== */
+h1 {
+  font-family: var(--h1-font-family);
+  font-size: var(--h1-size);
+  font-weight: var(--h1-font-weight);
+  line-height: var(--h1-line-height);
+  letter-spacing: var(--h1-letter-spacing);
+  margin: 0;
+}
+
+h2 {
+  font-family: var(--h2-font-family);
+  font-size: var(--h2-size);
+  font-weight: var(--h2-font-weight);
+  line-height: var(--h2-line-height);
+  letter-spacing: var(--h2-letter-spacing);
+  margin: 0;
+}
+
+h3 {
+  font-family: var(--h3-font-family);
+  font-size: var(--h3-size);
+  font-weight: var(--h3-font-weight);
+  line-height: var(--h3-line-height);
+  letter-spacing: var(--h3-letter-spacing);
+  margin: 0;
+}
+
+h4 {
+  font-family: var(--h4-font-family);
+  font-size: var(--h4-size);
+  font-weight: var(--h4-font-weight);
+  line-height: var(--h4-line-height);
+  letter-spacing: var(--h4-letter-spacing);
+  margin: 0;
+}
+
+h5 {
+  font-family: var(--h5-font-family);
+  font-size: var(--h5-size);
+  font-weight: var(--h5-font-weight);
+  line-height: var(--h5-line-height);
+  letter-spacing: var(--h5-letter-spacing);
+  margin: 0;
+}
+
+h6 {
+  font-family: var(--h6-font-family);
+  font-size: var(--h6-size);
+  font-weight: var(--h6-font-weight);
+  line-height: var(--h6-line-height);
+  letter-spacing: var(--h6-letter-spacing);
+  margin: 0;
+}
+
+/* ==================== BODY TEXT STYLES ==================== */
+body {
+  font-family: var(--body-font-family);
+  font-size: var(--body-size);
+  font-weight: var(--body-font-weight);
+  line-height: var(--body-line-height);
+}
+
+p, .paragraph {
+  font-family: var(--paragraph-font-family);
+  font-size: var(--paragraph-size);
+  font-weight: var(--paragraph-font-weight);
+  line-height: var(--paragraph-line-height);
+  margin: 0;
+}
+
+.text-small {
+  font-size: var(--small-text-size);
+  line-height: var(--line-height-normal);
+}
+
+.text-smaller {
+  font-size: var(--smaller-text-size);
+  line-height: var(--line-height-tight);
+}
+
+/* ==================== LINK STYLES ==================== */
+a {
+  font-family: var(--link-font-family);
+  font-size: var(--link-text-size);
+  font-weight: var(--link-font-weight);
+  line-height: var(--link-line-height);
+  text-decoration: var(--link-text-decoration);
+}
+
+a.link-bold {
+  font-weight: var(--font-weight-semibold);
+}
+
+a.link-accent {
+  font-family: var(--font-accent);
+  font-weight: var(--font-weight-semibold);
+}
+
+/* ==================== BUTTON TEXT STYLES ==================== */
+button, .btn-primary, .btn-secondary, .btn-tertiary {
+  font-family: var(--button-font-family);
+  font-size: var(--button-text-size);
+  font-weight: var(--button-font-weight);
+  line-height: var(--button-line-height);
+  letter-spacing: var(--button-letter-spacing);
+}
+
+button.btn-small {
+  font-size: 1rem;  /* 16px */
+}
+
+/* ==================== RESPONSIVE TEXT CLASSES ==================== */
+.text-responsive-h1 {
+  font-family: var(--h1-font-family);
+  font-size: var(--h1-size);
+  font-weight: var(--h1-font-weight);
+  line-height: var(--h1-line-height);
+}
+
+.text-responsive-h2 {
+  font-family: var(--h2-font-family);
+  font-size: var(--h2-size);
+  font-weight: var(--h2-font-weight);
+  line-height: var(--h2-line-height);
+}
+
+.text-responsive-h3 {
+  font-family: var(--h3-font-family);
+  font-size: var(--h3-size);
+  font-weight: var(--h3-font-weight);
+  line-height: var(--h3-line-height);
+}
+
+.text-responsive-body {
+  font-family: var(--body-font-family);
+  font-size: var(--body-size);
+  font-weight: var(--body-font-weight);
+  line-height: var(--body-line-height);
+}
+
+.text-responsive-paragraph {
+  font-family: var(--paragraph-font-family);
+  font-size: var(--paragraph-size);
+  font-weight: var(--paragraph-font-weight);
+  line-height: var(--paragraph-line-height);
+}
+
+/* ==================== USAGE INSTRUCTIONS ==================== */
+/*
+ * HOW TO USE THIS FILE:
+ *
+ * 1. Change a heading size globally:
+ *    Modify --h1-size, --h2-size, etc. in the @media rules
+ *
+ * 2. Change paragraph size on large screens:
+ *    Modify --paragraph-size in @media (min-width: 1024px)
+ *
+ * 3. Change link size on mobile:
+ *    Modify --link-text-size in :root
+ *
+ * 4. Change button font weight:
+ *    Modify --button-font-weight in :root
+ *
+ * 5. Add a new text style:
+ *    Add new CSS variables and create a .text-* class
+ *
+ * All changes will automatically apply to the entire website!
+ */
