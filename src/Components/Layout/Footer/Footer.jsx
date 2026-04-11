@@ -91,12 +91,25 @@ const Footer = () => {
         <div className='luxury-divider my-12'></div>
 
         {/* Bottom Footer */}
-        <div className='flex flex-col md:flex-row items-center justify-between text-text-light/60 text-sm space-y-4 md:space-y-0'>
-          <p>&copy; {new Date().getFullYear()} Ancy Friz. All rights reserved.</p>
-          <a href='/privacy-policy' className='hover:text-accent-gold transition-colors duration-300'>
+        <div className='flex flex-col md:flex-row items-center justify-between text-text-light/60 text-sm space-y-6 md:space-y-0'>
+          <p className='hidden md:block'>&copy; {new Date().getFullYear()} Ancy Friz. All rights reserved.</p>
+          <a href='/privacy-policy' className='hidden md:block hover:text-accent-gold transition-colors duration-300'>
             Privacy Policy
           </a>
-          <div className='flex items-center space-x-2'>
+
+          {/* Mobile Footer - Centered */}
+          <div className='md:hidden flex flex-col items-center space-y-4 w-full'>
+            <p className='text-center'>&copy; {new Date().getFullYear()} Ancy Friz. All rights reserved.</p>
+            <div className='flex items-center space-x-2'>
+              <span>Powered by</span>
+              <a href='https://appwizardpro.com' target='_blank' rel='noreferrer' className='text-accent-gold hover:text-emerald-glow font-semibold transition-colors'>
+                App Wizard
+              </a>
+            </div>
+          </div>
+
+          {/* Desktop Footer */}
+          <div className='hidden md:flex items-center space-x-2'>
             <span>Powered by</span>
             <a href='https://appwizardpro.com' target='_blank' rel='noreferrer' className='text-accent-gold hover:text-emerald-glow font-semibold transition-colors'>
               App Wizard

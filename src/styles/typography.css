@@ -45,12 +45,12 @@
   --h6-size: 1rem;        /* 16px */
 
   /* ==================== BODY TEXT SIZES - MOBILE (DEFAULT) ==================== */
-  --body-size: 1rem;              /* 16px */
-  --paragraph-size: 1rem;         /* 16px */
-  --small-text-size: 0.875rem;    /* 14px */
-  --smaller-text-size: 0.75rem;   /* 12px */
+  --body-size: 1.125rem;          /* 18px */
+  --paragraph-size: 1.125rem;     /* 18px */
+  --small-text-size: 1rem;        /* 16px */
+  --smaller-text-size: 0.875rem;  /* 14px */
   --button-text-size: 1.125rem;   /* 18px */
-  --link-text-size: 1rem;         /* 16px */
+  --link-text-size: 1.125rem;     /* 18px */
 
   /* ==================== HEADING COMPOSITION - MOBILE ==================== */
   --h1-font-family: var(--font-display);

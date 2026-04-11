@@ -167,8 +167,8 @@
   /* Tight spacing for mobile to keep content above fold */
   section[class*="hero"],
   .hero-banner {
-    padding-top: 1.5rem !important;
-    padding-bottom: 2rem !important;
+    padding-top: 1rem !important;
+    padding-bottom: 1.5rem !important;
   }
 
   /* Content wrapper spacing */
@@ -180,13 +180,13 @@
   /* Reduce vertical spacing between elements */
   section h1 + div,
   .divider-gold {
-    margin-top: 0.5rem !important;
-    margin-bottom: 0.75rem !important;
+    margin-top: 0.25rem !important;
+    margin-bottom: 0.5rem !important;
   }
 
   section h1 + div + p {
-    margin-top: 0.75rem !important;
-    margin-bottom: 0.75rem !important;
+    margin-top: 0.5rem !important;
+    margin-bottom: 0.5rem !important;
   }
 }
 

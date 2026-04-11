@@ -16,8 +16,8 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-12 lg:px-16 fixed top-0 z-50 shadow-lg border-b border-accent-gold/20'>
-        <div className='flex items-center justify-between py-4'>
+      <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-12 lg:px-16 md:fixed md:top-0 z-50 shadow-lg border-b border-accent-gold/20'>
+        <div className='flex items-center justify-between py-2 md:py-4'>
           {/* Logo */}
           <a href='/' className='flex items-center space-x-2'>
             <img
@@ -81,8 +81,8 @@ const Navbar = () => {
         </div>
       </nav>
 
-      {/* Spacer for fixed navbar */}
-      <div className='h-20'></div>
+      {/* Spacer for fixed navbar - only on desktop */}
+      <div className='hidden md:block h-20'></div>
     </>
   );
 };
