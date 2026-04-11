@@ -5,6 +5,9 @@
 /* Import global typography configuration */
 @import './styles/typography.css';
 
+/* Import global spacing configuration */
+@import './styles/spacing.css';
+
 /* Import mobile layout system for responsive centering */
 @import './styles/mobile-layout.css';
 
@@ -327,6 +330,60 @@ footer {
 
   p {
     font-size: 1rem;
+  }
+}
+
+/* ==================== GLOBAL SPACING SYSTEM ==================== */
+
+/* Apply spacing variables to hero section */
+@media (max-width: 640px) {
+  .py-6 {
+    padding-top: var(--hero-padding-top-mobile) !important;
+    padding-bottom: var(--hero-padding-bottom-mobile) !important;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 768px) {
+  .sm\:py-12 {
+    padding-top: var(--hero-padding-top-small) !important;
+    padding-bottom: var(--hero-padding-bottom-small) !important;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1023px) {
+  .md\:py-20 {
+    padding-top: var(--hero-padding-top-medium) !important;
+    padding-bottom: var(--hero-padding-bottom-medium) !important;
+  }
+}
+
+@media (min-width: 1024px) {
+  .lg\:py-32 {
+    padding-top: var(--hero-padding-top-large) !important;
+    padding-bottom: var(--hero-padding-bottom-large) !important;
+  }
+}
+
+/* Apply spacing variables to element gaps */
+.space-y-4 {
+  --tw-space-y-reverse: 0;
+  margin-top: calc(var(--hero-spacing-mobile) * calc(1 - var(--tw-space-y-reverse)));
+  margin-bottom: calc(var(--hero-spacing-mobile) * var(--tw-space-y-reverse));
+}
+
+@media (min-width: 641px) {
+  .sm\:space-y-6 {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(var(--hero-spacing-small) * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(var(--hero-spacing-small) * var(--tw-space-y-reverse));
+  }
+}
+
+@media (min-width: 769px) {
+  .md\:space-y-8 {
+    --tw-space-y-reverse: 0;
+    margin-top: calc(var(--hero-spacing-medium) * calc(1 - var(--tw-space-y-reverse)));
+    margin-bottom: calc(var(--hero-spacing-medium) * var(--tw-space-y-reverse));
   }
 }
 

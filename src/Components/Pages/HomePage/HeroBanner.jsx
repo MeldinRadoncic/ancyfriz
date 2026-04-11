@@ -18,7 +18,7 @@ const HeroBanner = () => {
       {/* Animated Background Accent */}
       <div className='absolute top-0 right-0 w-96 h-96 bg-accent-gold/5 rounded-full blur-3xl -z-0'></div>
 
-      {/* Main Content */}
+      {/* Main Content - Uses spacing CSS variables from spacing.css */}
       <div className='relative z-10 w-full py-6 sm:py-12 md:py-20 lg:py-32'>
         <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mx-auto px-6 sm:px-12 md:px-16 lg:px-24'>
 
