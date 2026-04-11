@@ -334,56 +334,203 @@ footer {
 }
 
 /* ==================== GLOBAL SPACING SYSTEM ==================== */
+/* All spacing across the website uses CSS variables from spacing.css */
 
-/* Apply spacing variables to hero section */
-@media (max-width: 640px) {
-  .py-6 {
-    padding-top: var(--hero-padding-top-mobile) !important;
-    padding-bottom: var(--hero-padding-bottom-mobile) !important;
-  }
-}
-
-@media (min-width: 641px) and (max-width: 768px) {
-  .sm\:py-12 {
-    padding-top: var(--hero-padding-top-small) !important;
-    padding-bottom: var(--hero-padding-bottom-small) !important;
-  }
-}
-
-@media (min-width: 769px) and (max-width: 1023px) {
-  .md\:py-20 {
-    padding-top: var(--hero-padding-top-medium) !important;
-    padding-bottom: var(--hero-padding-bottom-medium) !important;
-  }
-}
-
-@media (min-width: 1024px) {
-  .lg\:py-32 {
-    padding-top: var(--hero-padding-top-large) !important;
-    padding-bottom: var(--hero-padding-bottom-large) !important;
-  }
-}
-
-/* Apply spacing variables to element gaps */
-.space-y-4 {
-  --tw-space-y-reverse: 0;
-  margin-top: calc(var(--hero-spacing-mobile) * calc(1 - var(--tw-space-y-reverse)));
-  margin-bottom: calc(var(--hero-spacing-mobile) * var(--tw-space-y-reverse));
+/* ==================== SECTION SPACING ==================== */
+section {
+  padding-left: var(--section-padding-x-mobile);
+  padding-right: var(--section-padding-x-mobile);
+  padding-top: var(--section-padding-y-mobile);
+  padding-bottom: var(--section-padding-y-mobile);
 }
 
 @media (min-width: 641px) {
-  .sm\:space-y-6 {
-    --tw-space-y-reverse: 0;
-    margin-top: calc(var(--hero-spacing-small) * calc(1 - var(--tw-space-y-reverse)));
-    margin-bottom: calc(var(--hero-spacing-small) * var(--tw-space-y-reverse));
+  section {
+    padding-left: var(--section-padding-x-small);
+    padding-right: var(--section-padding-x-small);
+    padding-top: var(--section-padding-y-small);
+    padding-bottom: var(--section-padding-y-small);
   }
 }
 
 @media (min-width: 769px) {
-  .md\:space-y-8 {
-    --tw-space-y-reverse: 0;
-    margin-top: calc(var(--hero-spacing-medium) * calc(1 - var(--tw-space-y-reverse)));
-    margin-bottom: calc(var(--hero-spacing-medium) * var(--tw-space-y-reverse));
+  section {
+    padding-left: var(--section-padding-x-medium);
+    padding-right: var(--section-padding-x-medium);
+    padding-top: var(--section-padding-y-medium);
+    padding-bottom: var(--section-padding-y-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  section {
+    padding-left: var(--section-padding-x-large);
+    padding-right: var(--section-padding-x-large);
+    padding-top: var(--section-padding-y-large);
+    padding-bottom: var(--section-padding-y-large);
+  }
+}
+
+@media (min-width: 1280px) {
+  section {
+    padding-left: var(--section-padding-x-xl);
+    padding-right: var(--section-padding-x-xl);
+    padding-top: var(--section-padding-y-xl);
+    padding-bottom: var(--section-padding-y-xl);
+  }
+}
+
+/* ==================== HEADING SPACING ==================== */
+h1, h2, h3, h4, h5, h6 {
+  margin-top: var(--heading-margin-top-mobile);
+  margin-bottom: var(--heading-margin-bottom-mobile);
+}
+
+@media (min-width: 641px) {
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: var(--heading-margin-top-small);
+    margin-bottom: var(--heading-margin-bottom-small);
+  }
+}
+
+@media (min-width: 769px) {
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: var(--heading-margin-top-medium);
+    margin-bottom: var(--heading-margin-bottom-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  h1, h2, h3, h4, h5, h6 {
+    margin-top: var(--heading-margin-top-large);
+    margin-bottom: var(--heading-margin-bottom-large);
+  }
+}
+
+/* ==================== PARAGRAPH SPACING ==================== */
+p {
+  margin-top: var(--paragraph-margin-top-mobile);
+  margin-bottom: var(--paragraph-margin-bottom-mobile);
+}
+
+@media (min-width: 641px) {
+  p {
+    margin-top: var(--paragraph-margin-top-small);
+    margin-bottom: var(--paragraph-margin-bottom-small);
+  }
+}
+
+@media (min-width: 769px) {
+  p {
+    margin-top: var(--paragraph-margin-top-medium);
+    margin-bottom: var(--paragraph-margin-bottom-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  p {
+    margin-top: var(--paragraph-margin-top-large);
+    margin-bottom: var(--paragraph-margin-bottom-large);
+  }
+}
+
+/* ==================== CARD SPACING ==================== */
+.card {
+  padding: var(--card-padding-mobile);
+  margin-bottom: var(--card-margin-bottom-mobile);
+}
+
+@media (min-width: 641px) {
+  .card {
+    padding: var(--card-padding-small);
+    margin-bottom: var(--card-margin-bottom-small);
+  }
+}
+
+@media (min-width: 769px) {
+  .card {
+    padding: var(--card-padding-medium);
+    margin-bottom: var(--card-margin-bottom-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  .card {
+    padding: var(--card-padding-large);
+    margin-bottom: var(--card-margin-bottom-large);
+  }
+}
+
+/* ==================== FOOTER SPACING ==================== */
+footer {
+  padding-top: var(--footer-padding-y-mobile);
+  padding-bottom: var(--footer-padding-y-mobile);
+}
+
+@media (min-width: 641px) {
+  footer {
+    padding-top: var(--footer-padding-y-small);
+    padding-bottom: var(--footer-padding-y-small);
+  }
+}
+
+@media (min-width: 769px) {
+  footer {
+    padding-top: var(--footer-padding-y-medium);
+    padding-bottom: var(--footer-padding-y-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  footer {
+    padding-top: var(--footer-padding-y-large);
+    padding-bottom: var(--footer-padding-y-large);
+  }
+}
+
+/* ==================== GRID AND FLEXBOX SPACING ==================== */
+.grid {
+  gap: var(--grid-gap-mobile);
+}
+
+@media (min-width: 641px) {
+  .grid {
+    gap: var(--grid-gap-small);
+  }
+}
+
+@media (min-width: 769px) {
+  .grid {
+    gap: var(--grid-gap-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    gap: var(--grid-gap-large);
+  }
+}
+
+/* Flexbox spacing */
+.flex {
+  gap: var(--flex-gap-mobile);
+}
+
+@media (min-width: 641px) {
+  .flex {
+    gap: var(--flex-gap-small);
+  }
+}
+
+@media (min-width: 769px) {
+  .flex {
+    gap: var(--flex-gap-medium);
+  }
+}
+
+@media (min-width: 1024px) {
+  .flex {
+    gap: var(--flex-gap-large);
   }
 }
 
