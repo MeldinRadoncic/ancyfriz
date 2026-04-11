@@ -17,21 +17,21 @@ const Navbar = () => {
   return (
     <>
       <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-12 lg:px-16 md:fixed md:top-0 z-50 shadow-lg border-b border-accent-gold/20'>
-        <div className='flex items-center justify-between py-2 md:py-4'>
+        <div className='flex items-center justify-between py-1.5 md:py-3'>
           {/* Logo */}
           <a href='/' className='flex items-center space-x-2'>
             <img
               src='/logo-dark.svg'
               alt='Ancy Friz Logo'
-              width={120}
-              height={40}
-              className='transition-transform duration-300 hover:scale-105'
+              width={100}
+              height={32}
+              className='md:w-[120px] md:h-[40px] w-[100px] h-[32px] transition-transform duration-300 hover:scale-105'
             />
           </a>
 
           {/* Hamburger Button for mobile screens */}
           <div
-            className='text-3xl text-accent-gold cursor-pointer md:hidden transition-colors hover:text-emerald-glow'
+            className='text-2xl text-accent-gold cursor-pointer md:hidden transition-colors hover:text-emerald-glow'
             onClick={toggleDrawer}>
             {isOpen ? "✕" : "☰"}
           </div>

@@ -6,7 +6,7 @@ import Button from "../../Button.jsx";
 const HeroBanner = () => {
   return (
     <Section
-      className='relative flex items-center justify-center min-h-screen bg-cover bg-center bg-no-repeat overflow-hidden'
+      className='relative flex flex-col justify-start min-h-screen bg-cover bg-center bg-no-repeat overflow-hidden md:items-center md:justify-center'
       style={{
         backgroundImage: `url('/images/landing/hero.png')`,
       }}>
@@ -19,34 +19,34 @@ const HeroBanner = () => {
       <div className='absolute top-0 right-0 w-96 h-96 bg-accent-gold/5 rounded-full blur-3xl -z-0'></div>
 
       {/* Main Content */}
-      <div className='relative z-10 w-full py-20 lg:py-32'>
+      <div className='relative z-10 w-full py-6 sm:py-12 md:py-20 lg:py-32'>
         <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mx-auto px-6 sm:px-12 md:px-16 lg:px-24'>
 
           {/* Left Side - Main Title & CTA */}
-          <div className='flex flex-col justify-center space-y-8 animate-slide-in-left'>
+          <div className='flex flex-col justify-start space-y-4 sm:space-y-6 md:space-y-8 animate-slide-in-left'>
             <div>
-              <h1 className='font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-text-light mb-4 leading-tight'>
+              <h1 className='font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-text-light mb-2 sm:mb-3 leading-tight'>
                 Discover Your
                 <span className='text-accent-gold'> Perfect Beauty</span>
               </h1>
               <div className='divider-gold'></div>
             </div>
 
-            <p className='text-lg sm:text-xl text-text-light/80 max-w-lg leading-relaxed font-light'>
+            <p className='text-base sm:text-lg lg:text-xl text-text-light/80 max-w-lg leading-relaxed font-light'>
               Welcome to Ancy Friz, your premier destination for professional hair styling and beauty treatments in the heart of Sarajevo.
             </p>
 
             {/* CTA Buttons */}
-            <div className='flex flex-col sm:flex-row gap-4 pt-4'>
+            <div className='flex flex-col sm:flex-row gap-3 sm:gap-4 pt-0 sm:pt-2'>
               <Button
                 title='Call Now'
                 link='tel:+38762741146'
-                className='btn-primary px-8 py-3 text-center'
+                className='btn-primary px-6 sm:px-8 py-2.5 sm:py-3 text-center text-sm sm:text-base'
               />
               <Button
                 title='Get in Touch'
                 link='/contact'
-                className='btn-secondary px-8 py-3 text-center'
+                className='btn-secondary px-6 sm:px-8 py-2.5 sm:py-3 text-center text-sm sm:text-base'
               />
             </div>
           </div>
@@ -73,8 +73,8 @@ const HeroBanner = () => {
           </div>
         </div>
 
-        {/* Scroll Indicator */}
-        <div className='absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center space-y-2 animate-bounce'>
+        {/* Scroll Indicator - Hidden on mobile */}
+        <div className='hidden md:flex absolute bottom-8 left-1/2 transform -translate-x-1/2 flex flex-col items-center space-y-2 animate-bounce'>
           <p className='text-text-light/50 text-sm uppercase tracking-widest'>Scroll</p>
           <svg className='w-6 h-6 text-accent-gold' fill='none' stroke='currentColor' viewBox='0 0 24 24'>
             <path strokeLinecap='round' strokeLinejoin='round' strokeWidth={2} d='M19 14l-7 7m0 0l-7-7m7 7V3' />
