@@ -8,6 +8,9 @@
 /* Import mobile layout system for responsive centering */
 @import './styles/mobile-layout.css';
 
+/* Import hero section mobile optimization */
+@import './styles/hero-mobile.css';
+
 /* ==================== GLOBAL STYLES ==================== */
 
 :root {
