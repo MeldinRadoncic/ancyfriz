@@ -33,27 +33,40 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* Visit Us Section */}
+          {/* Visit Us Section - With Contact Info */}
           <div className='flex flex-col space-y-4'>
             <h4 className='text-lg font-serif text-accent-gold font-semibold uppercase tracking-wide'>
               Visit Us
             </h4>
-            <div className='space-y-2 text-text-light/70'>
+            <div className='space-y-2 text-text-light/70 mb-4'>
               <p>Paromlinska 33</p>
               <p>Dolac Malta</p>
               <p>Sarajevo 71000</p>
               <p>Bosnia and Herzegovina</p>
             </div>
-            <a
-              href='tel:+38762741146'
-              className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium'>
-              +387 62 741-146
-            </a>
-            <a
-              href='mailto:ancyfriz005@gmail.com'
-              className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium break-all'>
-              ancyfriz005@gmail.com
-            </a>
+
+            {/* Contact Info - Phone & Email */}
+            <div className='flex flex-col lg:flex-row gap-4 lg:gap-6 pt-4 border-t border-accent-gold/20'>
+              {/* Phone */}
+              <div className='flex flex-col flex-1'>
+                <p className='text-xs uppercase tracking-widest text-accent-gold/70 mb-1'>Phone</p>
+                <a
+                  href='tel:+38762741146'
+                  className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium text-sm'>
+                  +387 62 741-146
+                </a>
+              </div>
+
+              {/* Email */}
+              <div className='flex flex-col flex-1'>
+                <p className='text-xs uppercase tracking-widest text-accent-gold/70 mb-1'>Email</p>
+                <a
+                  href='mailto:ancyfriz005@gmail.com'
+                  className='text-accent-gold hover:text-emerald-glow transition-colors duration-300 font-medium text-sm break-all'>
+                  ancyfriz005@gmail.com
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* Working Hours Section */}
@@ -90,7 +103,7 @@ const Footer = () => {
         {/* Divider */}
         <div className='luxury-divider my-12'></div>
 
-        {/* Follow Us Section */}
+        {/* Follow Us Section - Social Media Icons */}
         <div className='flex flex-col items-center justify-center space-y-6 mb-12'>
           <h3 className='text-2xl font-serif text-accent-gold font-semibold uppercase tracking-wide'>
             Follow Us
@@ -108,32 +121,6 @@ const Footer = () => {
                 {social.icon}
               </a>
             ))}
-          </div>
-        </div>
-
-        {/* Contact Info Section - Phone & Email */}
-        <div className='flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-12 mb-12 px-4'>
-          {/* Phone */}
-          <div className='flex flex-col items-center lg:items-start'>
-            <p className='text-text-light/60 text-sm uppercase tracking-wide mb-2'>Phone</p>
-            <a
-              href='tel:+38762741146'
-              className='text-lg lg:text-xl font-medium text-accent-gold hover:text-emerald-glow transition-colors duration-300'>
-              +387 62 741-146
-            </a>
-          </div>
-
-          {/* Divider - Hidden on mobile */}
-          <div className='hidden lg:block w-px h-12 bg-accent-gold/30'></div>
-
-          {/* Email */}
-          <div className='flex flex-col items-center lg:items-start'>
-            <p className='text-text-light/60 text-sm uppercase tracking-wide mb-2'>Email</p>
-            <a
-              href='mailto:ancyfriz005@gmail.com'
-              className='text-lg lg:text-xl font-medium text-accent-gold hover:text-emerald-glow transition-colors duration-300 break-all'>
-              ancyfriz005@gmail.com
-            </a>
           </div>
         </div>
 
