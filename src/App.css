@@ -716,31 +716,74 @@ html {
 .slick-slider {
   width: 100%;
   margin: 0 auto;
+  display: block !important;
+}
+
+.slick-list {
+  display: block !important;
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.slick-track {
+  display: flex !important;
+  width: 100% !important;
 }
 
 .slick-slide {
   display: flex !important;
-  align-items: center;
-  justify-content: center;
+  align-items: stretch !important;
+  justify-content: center !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 300px !important;
 }
 
 .slick-slide > div {
-  width: 100%;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+.slick-slide.slick-active {
+  display: flex !important;
 }
 
 /* Mobile optimizations for Slick */
 @media (max-width: 767px) {
-  .slick-dots {
-    bottom: -40px !important;
+  .slick-slide {
+    min-height: 350px !important;
   }
 
-  .slick-slide {
-    min-height: auto;
+  .slick-dots {
+    bottom: -50px !important;
+    margin: 0 !important;
+  }
+
+  .slick-dots li button:before {
+    font-size: 10px !important;
   }
 }
 
 /* Medium device optimizations */
 @media (min-width: 768px) and (max-width: 1023px) {
+  .slick-slide {
+    min-height: 320px !important;
+  }
+
+  .slick-dots {
+    bottom: -45px !important;
+  }
+}
+
+/* Large device optimizations */
+@media (min-width: 1024px) {
+  .slick-slide {
+    min-height: 300px !important;
+  }
+
   .slick-dots {
     bottom: -40px !important;
   }

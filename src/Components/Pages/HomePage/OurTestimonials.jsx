@@ -39,16 +39,16 @@ const OurTestimonials = () => {
         </div>
 
         {/* Testimonials Slider */}
-        <div className='px-4 sm:px-6 md:px-12 lg:px-24 lg:w-3/4 mx-auto w-full'>
+        <div className='px-2 sm:px-6 md:px-12 lg:px-24 lg:w-3/4 mx-auto w-full overflow-visible'>
           <Slider {...settings}>
             {OurTestimonialsData.map(testimonial => (
-              <div key={testimonial.id} className="text-center py-8 px-4 sm:px-6 md:px-8 min-h-min">
+              <div key={testimonial.id} className="text-center py-12 px-4 sm:px-8 md:px-12 w-full h-auto">
 
                 {/* Quote Mark */}
                 <p className='text-6xl text-accent-gold/20 mb-4'>"</p>
 
                 {/* Testimonial Text */}
-                <p className="paragraph text-text-secondary text-base sm:text-lg mb-8 italic font-medium">
+                <p className="paragraph text-text-secondary text-base sm:text-lg md:text-lg mb-8 italic font-medium leading-relaxed">
                   "{testimonial.description}"
                 </p>
 
@@ -60,11 +60,11 @@ const OurTestimonials = () => {
                 {/* Client Name */}
                 <ThirdTitle
                   title={testimonial.name}
-                  className="text-accent-gold font-serif"
+                  className="text-accent-gold font-serif text-xl sm:text-2xl"
                 />
 
                 {/* Client Title */}
-                <p className="text-text-secondary font-light mt-2 text-sm sm:text-base">{testimonial.title}</p>
+                <p className="text-text-secondary font-light mt-2 text-sm sm:text-base md:text-base">{testimonial.title}</p>
               </div>
             ))}
           </Slider>
