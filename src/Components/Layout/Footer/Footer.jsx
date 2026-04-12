@@ -103,30 +103,6 @@ const Footer = () => {
         {/* Divider */}
         <div className='luxury-divider my-12'></div>
 
-        {/* Follow Us Section - Social Media Icons */}
-        <div className='flex flex-col items-center justify-center space-y-6 mb-12'>
-          <h3 className='text-2xl font-serif text-accent-gold font-semibold uppercase tracking-wide'>
-            Follow Us
-          </h3>
-          <div className='flex space-x-8 justify-center'>
-            {SocialMediaData.map((social) => (
-              <a
-                key={social.id}
-                href={social.link}
-                title={social.title}
-                target="_blank"
-                rel="noreferrer"
-                className='text-accent-gold hover:text-emerald-glow hover:scale-110 transition-all duration-300 text-4xl'
-              >
-                {social.icon}
-              </a>
-            ))}
-          </div>
-        </div>
-
-        {/* Divider */}
-        <div className='luxury-divider my-12'></div>
-
         {/* Bottom Footer */}
         <div className='flex flex-col md:flex-row items-center justify-between text-text-light/60 text-sm space-y-6 md:space-y-0'>
           <p className='hidden md:block'>&copy; {new Date().getFullYear()} Ancy Friz. All rights reserved.</p>
