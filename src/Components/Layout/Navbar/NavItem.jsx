@@ -29,7 +29,7 @@ function NavItem({
           : `${textColor} hover:text-accent-gold transition-colors duration-300 ${className}`
       }>
       {/* Container for the icon and label */}
-      <div className='flex items-center space-x-2'>
+      <div className='flex items-center gap-1.5'>
         {/* Renders the icon if available */}
         {icon}
         {/* The label text for the navigation item */}
