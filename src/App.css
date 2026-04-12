@@ -720,16 +720,18 @@ html {
 
 .slick-slide {
   padding: 0 !important;
+  height: auto !important;
 }
 
 .slick-slide > div {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  padding: 20px;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  align-items: center !important;
+  text-align: center !important;
+  padding: 20px !important;
+  min-height: 300px !important;
 }
 
 /* Ensure slide content is visible and centered */
@@ -769,13 +771,17 @@ html {
 
 /* Extra small mobile view (< 375px) */
 @media (max-width: 374px) {
+  .slick-slider {
+    min-height: 400px;
+  }
+
   .slick-slide > div {
-    padding: 12px;
-    min-height: auto;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    padding: 12px !important;
+    min-height: 400px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   .slick-dots {
@@ -786,13 +792,17 @@ html {
 
 /* Small mobile view (375px - 640px) */
 @media (min-width: 375px) and (max-width: 640px) {
+  .slick-slider {
+    min-height: 450px;
+  }
+
   .slick-slide > div {
-    padding: 16px;
-    min-height: auto;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    padding: 16px !important;
+    min-height: 450px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   .slick-dots {
@@ -803,13 +813,17 @@ html {
 
 /* Medium devices (641px - 1023px) */
 @media (min-width: 641px) and (max-width: 1023px) {
+  .slick-slider {
+    min-height: 420px;
+  }
+
   .slick-slide > div {
-    padding: 24px;
-    min-height: auto;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    padding: 24px !important;
+    min-height: 420px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   .slick-dots {
@@ -820,13 +834,17 @@ html {
 
 /* Large devices (1024px+) */
 @media (min-width: 1024px) {
+  .slick-slider {
+    min-height: 380px;
+  }
+
   .slick-slide > div {
-    padding: 32px;
-    min-height: auto;
-    height: auto;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
+    padding: 32px !important;
+    min-height: 380px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
   }
 
   .slick-dots {
