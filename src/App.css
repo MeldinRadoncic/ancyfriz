@@ -605,11 +605,18 @@ footer {
 .hero-section p,
 .hero-section .paragraph,
 .bg-ourcommitment p,
-.bg-ourcommitment .paragraph,
-.bg-ourproducts p,
-.bg-ourproducts .paragraph {
+.bg-ourcommitment .paragraph {
   color: var(--color-text-light) !important;
   font-weight: 500 !important;
+  font-size: 1rem !important;
+  line-height: 1.6 !important;
+}
+
+/* Paragraphs on bg-ourproducts - Dark text for better readability */
+.bg-ourproducts p,
+.bg-ourproducts .paragraph {
+  color: #1a1a1a !important;
+  font-weight: 600 !important;
   font-size: 1rem !important;
   line-height: 1.6 !important;
 }
