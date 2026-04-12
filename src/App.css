@@ -709,3 +709,39 @@ html {
 ::-webkit-scrollbar-thumb:hover {
   background: var(--color-accent-emerald);
 }
+
+/* ==================== SLICK CAROUSEL RESPONSIVE ==================== */
+
+/* Ensure Slick slider is visible on all devices */
+.slick-slider {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.slick-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+}
+
+.slick-slide > div {
+  width: 100%;
+}
+
+/* Mobile optimizations for Slick */
+@media (max-width: 767px) {
+  .slick-dots {
+    bottom: -40px !important;
+  }
+
+  .slick-slide {
+    min-height: auto;
+  }
+}
+
+/* Medium device optimizations */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .slick-dots {
+    bottom: -40px !important;
+  }
+}
