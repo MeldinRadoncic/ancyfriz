@@ -7,10 +7,10 @@ const RatingStars = ({ rating }) => {
 
     // Create an array of stars based on rating
     const stars = Array.from({ length: validRating }, (_, i) => (
-        <FaStar key={i} color="gold" size={16} className='w-4 h-4 sm:w-4 sm:h-4 md:w-5 md:h-5' />
+        <FaStar key={i} color="#D4AF37" size={24} className='w-6 h-6 sm:w-7 sm:h-7' />
     ));
 
-    return <div className='flex justify-center gap-1 sm:gap-1.5'>{stars}</div>;
+    return <div className='flex justify-center gap-2 sm:gap-2.5'>{stars}</div>;
 };
 
 export default RatingStars;
