@@ -162,29 +162,18 @@
 }
 
 /* ==================== HERO SPACING MOBILE ==================== */
+/* Hero padding is now controlled by HeroBanner.jsx inner wrapper */
+/* and App.css spacing system. This section focuses on element spacing. */
 
 @media (max-width: 767px) {
-  /* Tight spacing for mobile to keep content above fold */
-  section[class*="hero"],
-  .hero-banner {
-    padding-top: 1rem !important;
-    padding-bottom: 1.5rem !important;
-  }
-
-  /* Content wrapper spacing */
-  section > div[class*="relative"] {
-    padding: 0 !important;
-    margin: 0 !important;
-  }
-
   /* Reduce vertical spacing between elements */
-  section h1 + div,
-  .divider-gold {
+  .hero-section h1 + div,
+  .hero-section .divider-gold {
     margin-top: 0.25rem !important;
     margin-bottom: 0.5rem !important;
   }
 
-  section h1 + div + p {
+  .hero-section h1 + div + p {
     margin-top: 0.5rem !important;
     margin-bottom: 0.5rem !important;
   }

@@ -9,8 +9,9 @@
 /* ==================== MOBILE CENTERING - BASE ==================== */
 
 /* Mobile sections: center content vertically and horizontally */
+/* Padding is controlled by App.css spacing system via CSS variables */
 @media (max-width: 767px) {
-  section,
+  section:not(.hero-section),
   .mobile-centered-section {
     display: flex;
     flex-direction: column;
@@ -18,7 +19,6 @@
     align-items: center;
     text-align: center;
     min-height: auto;
-    padding: 2rem 1rem !important;
   }
 
   /* Ensure nested containers stay centered */
@@ -117,17 +117,9 @@
   }
 }
 
-/* ==================== MOBILE PADDING & SPACING ==================== */
+/* ==================== MOBILE SPACING ADJUSTMENTS ==================== */
 
 @media (max-width: 767px) {
-  /* Optimize padding on mobile */
-  section {
-    padding-top: 1.5rem !important;
-    padding-bottom: 1.5rem !important;
-    padding-left: 1rem !important;
-    padding-right: 1rem !important;
-  }
-
   /* Reduce gap between elements on mobile */
   section > * {
     margin: 0.75rem auto;

@@ -337,7 +337,8 @@ footer {
 /* All spacing across the website uses CSS variables from spacing.css */
 
 /* ==================== SECTION SPACING ==================== */
-section {
+/* Apply global spacing variables to all sections EXCEPT hero */
+section:not(.hero-section) {
   padding-left: var(--section-padding-x-mobile);
   padding-right: var(--section-padding-x-mobile);
   padding-top: var(--section-padding-y-mobile);
@@ -345,7 +346,7 @@ section {
 }
 
 @media (min-width: 641px) {
-  section {
+  section:not(.hero-section) {
     padding-left: var(--section-padding-x-small);
     padding-right: var(--section-padding-x-small);
     padding-top: var(--section-padding-y-small);
@@ -354,7 +355,7 @@ section {
 }
 
 @media (min-width: 769px) {
-  section {
+  section:not(.hero-section) {
     padding-left: var(--section-padding-x-medium);
     padding-right: var(--section-padding-x-medium);
     padding-top: var(--section-padding-y-medium);
@@ -363,7 +364,7 @@ section {
 }
 
 @media (min-width: 1024px) {
-  section {
+  section:not(.hero-section) {
     padding-left: var(--section-padding-x-large);
     padding-right: var(--section-padding-x-large);
     padding-top: var(--section-padding-y-large);
@@ -372,7 +373,7 @@ section {
 }
 
 @media (min-width: 1280px) {
-  section {
+  section:not(.hero-section) {
     padding-left: var(--section-padding-x-xl);
     padding-right: var(--section-padding-x-xl);
     padding-top: var(--section-padding-y-xl);
