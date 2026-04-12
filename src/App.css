@@ -75,8 +75,9 @@ h4 {
 p {
   font-family: 'DM Sans', sans-serif;
   font-size: 1.1rem;
-  color: var(--color-text-secondary);
+  color: #2a2a2a;  /* Darker gray for better readability */
   line-height: 1.8;
+  font-weight: 400;
 }
 
 .paragraph {
@@ -585,14 +586,17 @@ footer {
   color: var(--color-text-primary) !important;
 }
 
-/* Paragraph and text content */
+/* Paragraph and text content - Dark color for excellent readability */
 .bg-bg-cream p,
 .bg-bg-cream .paragraph,
 .bg-white p,
 .bg-white .paragraph,
 .bg-bg-cream span,
 .bg-white span {
-  color: var(--color-text-secondary) !important;
+  color: #1a1a1a !important;  /* Very dark gray/black */
+  font-weight: 500 !important; /* Medium weight for better visibility */
+  font-size: 1.125rem !important; /* Increased from default */
+  line-height: 1.8 !important; /* Better line spacing */
 }
 
 /* Links on light backgrounds */
