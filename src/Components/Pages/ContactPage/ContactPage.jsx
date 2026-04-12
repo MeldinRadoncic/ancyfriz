@@ -89,18 +89,26 @@ const ContactPage = () => {
       />
       <Layout>
       {/* Social Media Section */}
-      <div className="flex justify-center space-x-4 py-4">
-        {SocialMediaData.map((social) => (
-          <a
-            key={social.id}
-            href={social.link}
-            target="_blank"
-            rel="noreferrer"
-            className=" text-primary-charcoal hover:text-accent-rose-gold transition-transform transform hover:scale-110"
-          >
-            {social.icon}
-          </a>
-        ))}
+      <div className="py-3 px-4">
+        <div className="flex flex-col items-center gap-4">
+          <h3 className='text-2xl font-bold text-text-primary mb-2'>Follow Us</h3>
+          <div className="flex justify-center items-center gap-6">
+            {SocialMediaData.map((social) => (
+              <a
+                key={social.id}
+                href={social.link}
+                target="_blank"
+                rel="noreferrer"
+                title={social.title}
+                className='text-text-primary hover:text-accent-gold transition-all duration-300 transform hover:scale-125 hover:-translate-y-1'
+              >
+                <span className='text-4xl'>
+                  {social.icon}
+                </span>
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
 
       {/* Contact Form Section */}
