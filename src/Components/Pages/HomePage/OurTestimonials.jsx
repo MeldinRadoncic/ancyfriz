@@ -45,20 +45,20 @@ const OurTestimonials = () => {
                 font-semibold
                 uppercase text-xs sm:text-sm
                 tracking-widest
-                mb-4 sm:mb-5
+                mb-2
               '>
                 {testimonial.title}
               </p>
 
               {/* Quote Mark */}
-              <p className='text-3xl sm:text-4xl text-accent-gold/20 mb-3 sm:mb-4'>&#8220;</p>
+              <p className='text-3xl sm:text-4xl text-accent-gold/20 mb-2'>&#8220;</p>
 
               {/* Testimonial Text */}
               <p className='
                 paragraph
                 text-text-secondary
                 text-sm sm:text-base md:text-base
-                mb-6 sm:mb-8
+                mb-4
                 italic font-medium leading-relaxed
                 flex-grow
               '>
@@ -66,7 +66,7 @@ const OurTestimonials = () => {
               </p>
 
               {/* Stars */}
-              <div className='mb-6 sm:mb-8'>
+              <div className='mb-3'>
                 <RatingStars rating={testimonial.stars} />
               </div>
 
