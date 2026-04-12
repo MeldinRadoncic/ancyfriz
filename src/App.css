@@ -76,13 +76,14 @@ p {
   font-family: 'DM Sans', sans-serif;
   font-size: 1rem;
   line-height: 1.6;
-  font-weight: 400;
+  font-weight: 500;
 }
 
 .paragraph {
   font-size: 1rem;
   word-wrap: break-word;
   color: var(--color-text-secondary);
+  font-weight: 500;
 }
 
 @media (min-width: 640px) {
@@ -589,9 +590,11 @@ footer {
 .bg-bg-cream p,
 .bg-bg-cream .paragraph,
 .bg-white p,
-.bg-white .paragraph {
+.bg-white .paragraph,
+.bg-primary-light p,
+.bg-primary-light .paragraph {
   color: #1a1a1a !important;  /* Very dark gray/black */
-  font-weight: 400 !important; /* Normal weight */
+  font-weight: 500 !important; /* Medium weight for better visibility */
   font-size: 1rem !important; /* Standard size */
   line-height: 1.6 !important; /* Standard line spacing */
 }
@@ -600,11 +603,22 @@ footer {
 .bg-primary-dark p,
 .bg-primary-dark .paragraph,
 .hero-section p,
-.hero-section .paragraph {
+.hero-section .paragraph,
+.bg-ourcommitment p,
+.bg-ourcommitment .paragraph,
+.bg-ourproducts p,
+.bg-ourproducts .paragraph {
   color: var(--color-text-light) !important;
-  font-weight: 400 !important;
+  font-weight: 500 !important;
   font-size: 1rem !important;
   line-height: 1.6 !important;
+}
+
+/* Ensure light text on gradient backgrounds */
+[class*="bg-gradient"] p,
+[class*="bg-gradient"] .paragraph {
+  color: var(--color-text-light) !important;
+  font-weight: 500 !important;
 }
 
 /* Links on light backgrounds */
@@ -620,8 +634,10 @@ footer {
 }
 
 .bg-bg-cream .card p,
-.bg-white .card p {
+.bg-white .card p,
+.bg-primary-light .card p {
   color: var(--color-text-secondary) !important;
+  font-weight: 500 !important;
 }
 
 /* ==================== UTILITY CLASSES ==================== */
