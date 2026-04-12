@@ -21,7 +21,7 @@ const OurCommitment = () => {
         <div className='luxury-divider mx-auto'></div>
 
         <div className='mx-auto w-full lg:w-3/4 lg:px-4 z-50'>
-          <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl text-neutral-gray text-center'>
+          <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl text-text-primary text-center'>
             We are dedicated to providing exceptional services that enhance your natural beauty, with meticulous attention to detail and your satisfaction as our priority. Every client deserves premium care.
           </p>
         </div>
