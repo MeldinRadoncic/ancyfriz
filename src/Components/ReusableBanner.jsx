@@ -3,14 +3,14 @@ import React from "react";
 import MainTitle from "./Titles/MainTitle"; 
 
 
-const ReusableBanner = ({title, description, className='text-accent-gold bg-primary-charcoal'}) => {
+const ReusableBanner = ({title, description, className='bg-primary-dark', titleColor='text-accent-gold'}) => {
     return (
         <div className={`flex flex-col items-center justify-center py-12 md:py:16 lg:py-24 text-center ${className}`}>
             <MainTitle
                 title={title}
-            className={className}
+            className={titleColor}
 />
-            <p className='paragraph text-accent-gold font-medium'>{description}</p>
+            <p className={`paragraph font-medium ${titleColor === 'text-accent-gold' ? 'text-accent-gold' : 'text-text-primary'}`}>{description}</p>
         </div>
     );
 }
