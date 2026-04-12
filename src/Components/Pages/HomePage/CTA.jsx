@@ -34,7 +34,7 @@ const CTA = () => {
 
           {/* Description */}
           <div className='max-w-2xl mx-auto'>
-            <p className='paragraph text-text-light/80 text-lg'>
+            <p className='paragraph text-text-light/80 text-sm sm:text-base md:text-lg lg:text-xl'>
               Experience premium hair care and beauty treatments at Ancy Friz. Our expert team is ready to help you discover your best self. Contact us now and schedule your appointment!
             </p>
           </div>

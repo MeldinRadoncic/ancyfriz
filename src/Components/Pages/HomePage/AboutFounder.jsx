@@ -13,7 +13,7 @@ const AboutFounder = () => {
             title='Ja sam Anida'
             className='mb-4 text-2xl md:text-3xl font-semibold text-accent-rose-gold'
           />
-          <p className='paragraph mb-6 text-base md:text-lg'>
+          <p className='paragraph mb-6 text-sm sm:text-base md:text-lg lg:text-xl'>
           Vaša kosa u sigurnim rukama
           </p>
           <div className='mt-12 drop-shadow-md w-full lg:w-1/2 mx-auto md:mx-0'>

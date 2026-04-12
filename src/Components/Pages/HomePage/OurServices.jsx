@@ -15,7 +15,7 @@ const OurServices = () => {
           </div>
           <SecondaryTitle title='Premium Hair & Beauty Services' animation='fade-up' />
           <div className='luxury-divider mx-auto'></div>
-          <p className='paragraph max-w-2xl mx-auto mt-6'>
+          <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl max-w-2xl mx-auto mt-6'>
             Our dedicated team brings together professional expertise, cutting-edge techniques, and premium products to deliver exceptional results tailored to your unique style.
           </p>
         </div>
@@ -40,7 +40,7 @@ const OurServices = () => {
               <h3 className='font-serif text-xl font-semibold mb-3 text-text-primary'>
                 {service.title}
               </h3>
-              <p className='text-text-secondary leading-relaxed text-sm'>
+              <p className='text-text-secondary leading-relaxed text-sm sm:text-base md:text-base lg:text-base'>
                 {service.description}
               </p>
 

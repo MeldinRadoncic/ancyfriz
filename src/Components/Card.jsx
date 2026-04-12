@@ -25,7 +25,7 @@ const Card = ({
       <ThirdTitle title={title} className='text-text-primary' />
 
       {/* Description */}
-      <p className="paragraph text-text-secondary">
+      <p className="paragraph text-sm sm:text-base md:text-lg lg:text-xl text-text-secondary">
         {description}
       </p>
     </div>
