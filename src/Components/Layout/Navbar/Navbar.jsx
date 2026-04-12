@@ -16,7 +16,7 @@ const Navbar = () => {
 
   return (
     <>
-      <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-8 lg:px-10 md:fixed md:top-0 z-50 shadow-lg'>
+      <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-8 lg:px-10 md:fixed md:top-0 z-50'>
         <div className='max-w-7xl mx-auto flex items-center justify-between py-2 md:py-4'>
           {/* Logo */}
           <a href='/' className='flex items-center'>
@@ -55,7 +55,7 @@ const Navbar = () => {
         {/* Mobile Drawer */}
         <div
           id="mobile-drawer"
-          className={`fixed top-0 right-0 bg-primary-light shadow-xl transform transition-all duration-300 ease-in-out ${
+          className={`fixed top-0 right-0 bg-primary-light transform transition-all duration-300 ease-in-out ${
             isOpen
               ? "translate-x-0 min-h-screen z-50"
               : "translate-x-full"
