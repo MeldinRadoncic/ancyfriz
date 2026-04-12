@@ -17,7 +17,7 @@ const OurProducts = () => {
       />
       </div>
       <div className='mx-auto w-full lg:w-3/4 lg:px-4 z-50'>
-      <p className='paragraph text-neutral-gray text-center'>
+      <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl text-neutral-gray text-center'>
       Koristimo pažljivo odabrane, profesionalne proizvode renomiranih brendova kako bismo osigurali savršene rezultate za njegu i stiliziranje vaše kose.
 
       </p>
@@ -57,7 +57,7 @@ const OurProducts = () => {
                   title={product.title}
                   className='text-neutral-gray uppercase'
                 />
-                <p className='paragraph text-neutral-gray'>
+                <p className='paragraph text-sm sm:text-base md:text-base lg:text-base text-neutral-gray'>
                   {product.description}
                 </p>
               </div>

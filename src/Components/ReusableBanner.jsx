@@ -10,7 +10,7 @@ const ReusableBanner = ({title, description, className='bg-primary-dark', titleC
                 title={title}
             className={titleColor}
 />
-            <p className={`paragraph font-medium ${titleColor === 'text-accent-gold' ? 'text-accent-gold' : 'text-text-primary'}`}>{description}</p>
+            <p className={`paragraph text-sm sm:text-base md:text-lg lg:text-xl font-medium ${titleColor === 'text-accent-gold' ? 'text-accent-gold' : 'text-text-primary'}`}>{description}</p>
         </div>
     );
 }

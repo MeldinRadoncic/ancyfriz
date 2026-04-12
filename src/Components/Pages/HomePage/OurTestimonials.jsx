@@ -57,7 +57,7 @@ const OurTestimonials = () => {
               <p className='
                 paragraph
                 text-text-secondary
-                text-sm sm:text-base
+                text-sm sm:text-base md:text-base lg:text-base
                 mb-2
                 italic font-medium leading-snug
                 flex-grow
