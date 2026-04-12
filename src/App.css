@@ -712,79 +712,102 @@ html {
 
 /* ==================== SLICK CAROUSEL RESPONSIVE ==================== */
 
-/* Ensure Slick slider is visible on all devices */
+/* Minimal CSS - Let Slick handle layout */
 .slick-slider {
   width: 100%;
   margin: 0 auto;
-  display: block !important;
-}
-
-.slick-list {
-  display: block !important;
-  width: 100% !important;
-  margin: 0 !important;
-  padding: 0 !important;
-}
-
-.slick-track {
-  display: flex !important;
-  width: 100% !important;
 }
 
 .slick-slide {
-  display: flex !important;
-  align-items: stretch !important;
-  justify-content: center !important;
-  width: 100% !important;
-  height: auto !important;
-  min-height: 300px !important;
+  padding: 0 !important;
 }
 
 .slick-slide > div {
-  width: 100% !important;
-  display: flex !important;
-  flex-direction: column !important;
-  justify-content: center !important;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
 }
 
-.slick-slide.slick-active {
-  display: flex !important;
+/* Ensure slide content is visible and centered */
+.slick-slide p,
+.slick-slide h3,
+.slick-slide h4 {
+  width: 100%;
 }
 
-/* Mobile optimizations for Slick */
+/* Dots styling */
+.slick-dots {
+  position: relative;
+  bottom: auto;
+  margin-top: 20px;
+  display: flex !important;
+  justify-content: center;
+  gap: 10px;
+}
+
+.slick-dots li {
+  margin: 0;
+}
+
+.slick-dots li button {
+  width: 12px;
+  height: 12px;
+  padding: 0;
+  border-radius: 50%;
+  background: var(--color-accent-gold);
+  opacity: 0.3;
+  transition: opacity 0.3s;
+}
+
+.slick-dots li.slick-active button {
+  opacity: 1;
+}
+
+/* Mobile view */
 @media (max-width: 767px) {
-  .slick-slide {
-    min-height: 350px !important;
+  .slick-slide > div {
+    padding: 16px;
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   .slick-dots {
-    bottom: -50px !important;
-    margin: 0 !important;
-  }
-
-  .slick-dots li button:before {
-    font-size: 10px !important;
+    margin-top: 24px;
   }
 }
 
-/* Medium device optimizations */
+/* Medium devices */
 @media (min-width: 768px) and (max-width: 1023px) {
-  .slick-slide {
-    min-height: 320px !important;
+  .slick-slide > div {
+    padding: 24px;
+    min-height: 320px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   .slick-dots {
-    bottom: -45px !important;
+    margin-top: 24px;
   }
 }
 
-/* Large device optimizations */
+/* Large devices */
 @media (min-width: 1024px) {
-  .slick-slide {
-    min-height: 300px !important;
+  .slick-slide > div {
+    padding: 32px;
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
   }
 
   .slick-dots {
-    bottom: -40px !important;
+    margin-top: 24px;
   }
 }
