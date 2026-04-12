@@ -28,7 +28,7 @@ const OurTestimonials = () => {
               key={testimonial.id}
               className='
                 bg-white rounded-lg shadow-md
-                p-6 sm:p-8 md:p-10
+                p-5 sm:p-6 md:p-7
                 flex flex-col justify-between
                 hover:shadow-lg hover:shadow-accent-gold/20
                 transition-all duration-300
@@ -43,37 +43,37 @@ const OurTestimonials = () => {
               <p className='
                 text-accent-gold
                 font-semibold
-                uppercase text-xs sm:text-sm
+                uppercase text-xs
                 tracking-widest
-                mb-2
+                mb-1
               '>
                 {testimonial.title}
               </p>
 
               {/* Quote Mark */}
-              <p className='text-3xl sm:text-4xl text-accent-gold/20 mb-2'>&#8220;</p>
+              <p className='text-2xl sm:text-3xl text-accent-gold/20 mb-1 leading-none'>&#8220;</p>
 
               {/* Testimonial Text */}
               <p className='
                 paragraph
                 text-text-secondary
-                text-sm sm:text-base md:text-base
-                mb-4
-                italic font-medium leading-relaxed
+                text-sm sm:text-base
+                mb-2
+                italic font-medium leading-snug
                 flex-grow
               '>
                 "{testimonial.description}"
               </p>
 
               {/* Stars */}
-              <div className='mb-3'>
+              <div className='mb-2'>
                 <RatingStars rating={testimonial.stars} />
               </div>
 
               {/* Client Name - At Bottom */}
               <ThirdTitle
                 title={testimonial.name}
-                className='text-text-primary font-serif text-lg sm:text-xl md:text-lg lg:text-xl'
+                className='text-text-primary font-serif text-base sm:text-lg md:text-base lg:text-lg'
               />
             </div>
           ))}
