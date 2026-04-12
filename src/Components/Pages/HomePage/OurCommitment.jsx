@@ -5,7 +5,7 @@ import Button from '../../Button'
 const OurCommitment = () => {
   return (
     <Section className='bg-ourcommitment relative flex flex-col justify-center text-center py-20'>
-      <div className='max-w-screen-xl mx-auto px-6 lg:px-16 flex flex-col space-y-12'>
+      <div className='max-w-screen-xl mx-auto px-6 lg:px-16 flex flex-col space-y-12 relative z-10'>
 
         {/* Accent Indicator */}
         <div className='inline-block mx-auto mb-4'>
