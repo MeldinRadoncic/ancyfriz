@@ -767,26 +767,46 @@ html {
   opacity: 1;
 }
 
-/* Mobile view */
-@media (max-width: 767px) {
+/* Extra small mobile view (< 375px) */
+@media (max-width: 374px) {
+  .slick-slide > div {
+    padding: 12px;
+    min-height: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .slick-dots {
+    margin-top: 16px;
+    gap: 8px;
+  }
+}
+
+/* Small mobile view (375px - 640px) */
+@media (min-width: 375px) and (max-width: 640px) {
   .slick-slide > div {
     padding: 16px;
-    min-height: 300px;
+    min-height: auto;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
   }
 
   .slick-dots {
-    margin-top: 24px;
+    margin-top: 20px;
+    gap: 8px;
   }
 }
 
-/* Medium devices */
-@media (min-width: 768px) and (max-width: 1023px) {
+/* Medium devices (641px - 1023px) */
+@media (min-width: 641px) and (max-width: 1023px) {
   .slick-slide > div {
     padding: 24px;
-    min-height: 320px;
+    min-height: auto;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -794,20 +814,23 @@ html {
 
   .slick-dots {
     margin-top: 24px;
+    gap: 10px;
   }
 }
 
-/* Large devices */
+/* Large devices (1024px+) */
 @media (min-width: 1024px) {
   .slick-slide > div {
     padding: 32px;
-    min-height: 280px;
+    min-height: auto;
+    height: auto;
     display: flex;
     flex-direction: column;
     justify-content: center;
   }
 
   .slick-dots {
-    margin-top: 24px;
+    margin-top: 28px;
+    gap: 10px;
   }
 }
