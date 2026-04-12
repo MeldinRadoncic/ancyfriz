@@ -563,12 +563,13 @@ footer {
 /* ==================== LIGHT BACKGROUND TEXT COLORS ==================== */
 /* Ensure dark text on light/white backgrounds for readability */
 
+/* Default text color on light backgrounds */
 .bg-bg-cream,
-.bg-white,
-[className*="bg-light"] {
+.bg-white {
   color: var(--color-text-primary) !important;
 }
 
+/* All heading tags */
 .bg-bg-cream h1,
 .bg-bg-cream h2,
 .bg-bg-cream h3,
@@ -584,14 +585,31 @@ footer {
   color: var(--color-text-primary) !important;
 }
 
+/* Paragraph and text content */
 .bg-bg-cream p,
-.bg-white p {
+.bg-bg-cream .paragraph,
+.bg-white p,
+.bg-white .paragraph,
+.bg-bg-cream span,
+.bg-white span {
   color: var(--color-text-secondary) !important;
 }
 
+/* Links on light backgrounds */
 .bg-bg-cream a,
 .bg-white a {
   color: var(--color-accent-gold) !important;
+}
+
+/* Card text on light backgrounds */
+.bg-bg-cream .card,
+.bg-white .card {
+  color: var(--color-text-primary) !important;
+}
+
+.bg-bg-cream .card p,
+.bg-white .card p {
+  color: var(--color-text-secondary) !important;
 }
 
 /* ==================== UTILITY CLASSES ==================== */
