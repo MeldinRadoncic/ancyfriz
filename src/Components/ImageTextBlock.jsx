@@ -12,8 +12,8 @@ const ImageTextBlock = ({ imageSrc, altText, title, description, reverse = false
       />
       {/* Text Section */}
       <div className="flex flex-col justify-center w-full lg:w-1/2 xl:w-1/2">
-        <SecondaryTitle title={title} className="text-accent-rose-gold"  />
-        <p className="paragraph">{description}</p>
+        <SecondaryTitle title={title} className="text-text-primary"  />
+        <p className="paragraph text-text-primary font-medium">{description}</p>
       </div>
     </div>
   );
