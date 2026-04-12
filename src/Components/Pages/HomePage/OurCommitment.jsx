@@ -30,7 +30,7 @@ const OurCommitment = () => {
         <div className='mt-12 drop-shadow-lg w-full md:w-auto mx-auto flex justify-center'>
           <Button
             title='Learn More About Us'
-            link='/about'
+            link='/onama'
             className='btn-primary px-12 py-4 text-lg'
           />
         </div>
