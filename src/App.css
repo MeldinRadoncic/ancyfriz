@@ -592,7 +592,10 @@ footer {
 .bg-white p,
 .bg-white .paragraph,
 .bg-primary-light p,
-.bg-primary-light .paragraph {
+.bg-primary-light .paragraph,
+/* Default light background sections (like AboutFounder) */
+section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section) p,
+section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section) .paragraph {
   color: #1a1a1a !important;  /* Very dark gray/black */
   font-weight: 500 !important; /* Medium weight for better visibility */
   font-size: 1rem !important; /* Standard size */
