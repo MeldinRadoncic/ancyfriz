@@ -111,6 +111,32 @@ const Footer = () => {
           </div>
         </div>
 
+        {/* Contact Info Section - Phone & Email */}
+        <div className='flex flex-col lg:flex-row items-center justify-center gap-6 lg:gap-12 mb-12 px-4'>
+          {/* Phone */}
+          <div className='flex flex-col items-center lg:items-start'>
+            <p className='text-text-light/60 text-sm uppercase tracking-wide mb-2'>Phone</p>
+            <a
+              href='tel:+38762741146'
+              className='text-lg lg:text-xl font-medium text-accent-gold hover:text-emerald-glow transition-colors duration-300'>
+              +387 62 741-146
+            </a>
+          </div>
+
+          {/* Divider - Hidden on mobile */}
+          <div className='hidden lg:block w-px h-12 bg-accent-gold/30'></div>
+
+          {/* Email */}
+          <div className='flex flex-col items-center lg:items-start'>
+            <p className='text-text-light/60 text-sm uppercase tracking-wide mb-2'>Email</p>
+            <a
+              href='mailto:ancyfriz005@gmail.com'
+              className='text-lg lg:text-xl font-medium text-accent-gold hover:text-emerald-glow transition-colors duration-300 break-all'>
+              ancyfriz005@gmail.com
+            </a>
+          </div>
+        </div>
+
         {/* Divider */}
         <div className='luxury-divider my-12'></div>
 
