@@ -87,7 +87,7 @@ const Navbar = () => {
       </nav>
 
       {/* Spacer for fixed navbar - only on desktop (matches actual navbar height) */}
-      <div className='hidden md:block h-20'></div>
+      <div className='hidden md:block h-20 bg-primary-dark'></div>
     </>
   );
 };
