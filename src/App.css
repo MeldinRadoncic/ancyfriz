@@ -333,23 +333,6 @@ footer {
   }
 }
 
-/* ==================== HERO SECTION FULL HEIGHT ==================== */
-/* Hero section takes full screen height on all devices */
-.hero-section {
-  min-height: 100vh;
-  height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-/* On mobile, account for navbar in flow by using dynamic viewport height */
-@media (max-width: 768px) {
-  .hero-section {
-    min-height: 100dvh;
-    height: 100dvh;
-  }
-}
-
 /* ==================== GLOBAL SPACING SYSTEM ==================== */
 /* All spacing across the website uses CSS variables from spacing.css */
 
