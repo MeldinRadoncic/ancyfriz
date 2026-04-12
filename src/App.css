@@ -334,17 +334,27 @@ footer {
 }
 
 /* ==================== HERO SECTION STYLING ==================== */
-/* Hero section takes full screen height on mobile, centered vertically on desktop */
+/* Hero section takes full screen height on ALL devices */
 .hero-section {
-  min-height: 100vh;
+  min-height: 100vh !important;
+  height: auto !important;
+  display: flex !important;
+  flex-direction: column !important;
 }
 
+/* On mobile: content starts at top, no centering */
 @media (max-width: 768px) {
   .hero-section {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-start;
+    justify-content: flex-start !important;
+    align-items: stretch !important;
+  }
+}
+
+/* On desktop: center content */
+@media (min-width: 769px) {
+  .hero-section {
+    justify-content: center !important;
+    align-items: center !important;
   }
 }
 
