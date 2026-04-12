@@ -731,7 +731,8 @@ html {
   align-items: center !important;
   text-align: center !important;
   padding: 20px !important;
-  min-height: 300px !important;
+  min-height: auto !important;
+  height: auto !important;
 }
 
 /* Ensure slide content is visible and centered */
@@ -771,84 +772,56 @@ html {
 
 /* Extra small mobile view (< 375px) */
 @media (max-width: 374px) {
-  .slick-slider {
-    min-height: 400px;
-  }
-
   .slick-slide > div {
     padding: 12px !important;
-    min-height: 400px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
+    min-height: auto !important;
+    height: auto !important;
   }
 
   .slick-dots {
-    margin-top: 16px;
-    gap: 8px;
+    margin-top: 12px;
+    gap: 6px;
   }
 }
 
 /* Small mobile view (375px - 640px) */
 @media (min-width: 375px) and (max-width: 640px) {
-  .slick-slider {
-    min-height: 450px;
-  }
-
   .slick-slide > div {
-    padding: 16px !important;
-    min-height: 450px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
+    padding: 14px !important;
+    min-height: auto !important;
+    height: auto !important;
   }
 
   .slick-dots {
-    margin-top: 20px;
+    margin-top: 14px;
     gap: 8px;
   }
 }
 
 /* Medium devices (641px - 1023px) */
 @media (min-width: 641px) and (max-width: 1023px) {
-  .slick-slider {
-    min-height: 420px;
-  }
-
   .slick-slide > div {
-    padding: 24px !important;
-    min-height: 420px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
+    padding: 20px !important;
+    min-height: auto !important;
+    height: auto !important;
   }
 
   .slick-dots {
-    margin-top: 24px;
+    margin-top: 20px;
     gap: 10px;
   }
 }
 
 /* Large devices (1024px+) */
 @media (min-width: 1024px) {
-  .slick-slider {
-    min-height: 380px;
-  }
-
   .slick-slide > div {
-    padding: 32px !important;
-    min-height: 380px !important;
-    display: flex !important;
-    flex-direction: column !important;
-    justify-content: center !important;
-    align-items: center !important;
+    padding: 24px !important;
+    min-height: auto !important;
+    height: auto !important;
   }
 
   .slick-dots {
-    margin-top: 28px;
+    margin-top: 24px;
     gap: 10px;
   }
 }

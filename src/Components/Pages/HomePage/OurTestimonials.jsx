@@ -20,44 +20,7 @@ const OurTestimonials = () => {
     arrows: false,
     customPaging: (i) => (
       <div className='w-3 h-3 bg-accent-gold/50 rounded-full hover:bg-accent-gold transition-colors'></div>
-    ),
-    responsive: [
-      {
-        breakpoint: 1280,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        }
-      },
-      {
-        breakpoint: 1024,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        }
-      },
-      {
-        breakpoint: 768,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        }
-      },
-      {
-        breakpoint: 640,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        }
-      },
-      {
-        breakpoint: 480,
-        settings: {
-          slidesToShow: 1,
-          slidesToScroll: 1,
-        }
-      }
-    ]
+    )
   };
 
   return (
@@ -76,7 +39,7 @@ const OurTestimonials = () => {
         </div>
 
         {/* Testimonials Slider */}
-        <div className='px-2 sm:px-4 md:px-12 lg:px-24 lg:w-3/4 mx-auto w-full overflow-hidden'>
+        <div className='px-4 sm:px-6 md:px-8 lg:px-12 mx-auto w-full overflow-visible'>
           <Slider {...settings}>
             {OurTestimonialsData.map(testimonial => (
               <div key={testimonial.id} className="text-center py-8 sm:py-10 md:py-12 px-3 sm:px-6 md:px-10 w-full">
