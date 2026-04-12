@@ -39,8 +39,19 @@ const OurTestimonials = () => {
               data-aos-delay={index * 100}
             >
 
+              {/* Client Title - At Top */}
+              <p className='
+                text-accent-gold
+                font-semibold
+                uppercase text-xs sm:text-sm
+                tracking-widest
+                mb-4 sm:mb-5
+              '>
+                {testimonial.title}
+              </p>
+
               {/* Quote Mark */}
-              <p className='text-3xl sm:text-4xl text-accent-gold/20 mb-4'>&#8220;</p>
+              <p className='text-3xl sm:text-4xl text-accent-gold/20 mb-3 sm:mb-4'>&#8220;</p>
 
               {/* Testimonial Text */}
               <p className='
@@ -55,25 +66,15 @@ const OurTestimonials = () => {
               </p>
 
               {/* Stars */}
-              <div className='mb-4 sm:mb-6'>
+              <div className='mb-6 sm:mb-8'>
                 <RatingStars rating={testimonial.stars} />
               </div>
 
-              {/* Client Name */}
+              {/* Client Name - At Bottom */}
               <ThirdTitle
                 title={testimonial.name}
-                className='text-accent-gold font-serif text-lg sm:text-xl md:text-lg lg:text-xl'
+                className='text-text-primary font-serif text-lg sm:text-xl md:text-lg lg:text-xl'
               />
-
-              {/* Client Title */}
-              <p className='
-                text-text-secondary
-                font-light
-                mt-2 sm:mt-3
-                text-xs sm:text-sm
-              '>
-                {testimonial.title}
-              </p>
             </div>
           ))}
         </div>
