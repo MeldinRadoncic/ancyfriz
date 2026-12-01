@@ -27,12 +27,21 @@ const AboutFounder = () => {
       </div>
 
         </div>
-        <div className='mt-6 md:mt-0 md:w-1/2'>
-          <img
-            src='/images/landing/AnidaImamovic.webp'
-            alt='Anida Imamovic'
-            className='w-full h-auto rounded-lg shadow-lg'
-          />
+        <div className='mt-10 md:mt-0 md:w-1/2 w-full flex justify-center'>
+          <div className='relative w-full max-w-sm sm:max-w-md mx-auto'>
+            {/* Gold frame offset behind the portrait */}
+            <div className='absolute -inset-3 sm:-inset-4 border-2 border-accent-gold/40 rounded-2xl' aria-hidden='true'></div>
+
+            <img
+              src='/images/AnidaPage/anidaimamovicsalon.webp'
+              alt='Anida Imamović, vlasnica frizerskog salona AncyFriz u Sarajevu'
+              width={511}
+              height={880}
+              loading='lazy'
+              decoding='async'
+              className='relative z-10 w-full h-auto object-contain object-bottom'
+            />
+          </div>
         </div>
       </div>
     </Section>
