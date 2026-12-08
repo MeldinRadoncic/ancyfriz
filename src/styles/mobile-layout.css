@@ -61,15 +61,12 @@
     margin-right: auto;
   }
 
-  /* Center buttons on mobile */
   section button,
-  section .btn-primary,
-  section .btn-secondary,
-  section .btn-tertiary,
-  .mobile-centered-section button,
-  .mobile-centered-section .btn-primary,
-  .mobile-centered-section .btn-secondary,
-  .mobile-centered-section .btn-tertiary {
+section .btn-primary,
+section .btn-secondary,
+.mobile-centered-section button,
+.mobile-centered-section .btn-primary,
+.mobile-centered-section .btn-secondary {
     width: auto;
     margin-left: auto;
     margin-right: auto;
@@ -125,11 +122,9 @@
     margin: 0.75rem auto;
   }
 
-  /* Center container content */
   .container,
-  .max-w-screen-xl,
-  .max-w-screen-lg,
-  .max-w-screen-md {
+.max-w-screen-xl,
+.max-w-screen-lg {
     margin-left: auto !important;
     margin-right: auto !important;
     width: 100%;
@@ -165,10 +160,7 @@
 /* ==================== MOBILE FORM CENTERING ==================== */
 
 @media (max-width: 767px) {
-  /* Center form elements */
-  form,
-  .form-group,
-  .form-control {
+  form {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -222,41 +214,6 @@
   }
 }
 
-/* ==================== MOBILE UTILITY CLASSES ==================== */
-
-/* Force center on any element */
-.mobile-center {
-  @media (max-width: 767px) {
-    text-align: center;
-    margin-left: auto !important;
-    margin-right: auto !important;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-  }
-}
-
-/* Center text specifically */
-.mobile-center-text {
-  @media (max-width: 767px) {
-    text-align: center !important;
-  }
-}
-
-/* Full width centered container */
-.mobile-container-centered {
-  @media (max-width: 767px) {
-    width: 100%;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
-
 /* ==================== MOBILE LIST CENTERING ==================== */
 
 @media (max-width: 767px) {
@@ -277,24 +234,14 @@
 /* ==================== MOBILE HERO SECTION ==================== */
 
 @media (max-width: 767px) {
-  /* Hero banner centering */
-  .hero-banner,
   .hero,
-  [class*="hero"] {
+[class*="hero"] {
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     text-align: center;
     min-height: 50vh;
-  }
-
-  /* Hero content */
-  .hero-content,
-  .hero-text {
-    width: 100%;
-    text-align: center;
-    margin: 0 auto;
   }
 
   /* Hero buttons */
@@ -308,30 +255,11 @@
 /* ==================== MOBILE CARD CENTERING ==================== */
 
 @media (max-width: 767px) {
-  /* Center cards */
-  .card,
-  .card-item {
+  .card {
     margin: 1rem auto;
     text-align: center;
     width: 100%;
     max-width: 100%;
-  }
-
-  /* Card grid layout */
-  .card-grid,
-  .cards-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-  }
-
-  /* Card icon centered */
-  .card-icon {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin: 0 auto 1rem auto;
   }
 }
 
@@ -340,10 +268,6 @@
 @media (max-width: 767px) {
   /* Override text alignment on mobile */
   .text-left {
-    text-align: center !important;
-  }
-
-  .text-right {
     text-align: center !important;
   }
 
@@ -365,80 +289,21 @@
 /* ==================== MOBILE GALLERY ==================== */
 
 @media (max-width: 767px) {
-  /* Stack gallery images */
-  .gallery,
-  .gallery-grid {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-  }
-
-  .gallery-item,
-  .gallery img {
-    width: 100%;
-    max-width: 100%;
-    margin: 0.5rem auto;
-  }
 }
 
 /* ==================== MOBILE TESTIMONIALS ==================== */
 
 @media (max-width: 767px) {
-  /* Center testimonial content */
-  .testimonial,
-  .testimonial-item {
+  .testimonial {
     text-align: center;
     margin: 1rem auto;
     padding: 1rem;
-  }
-
-  .testimonial-text,
-  .testimonial-quote {
-    text-align: center;
-    margin: 0.5rem auto;
-  }
-
-  .testimonial-author {
-    text-align: center;
-    margin: 1rem auto 0 auto;
   }
 }
 
 /* ==================== MOBILE CTA SECTION ==================== */
 
 @media (max-width: 767px) {
-  /* Center CTA content */
-  .cta,
-  .cta-section {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 2rem 1rem;
-  }
-
-  .cta-title,
-  .cta-text,
-  .cta-description {
-    text-align: center;
-    margin: 1rem auto;
-  }
-
-  .cta-buttons {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    align-items: center;
-    width: 100%;
-  }
-
-  .cta-buttons button,
-  .cta-buttons a {
-    width: 100%;
-    max-width: 100%;
-  }
 }
 
 /* ==================== MOBILE FOOTER ==================== */
@@ -475,10 +340,6 @@
   .min-h-screen {
     min-height: auto;
   }
-
-  .min-h-full {
-    min-height: auto;
-  }
 }
 
 /* ==================== MOBILE RESPONSIVE FLEX ==================== */
@@ -503,15 +364,6 @@
 /* ==================== ENSURE CONTENT VISIBILITY ==================== */
 
 @media (max-width: 767px) {
-  /* Make sure nothing is hidden on mobile */
-  .hidden-mobile {
-    display: none !important;
-  }
-
-  /* Ensure content is visible */
-  .show-mobile {
-    display: block !important;
-  }
 
   /* Safe area padding */
   body {

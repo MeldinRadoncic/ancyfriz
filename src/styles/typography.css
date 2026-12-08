@@ -2,8 +2,7 @@
  * Global Typography CSS Variables
  *
  * This file defines all typography as CSS variables that can be used
- * throughout the project. These variables are derived from
- * typography.config.js
+ * throughout the project.
  *
  * All typography is controlled from this single source.
  */
@@ -251,16 +250,6 @@ p, .paragraph {
   margin: 0;
 }
 
-.text-small {
-  font-size: var(--small-text-size);
-  line-height: var(--line-height-normal);
-}
-
-.text-smaller {
-  font-size: var(--smaller-text-size);
-  line-height: var(--line-height-tight);
-}
-
 /* ==================== LINK STYLES ==================== */
 a {
   font-family: var(--link-font-family);
@@ -270,62 +259,14 @@ a {
   text-decoration: var(--link-text-decoration);
 }
 
-a.link-bold {
-  font-weight: var(--font-weight-semibold);
-}
-
-a.link-accent {
-  font-family: var(--font-accent);
-  font-weight: var(--font-weight-semibold);
-}
-
-/* ==================== BUTTON TEXT STYLES ==================== */
-button, .btn-primary, .btn-secondary, .btn-tertiary {
+button,
+.btn-primary,
+.btn-secondary {
   font-family: var(--button-font-family);
   font-size: var(--button-text-size);
   font-weight: var(--button-font-weight);
   line-height: var(--button-line-height);
   letter-spacing: var(--button-letter-spacing);
-}
-
-button.btn-small {
-  font-size: 1rem;  /* 16px */
-}
-
-/* ==================== RESPONSIVE TEXT CLASSES ==================== */
-.text-responsive-h1 {
-  font-family: var(--h1-font-family);
-  font-size: var(--h1-size);
-  font-weight: var(--h1-font-weight);
-  line-height: var(--h1-line-height);
-}
-
-.text-responsive-h2 {
-  font-family: var(--h2-font-family);
-  font-size: var(--h2-size);
-  font-weight: var(--h2-font-weight);
-  line-height: var(--h2-line-height);
-}
-
-.text-responsive-h3 {
-  font-family: var(--h3-font-family);
-  font-size: var(--h3-size);
-  font-weight: var(--h3-font-weight);
-  line-height: var(--h3-line-height);
-}
-
-.text-responsive-body {
-  font-family: var(--body-font-family);
-  font-size: var(--body-size);
-  font-weight: var(--body-font-weight);
-  line-height: var(--body-line-height);
-}
-
-.text-responsive-paragraph {
-  font-family: var(--paragraph-font-family);
-  font-size: var(--paragraph-size);
-  font-weight: var(--paragraph-font-weight);
-  line-height: var(--paragraph-line-height);
 }
 
 /* ==================== USAGE INSTRUCTIONS ==================== */

@@ -2,10 +2,10 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Import global typography configuration */
+/* Import global typography variables */
 @import './styles/typography.css';
 
-/* Import global spacing configuration */
+/* Import global spacing variables */
 @import './styles/spacing.css';
 
 /* Import mobile layout system for responsive centering */
@@ -151,15 +151,13 @@ a:hover {
   z-index: 1;
 }
 
-/* ==================== BUTTONS & INTERACTIONS ==================== */
-
-button, a.btn {
+button {
   transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
   position: relative;
   overflow: hidden;
 }
 
-button::before, a.btn::before {
+button::before {
   content: "";
   position: absolute;
   top: 0;
@@ -170,7 +168,7 @@ button::before, a.btn::before {
   transition: left 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-button:hover::before, a.btn:hover::before {
+button:hover::before {
   left: 100%;
 }
 
@@ -263,18 +261,6 @@ button:hover::before, a.btn:hover::before {
   }
 }
 
-@keyframes goldGlow {
-  0%, 100% {
-    box-shadow: 0 0 10px rgba(212, 175, 55, 0.2);
-  }
-  50% {
-    box-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
-  }
-}
-
-.animate-fade-in-up {
-  animation: fadeInUp 0.8s ease-out forwards;
-}
 
 .animate-slide-in-left {
   animation: slideInLeft 0.8s ease-out forwards;
@@ -282,15 +268,6 @@ button:hover::before, a.btn:hover::before {
 
 .animate-slide-in-right {
   animation: slideInRight 0.8s ease-out forwards;
-}
-
-/* ==================== GRADIENT DECORATIONS ==================== */
-
-.gradient-text {
-  background: linear-gradient(135deg, var(--color-accent-gold) 0%, var(--color-accent-emerald) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
 }
 
 .divider-gold {
@@ -648,29 +625,6 @@ section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([cl
 .bg-primary-light .card p {
   color: var(--color-text-secondary) !important;
   font-weight: 500 !important;
-}
-
-/* ==================== UTILITY CLASSES ==================== */
-
-.text-gold {
-  color: var(--color-accent-gold);
-}
-
-.text-emerald {
-  color: var(--color-accent-emerald);
-}
-
-.bg-dark {
-  background: var(--color-primary-dark);
-  color: var(--color-text-light);
-}
-
-.bg-light {
-  background: var(--color-primary-light);
-}
-
-.border-gold {
-  border-color: var(--color-accent-gold);
 }
 
 .shadow-lg-gold {
