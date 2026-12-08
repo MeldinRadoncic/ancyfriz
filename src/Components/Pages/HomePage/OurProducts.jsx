@@ -37,7 +37,7 @@ const OurProducts = () => {
                 animation='fade-up'>
                 <img
                   src={product.img}
-                  alt={product.title}
+                  alt={product.alt || product.title}
                   className='w-full h-64 object-cover'
                 />
                 {/* Hover Effect (Eye Icon) */}
