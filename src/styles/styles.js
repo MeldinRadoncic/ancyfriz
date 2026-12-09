@@ -134,6 +134,8 @@ export const size = {
   productLg: '380px',
   galleryRow: 'clamp(230px, 20vw, 300px)',
   stepLine: '28px',
+  drawer: '420px',
+  drawerInset: '88vw',
 };
 
 export const layout = {
@@ -144,6 +146,7 @@ export const layout = {
   servicesCols: '5fr 7fr',
   founderCols: '0.9fr 1.1fr',
   hoursCols: 'minmax(7.5rem, auto) auto',
+  navGap: 'clamp(1.25rem, 1rem + 1.2vw, 2.75rem)',
 };
 
 export const ratio = {
@@ -155,6 +158,9 @@ export const ratio = {
 
 export const zIndex = {
   raised: '2',
+  backdrop: '55',
+  drawer: '58',
+  nav: '60',
 };
 
 export const blur = {

@@ -27,7 +27,7 @@ html {
 .nav {
   position: fixed;
   inset: 0 0 auto 0;
-  z-index: 60;
+  z-index: var(--z-nav);
   height: var(--nav-h);
   background: var(--c-paper);
   color: var(--c-text);
@@ -51,7 +51,7 @@ html {
   gap: var(--space-2);
   height: 100%;
   width: 100%;
-  max-width: 1320px;
+  max-width: var(--layout-container);
   margin-inline: auto;
   padding-inline: var(--space-2);
 }
@@ -77,25 +77,26 @@ html {
 
 .nav__logo img {
   display: block;
-  width: 72px;
+  width: var(--size-logo);
   height: auto;
   transition: transform var(--d-base) var(--ease);
 }
 
 .nav__logo:hover img {
-  transform: scale(1.04);
+  transform: scale(var(--motion-zoom));
 }
 
 @media (min-width: 1024px) {
   .nav__logo img {
-    width: 96px;
+    width: var(--size-logo-lg);
   }
 }
 
 .nav__links {
   display: none;
+  flex-direction: row;
   align-items: center;
-  gap: clamp(1.25rem, 1rem + 1.2vw, 2.75rem);
+  gap: var(--layout-nav-gap);
   list-style: none;
   margin: 0;
   padding: 0;
@@ -113,9 +114,9 @@ html {
   display: inline-block;
   padding-block: var(--space-1);
   font-family: var(--f-body);
-  font-size: var(--fs-navLink);
-  font-weight: 500;
-  letter-spacing: 0.01em;
+  font-size: var(--fs-nav-link);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--tracking-subtle);
   color: var(--c-text);
   text-decoration: none;
 }
@@ -126,7 +127,7 @@ html {
   left: 0;
   right: 0;
   bottom: 0;
-  height: 2px;
+  height: var(--space-hairline);
   background: var(--c-goldText);
   transform: scaleX(0);
   transform-origin: right;
@@ -141,19 +142,37 @@ html {
 
 .nav__link[aria-current='page'] {
   color: var(--c-ink);
-  font-weight: 600;
+  font-weight: var(--fw-semibold);
 }
 
-.nav__actions .nav__cta {
+/* Header actions. Phone-only icon button below lg; the text call and booking buttons from lg up. */
+.nav__actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+}
+
+.nav__actions .btn-hp {
+  flex-shrink: 0;
+}
+
+.nav__actions .nav__call,
+.nav__actions .nav__book {
   display: none;
 }
 
+.nav__actions .nav__call-icon {
+  display: inline-flex;
+}
+
 @media (min-width: 1024px) {
-  .nav__actions .nav__cta {
+  .nav__actions .nav__call-icon {
+    display: none;
+  }
+
+  .nav__actions .nav__call,
+  .nav__actions .nav__book {
     display: inline-flex;
-    min-height: 52px;
-    padding: 0.875rem 1.75rem;
-    font-size: 1.0625rem;
   }
 }
 
@@ -161,8 +180,8 @@ html {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 48px;
-  height: 48px;
+  width: var(--size-icon-box);
+  height: var(--size-icon-box);
   border: 0;
   border-radius: var(--r-sm);
   background: transparent;
@@ -184,18 +203,18 @@ html {
 .nav__backdrop {
   position: fixed;
   inset: 0;
-  z-index: 55;
-  background: rgba(15, 17, 23, 0.4);
+  z-index: var(--z-backdrop);
+  background: var(--c-scrim);
 }
 
 .nav__drawer {
   position: fixed;
   top: 0;
   right: 0;
-  z-index: 58;
+  z-index: var(--z-drawer);
   display: flex;
   flex-direction: column;
-  width: min(88vw, 420px);
+  width: min(var(--size-drawer-inset), var(--size-drawer));
   height: 100dvh;
   padding: calc(var(--nav-h) + var(--space-3)) var(--space-4) var(--space-4);
   background: var(--c-paper);
@@ -216,12 +235,12 @@ html {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 56px;
+  min-height: var(--size-control-lg);
   padding-block: var(--space-1);
   border-bottom: var(--border-width) solid var(--c-border);
   font-family: var(--f-display);
-  font-size: var(--fs-drawerLink);
-  font-weight: 500;
+  font-size: var(--fs-drawer-link);
+  font-weight: var(--fw-medium);
   color: var(--c-ink);
   text-decoration: none;
 }
@@ -231,8 +250,15 @@ html {
 }
 
 .nav__drawer-foot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
   margin-top: auto;
   padding-top: var(--space-4);
+}
+
+.nav__drawer-foot .btn-hp {
+  width: 100%;
 }
 
 .nav-spacer {
@@ -1402,12 +1428,6 @@ html {
   border-top: var(--border-width) solid var(--c-border);
 }
 
-.nav__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--space-1);
-}
-
 /* ---------- List layout guard ----------
    The legacy stylesheet sets every ul and ol to a centred flex column.
    These classes set their own direction, so the lists lay out as designed. */
@@ -1418,11 +1438,6 @@ html {
 
 .hp-services__list {
   display: block;
-}
-
-.nav__links {
-  flex-direction: row;
-  align-items: center;
 }
 
 /* ---------- Footer (white) ---------- */

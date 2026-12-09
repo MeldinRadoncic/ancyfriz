@@ -1,7 +1,8 @@
 import React, { useEffect, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { FaBars, FaTimes } from 'react-icons/fa';
+import { FaBars, FaPhone, FaTimes } from 'react-icons/fa';
+import Button from '../../Sections/Button';
 import SiteText from '../../../AppData/SiteText';
 import ContactData from '../../../AppData/ContactData';
 import { motion as motionTokens } from '../../../styles/styles';
@@ -58,9 +59,15 @@ const Navbar = () => {
           </nav>
 
           <div className='nav__actions'>
-            <a className='btn-hp btn-hp--primary nav__cta' href={ContactData.contactPage}>
+            <Button variant='round' href={ContactData.phoneHref} ariaLabel={SiteText.cta.phoneAria} className='nav__call-icon'>
+              <FaPhone aria-hidden='true' />
+            </Button>
+            <Button variant='outline' href={ContactData.phoneHref} ariaLabel={SiteText.cta.phoneAria} className='nav__call'>
+              {SiteText.cta.call}
+            </Button>
+            <Button variant='primary' href={ContactData.contactPage} className='nav__book'>
               {SiteText.nav.book}
-            </a>
+            </Button>
             <button
               type='button'
               className='nav__toggle'
@@ -115,9 +122,12 @@ const Navbar = () => {
                 ))}
               </ul>
               <div className='nav__drawer-foot'>
-                <a className='btn-hp btn-hp--primary' href={ContactData.contactPage} onClick={closeMenu}>
+                <Button variant='outline' href={ContactData.phoneHref} ariaLabel={SiteText.cta.phoneAria} onClick={closeMenu}>
+                  {SiteText.cta.call}
+                </Button>
+                <Button variant='primary' href={ContactData.contactPage} onClick={closeMenu}>
                   {SiteText.nav.book}
-                </a>
+                </Button>
               </div>
             </motion.div>
           </>
