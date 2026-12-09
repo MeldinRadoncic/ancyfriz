@@ -10,8 +10,7 @@
 
 /* Mobile sections: center content vertically and horizontally */
 /* Padding is controlled by App.css spacing system via CSS variables */
-@media (max-width: 767px) {
-  section:not(.hero-section),
+@media (max-width: 767px) { section:not(.hero-section):not(:where(.hp-page *)),
   .mobile-centered-section {
     display: flex;
     flex-direction: column;
@@ -29,32 +28,14 @@
     flex-direction: column;
     justify-content: center;
     align-items: center;
-  }
-
-  /* Center all headings on mobile */
-  section h1,
-  section h2,
-  section h3,
-  section h4,
-  section h5,
-  section h6,
-  .mobile-centered-section h1,
-  .mobile-centered-section h2,
-  .mobile-centered-section h3,
-  .mobile-centered-section h4,
-  .mobile-centered-section h5,
-  .mobile-centered-section h6 {
+  } /* Center all headings on mobile */
+  section h1:not(:where(.hp-page *)), section h2:not(:where(.hp-page *)), section h3:not(:where(.hp-page *)), section h4:not(:where(.hp-page *)), section h5:not(:where(.hp-page *)), section h6:not(:where(.hp-page *)), .mobile-centered-section h1:not(:where(.hp-page *)), .mobile-centered-section h2:not(:where(.hp-page *)), .mobile-centered-section h3:not(:where(.hp-page *)), .mobile-centered-section h4:not(:where(.hp-page *)), .mobile-centered-section h5:not(:where(.hp-page *)), .mobile-centered-section h6:not(:where(.hp-page *)){
     text-align: center;
     width: 100%;
     margin-left: auto;
     margin-right: auto;
-  }
-
-  /* Center all paragraphs on mobile */
-  section p,
-  section .paragraph,
-  .mobile-centered-section p,
-  .mobile-centered-section .paragraph {
+  } /* Center all paragraphs on mobile */
+  section p:not(:where(.hp-page *)), section .paragraph:not(:where(.hp-page *)), .mobile-centered-section p:not(:where(.hp-page *)), .mobile-centered-section .paragraph:not(:where(.hp-page *)){
     text-align: center;
     width: 100%;
     margin-left: auto;
@@ -103,10 +84,8 @@ section .btn-secondary,
   .grid-cols-4,
   .grid-cols-5 {
     grid-template-columns: 1fr !important;
-  }
-
-  /* Center card content */
-  .card {
+  } /* Center card content */
+  .card:not(:where(.hp-page *)){
     margin-left: auto !important;
     margin-right: auto !important;
     width: 95%;
@@ -189,14 +168,10 @@ section .btn-secondary,
 
 /* ==================== MOBILE NAV CENTERING ==================== */
 
-@media (max-width: 767px) {
-  /* Center navigation items */
-  nav {
+@media (max-width: 767px) { /* Center navigation items */
+  nav:not(:where(.hp-page *)){
     text-align: center;
-  }
-
-  nav ul,
-  nav ol {
+  } nav ul:not(:where(.hp-page *)), nav ol:not(:where(.hp-page *)){
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -216,10 +191,8 @@ section .btn-secondary,
 
 /* ==================== MOBILE LIST CENTERING ==================== */
 
-@media (max-width: 767px) {
-  /* Center list items */
-  ul,
-  ol {
+@media (max-width: 767px) { /* Center list items */
+  ul:not(:where(.hp-page *)), ol:not(:where(.hp-page *)){
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -233,9 +206,7 @@ section .btn-secondary,
 
 /* ==================== MOBILE HERO SECTION ==================== */
 
-@media (max-width: 767px) {
-  .hero,
-[class*="hero"] {
+@media (max-width: 767px) { .hero:not(:where(.hp-page *)), [class*="hero"]:not(:where(.hp-page *)){
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -254,8 +225,7 @@ section .btn-secondary,
 
 /* ==================== MOBILE CARD CENTERING ==================== */
 
-@media (max-width: 767px) {
-  .card {
+@media (max-width: 767px) { .card:not(:where(.hp-page *)){
     margin: 1rem auto;
     text-align: center;
     width: 100%;
@@ -308,20 +278,15 @@ section .btn-secondary,
 
 /* ==================== MOBILE FOOTER ==================== */
 
-@media (max-width: 767px) {
-  /* Center footer content */
-  footer {
+@media (max-width: 767px) { /* Center footer content */
+  footer:not(:where(.hp-page *)){
     text-align: center;
   }
 
-  footer > div,
-  footer section {
+  footer > div, footer section:not(:where(.hp-page *)){
     text-align: center;
     margin: 1rem auto;
-  }
-
-  footer ul,
-  footer ol {
+  } footer ul:not(:where(.hp-page *)), footer ol:not(:where(.hp-page *)){
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -331,9 +296,8 @@ section .btn-secondary,
 
 /* ==================== MOBILE MIN HEIGHT ==================== */
 
-@media (max-width: 767px) {
-  /* Remove min-height requirements on mobile */
-  section {
+@media (max-width: 767px) { /* Remove min-height requirements on mobile */
+  section:not(:where(.hp-page *)){
     min-height: auto;
   }
 
@@ -374,10 +338,8 @@ section .btn-secondary,
 
 /* ==================== MOBILE TEXT OVERFLOW ==================== */
 
-@media (max-width: 767px) {
-  /* Prevent text overflow on mobile */
-  h1, h2, h3, h4, h5, h6,
-  p, span, a,
+@media (max-width: 767px) { /* Prevent text overflow on mobile */
+  h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)), p:not(:where(.hp-page *)), span, a,
   button, input, textarea {
     word-wrap: break-word;
     word-break: break-word;

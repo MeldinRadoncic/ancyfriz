@@ -45,56 +45,40 @@ body {
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-}
+} /* ==================== TYPOGRAPHY ==================== */
 
-/* ==================== TYPOGRAPHY ==================== */
-
-h1, h2, h3, h4, h5, h6 {
+h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)){
   font-family: 'Cormorant Garamond', serif;
   font-weight: 600;
   letter-spacing: -0.5px;
   line-height: 1.2;
-}
-
-h1 {
+} h1:not(:where(.hp-page *)){
   font-size: 3.5rem;
-}
-
-h2 {
+} h2:not(:where(.hp-page *)){
   font-size: 2.8rem;
-}
-
-h3 {
+} h3:not(:where(.hp-page *)){
   font-size: 2.2rem;
-}
-
-h4 {
+} h4:not(:where(.hp-page *)){
   font-size: 1.8rem;
-}
-
-p {
+} p:not(:where(.hp-page *)){
   font-family: 'DM Sans', sans-serif;
   font-size: 1rem;
   line-height: 1.6;
   font-weight: 500;
-}
-
-.paragraph {
+} .paragraph:not(:where(.hp-page *)){
   font-size: 1rem;
   word-wrap: break-word;
   color: var(--color-text-secondary);
   font-weight: 500;
 }
 
-@media (min-width: 640px) {
-  .paragraph {
+@media (min-width: 640px) { .paragraph:not(:where(.hp-page *)){
     font-size: 1.125rem;
     line-height: 1.8;
   }
 }
 
-@media (min-width: 1024px) {
-  .paragraph {
+@media (min-width: 1024px) { .paragraph:not(:where(.hp-page *)){
     font-size: 1.2rem;
     line-height: 1.6;
   }
@@ -201,11 +185,9 @@ button:hover::before {
   background: var(--color-accent-emerald);
   transform: translateY(-2px);
   box-shadow: 0 12px 24px rgba(45, 90, 61, 0.3);
-}
+} /* ==================== CARDS & CONTAINERS ==================== */
 
-/* ==================== CARDS & CONTAINERS ==================== */
-
-.card {
+.card:not(:where(.hp-page *)){
   background: var(--color-primary-light);
   border-radius: 8px;
   padding: 2rem;
@@ -275,17 +257,13 @@ button:hover::before {
   height: 3px;
   background: linear-gradient(90deg, var(--color-accent-gold) 0%, transparent 100%);
   margin: 1.5rem 0;
-}
+} /* ==================== LUXURY NAVBAR & FOOTER ==================== */
 
-/* ==================== LUXURY NAVBAR & FOOTER ==================== */
-
-nav {
+nav:not(:where(.hp-page *)){
   background: var(--color-primary-dark);
   color: var(--color-text-light);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-}
-
-footer {
+} footer:not(:where(.hp-page *)){
   background: var(--color-primary-dark);
   color: var(--color-text-light);
   border-top: 1px solid var(--color-accent-gold);
@@ -293,27 +271,18 @@ footer {
 
 /* ==================== RESPONSIVE TYPOGRAPHY ==================== */
 
-@media (max-width: 768px) {
-  h1 {
+@media (max-width: 768px) { h1:not(:where(.hp-page *)){
     font-size: 2.5rem;
-  }
-
-  h2 {
+  } h2:not(:where(.hp-page *)){
     font-size: 2rem;
-  }
-
-  h3 {
+  } h3:not(:where(.hp-page *)){
     font-size: 1.5rem;
-  }
-
-  p {
+  } p:not(:where(.hp-page *)){
     font-size: 1rem;
   }
-}
-
-/* ==================== HERO SECTION STYLING ==================== */
+} /* ==================== HERO SECTION STYLING ==================== */
 /* Hero section takes full screen height on ALL devices */
-.hero-section {
+.hero-section:not(:where(.hp-page *)){
   min-height: 100vh !important;
   height: auto !important;
   display: flex !important;
@@ -321,35 +290,30 @@ footer {
 }
 
 /* On mobile: content starts at top, no centering */
-@media (max-width: 768px) {
-  .hero-section {
+@media (max-width: 768px) { .hero-section:not(:where(.hp-page *)){
     justify-content: flex-start !important;
     align-items: stretch !important;
   }
 }
 
 /* On desktop: center content */
-@media (min-width: 769px) {
-  .hero-section {
+@media (min-width: 769px) { .hero-section:not(:where(.hp-page *)){
     justify-content: center !important;
     align-items: center !important;
   }
-}
-
-/* ==================== GLOBAL SPACING SYSTEM ==================== */
+} /* ==================== GLOBAL SPACING SYSTEM ==================== */
 /* All spacing across the website uses CSS variables from spacing.css */
 
 /* ==================== SECTION SPACING ==================== */
 /* Apply global spacing variables to all sections EXCEPT hero */
-section:not(.hero-section) {
+section:not(.hero-section):not(:where(.hp-page *)){
   padding-left: var(--section-padding-x-mobile);
   padding-right: var(--section-padding-x-mobile);
   padding-top: var(--section-padding-y-mobile);
   padding-bottom: var(--section-padding-y-mobile);
 }
 
-@media (min-width: 641px) {
-  section:not(.hero-section) {
+@media (min-width: 641px) { section:not(.hero-section):not(:where(.hp-page *)){
     padding-left: var(--section-padding-x-small);
     padding-right: var(--section-padding-x-small);
     padding-top: var(--section-padding-y-small);
@@ -357,8 +321,7 @@ section:not(.hero-section) {
   }
 }
 
-@media (min-width: 769px) {
-  section:not(.hero-section) {
+@media (min-width: 769px) { section:not(.hero-section):not(:where(.hp-page *)){
     padding-left: var(--section-padding-x-medium);
     padding-right: var(--section-padding-x-medium);
     padding-top: var(--section-padding-y-medium);
@@ -366,8 +329,7 @@ section:not(.hero-section) {
   }
 }
 
-@media (min-width: 1024px) {
-  section:not(.hero-section) {
+@media (min-width: 1024px) { section:not(.hero-section):not(:where(.hp-page *)){
     padding-left: var(--section-padding-x-large);
     padding-right: var(--section-padding-x-large);
     padding-top: var(--section-padding-y-large);
@@ -375,118 +337,97 @@ section:not(.hero-section) {
   }
 }
 
-@media (min-width: 1280px) {
-  section:not(.hero-section) {
+@media (min-width: 1280px) { section:not(.hero-section):not(:where(.hp-page *)){
     padding-left: var(--section-padding-x-xl);
     padding-right: var(--section-padding-x-xl);
     padding-top: var(--section-padding-y-xl);
     padding-bottom: var(--section-padding-y-xl);
   }
-}
-
-/* ==================== HEADING SPACING ==================== */
-h1, h2, h3, h4, h5, h6 {
+} /* ==================== HEADING SPACING ==================== */
+h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)){
   margin-top: var(--heading-margin-top-mobile);
   margin-bottom: var(--heading-margin-bottom-mobile);
 }
 
-@media (min-width: 641px) {
-  h1, h2, h3, h4, h5, h6 {
+@media (min-width: 641px) { h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)){
     margin-top: var(--heading-margin-top-small);
     margin-bottom: var(--heading-margin-bottom-small);
   }
 }
 
-@media (min-width: 769px) {
-  h1, h2, h3, h4, h5, h6 {
+@media (min-width: 769px) { h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)){
     margin-top: var(--heading-margin-top-medium);
     margin-bottom: var(--heading-margin-bottom-medium);
   }
 }
 
-@media (min-width: 1024px) {
-  h1, h2, h3, h4, h5, h6 {
+@media (min-width: 1024px) { h1:not(:where(.hp-page *)), h2:not(:where(.hp-page *)), h3:not(:where(.hp-page *)), h4:not(:where(.hp-page *)), h5:not(:where(.hp-page *)), h6:not(:where(.hp-page *)){
     margin-top: var(--heading-margin-top-large);
     margin-bottom: var(--heading-margin-bottom-large);
   }
-}
-
-/* ==================== PARAGRAPH SPACING ==================== */
-p {
+} /* ==================== PARAGRAPH SPACING ==================== */
+p:not(:where(.hp-page *)){
   margin-top: var(--paragraph-margin-top-mobile);
   margin-bottom: var(--paragraph-margin-bottom-mobile);
 }
 
-@media (min-width: 641px) {
-  p {
+@media (min-width: 641px) { p:not(:where(.hp-page *)){
     margin-top: var(--paragraph-margin-top-small);
     margin-bottom: var(--paragraph-margin-bottom-small);
   }
 }
 
-@media (min-width: 769px) {
-  p {
+@media (min-width: 769px) { p:not(:where(.hp-page *)){
     margin-top: var(--paragraph-margin-top-medium);
     margin-bottom: var(--paragraph-margin-bottom-medium);
   }
 }
 
-@media (min-width: 1024px) {
-  p {
+@media (min-width: 1024px) { p:not(:where(.hp-page *)){
     margin-top: var(--paragraph-margin-top-large);
     margin-bottom: var(--paragraph-margin-bottom-large);
   }
-}
-
-/* ==================== CARD SPACING ==================== */
-.card {
+} /* ==================== CARD SPACING ==================== */
+.card:not(:where(.hp-page *)){
   padding: var(--card-padding-mobile);
   margin-bottom: var(--card-margin-bottom-mobile);
 }
 
-@media (min-width: 641px) {
-  .card {
+@media (min-width: 641px) { .card:not(:where(.hp-page *)){
     padding: var(--card-padding-small);
     margin-bottom: var(--card-margin-bottom-small);
   }
 }
 
-@media (min-width: 769px) {
-  .card {
+@media (min-width: 769px) { .card:not(:where(.hp-page *)){
     padding: var(--card-padding-medium);
     margin-bottom: var(--card-margin-bottom-medium);
   }
 }
 
-@media (min-width: 1024px) {
-  .card {
+@media (min-width: 1024px) { .card:not(:where(.hp-page *)){
     padding: var(--card-padding-large);
     margin-bottom: var(--card-margin-bottom-large);
   }
-}
-
-/* ==================== FOOTER SPACING ==================== */
-footer {
+} /* ==================== FOOTER SPACING ==================== */
+footer:not(:where(.hp-page *)){
   padding-top: var(--footer-padding-y-mobile);
   padding-bottom: var(--footer-padding-y-mobile);
 }
 
-@media (min-width: 641px) {
-  footer {
+@media (min-width: 641px) { footer:not(:where(.hp-page *)){
     padding-top: var(--footer-padding-y-small);
     padding-bottom: var(--footer-padding-y-small);
   }
 }
 
-@media (min-width: 769px) {
-  footer {
+@media (min-width: 769px) { footer:not(:where(.hp-page *)){
     padding-top: var(--footer-padding-y-medium);
     padding-bottom: var(--footer-padding-y-medium);
   }
 }
 
-@media (min-width: 1024px) {
-  footer {
+@media (min-width: 1024px) { footer:not(:where(.hp-page *)){
     padding-top: var(--footer-padding-y-large);
     padding-bottom: var(--footer-padding-y-large);
   }
@@ -545,65 +486,30 @@ footer {
 .bg-bg-cream,
 .bg-white {
   color: var(--color-text-primary) !important;
-}
-
-/* All heading tags */
-.bg-bg-cream h1,
-.bg-bg-cream h2,
-.bg-bg-cream h3,
-.bg-bg-cream h4,
-.bg-bg-cream h5,
-.bg-bg-cream h6,
-.bg-white h1,
-.bg-white h2,
-.bg-white h3,
-.bg-white h4,
-.bg-white h5,
-.bg-white h6 {
+} /* All heading tags */
+.bg-bg-cream h1:not(:where(.hp-page *)), .bg-bg-cream h2:not(:where(.hp-page *)), .bg-bg-cream h3:not(:where(.hp-page *)), .bg-bg-cream h4:not(:where(.hp-page *)), .bg-bg-cream h5:not(:where(.hp-page *)), .bg-bg-cream h6:not(:where(.hp-page *)), .bg-white h1:not(:where(.hp-page *)), .bg-white h2:not(:where(.hp-page *)), .bg-white h3:not(:where(.hp-page *)), .bg-white h4:not(:where(.hp-page *)), .bg-white h5:not(:where(.hp-page *)), .bg-white h6:not(:where(.hp-page *)){
   color: var(--color-text-primary) !important;
-}
-
-/* Paragraph and text content - Dark color for excellent readability on light backgrounds only */
-.bg-bg-cream p,
-.bg-bg-cream .paragraph,
-.bg-white p,
-.bg-white .paragraph,
-.bg-primary-light p,
-.bg-primary-light .paragraph,
-/* Default light background sections (like AboutFounder) */
-section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section):not(.hp-section) p,
-section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section):not(.hp-section) .paragraph {
+} /* Paragraph and text content - Dark color for excellent readability on light backgrounds only */
+.bg-bg-cream p:not(:where(.hp-page *)), .bg-bg-cream .paragraph:not(:where(.hp-page *)), .bg-white p:not(:where(.hp-page *)), .bg-white .paragraph:not(:where(.hp-page *)), .bg-primary-light p:not(:where(.hp-page *)), .bg-primary-light .paragraph:not(:where(.hp-page *)), /* Default light background sections (like AboutFounder) */
+section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section):not(.hp-section) p:not(:where(.hp-page *)), section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([class*="bg-ourproducts"]):not([class*="bg-gradient"]):not(.hero-section):not(.hp-section) .paragraph:not(:where(.hp-page *)){
   color: #1a1a1a !important;  /* Very dark gray/black */
   font-weight: 500 !important; /* Medium weight for better visibility */
   font-size: 1rem !important; /* Standard size */
   line-height: 1.6 !important; /* Standard line spacing */
-}
-
-/* Paragraphs on dark backgrounds - Keep light text */
-.bg-primary-dark p,
-.bg-primary-dark .paragraph,
-.hero-section p,
-.hero-section .paragraph,
-.bg-ourcommitment p,
-.bg-ourcommitment .paragraph {
+} /* Paragraphs on dark backgrounds - Keep light text */
+.bg-primary-dark p:not(:where(.hp-page *)), .bg-primary-dark .paragraph:not(:where(.hp-page *)), .hero-section p:not(:where(.hp-page *)), .hero-section .paragraph:not(:where(.hp-page *)), .bg-ourcommitment p:not(:where(.hp-page *)), .bg-ourcommitment .paragraph:not(:where(.hp-page *)){
   color: var(--color-text-light) !important;
   font-weight: 500 !important;
   font-size: 1rem !important;
   line-height: 1.6 !important;
-}
-
-/* Paragraphs on bg-ourproducts - Dark text for better readability */
-.bg-ourproducts p,
-.bg-ourproducts .paragraph {
+} /* Paragraphs on bg-ourproducts - Dark text for better readability */
+.bg-ourproducts p:not(:where(.hp-page *)), .bg-ourproducts .paragraph:not(:where(.hp-page *)){
   color: #1a1a1a !important;
   font-weight: 600 !important;
   font-size: 1rem !important;
   line-height: 1.6 !important;
-}
-
-/* Ensure light text on gradient backgrounds */
-[class*="bg-gradient"] p,
-[class*="bg-gradient"] .paragraph {
+} /* Ensure light text on gradient backgrounds */
+[class*="bg-gradient"] p:not(:where(.hp-page *)), [class*="bg-gradient"] .paragraph:not(:where(.hp-page *)){
   color: var(--color-text-light) !important;
   font-weight: 500 !important;
 }
@@ -612,17 +518,10 @@ section:not([class*="bg-primary-dark"]):not([class*="bg-ourcommitment"]):not([cl
 .bg-bg-cream a,
 .bg-white a {
   color: var(--color-accent-gold) !important;
-}
-
-/* Card text on light backgrounds */
-.bg-bg-cream .card,
-.bg-white .card {
+} /* Card text on light backgrounds */
+.bg-bg-cream .card:not(:where(.hp-page *)), .bg-white .card:not(:where(.hp-page *)){
   color: var(--color-text-primary) !important;
-}
-
-.bg-bg-cream .card p,
-.bg-white .card p,
-.bg-primary-light .card p {
+} .bg-bg-cream .card p:not(:where(.hp-page *)), .bg-white .card p:not(:where(.hp-page *)), .bg-primary-light .card p:not(:where(.hp-page *)){
   color: var(--color-text-secondary) !important;
   font-weight: 500 !important;
 }

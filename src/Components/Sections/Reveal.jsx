@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion, MotionConfig } from 'framer-motion';
-import { motion as motionTokens } from '../../../styles/styles';
+import { motion as motionTokens } from '../../styles/styles';
 
 // Fades and lifts its children into view once. Only opacity and transform are animated.
 // MotionConfig with reducedMotion="user" turns movement off for users who ask for less motion.

@@ -259,11 +259,18 @@ html {
   }
 }
 
+.hp-page {
+  /* Colour roles. Light sections use the defaults; dark sections switch them. */
+  --hp-fg: var(--c-text);
+  --hp-fg-muted: var(--c-muted);
+  --hp-accent: var(--c-goldText);
+}
+
 .hp-section {
   position: relative;
   padding-block: var(--section-pad);
   background: var(--c-paper);
-  color: var(--c-text);
+  color: var(--hp-fg);
 }
 
 .hp-section--cream {
@@ -271,8 +278,10 @@ html {
 }
 
 .hp-section--ink {
+  --hp-fg: var(--c-textOnDark);
+  --hp-fg-muted: var(--c-textOnDark);
+  --hp-accent: var(--c-gold);
   background: var(--c-ink);
-  color: var(--c-light);
   overflow: hidden;
 }
 
@@ -307,7 +316,7 @@ html {
   font-weight: 600;
   letter-spacing: 0.18em;
   text-transform: uppercase;
-  color: var(--c-goldText);
+  color: var(--hp-accent);
 }
 
 .hp-eyebrow::before {
@@ -323,17 +332,13 @@ html {
   }
 }
 
-.hp-section--ink .hp-eyebrow {
-  color: var(--c-gold);
-}
-
 .hp-title-xl,
 .hp-title-lg,
 .hp-title-md {
   margin: 0;
   font-family: var(--f-display);
   font-weight: 500;
-  color: inherit;
+  color: var(--hp-fg);
   text-wrap: balance;
 }
 
@@ -358,12 +363,7 @@ html {
 .hp-title-xl em,
 .hp-title-lg em {
   font-style: italic;
-  color: var(--c-goldText);
-}
-
-.hp-section--ink .hp-title-xl em,
-.hp-section--ink .hp-title-lg em {
-  color: var(--c-gold);
+  color: var(--hp-accent);
 }
 
 .hp-lead {
@@ -372,11 +372,7 @@ html {
   font-family: var(--f-body);
   font-size: var(--fs-lead);
   line-height: var(--lh-body);
-  color: var(--c-muted);
-}
-
-.hp-section--ink .hp-lead {
-  color: var(--c-lightMuted);
+  color: var(--hp-fg-muted);
 }
 
 .hp-text {
@@ -384,11 +380,7 @@ html {
   font-family: var(--f-body);
   font-size: var(--fs-body);
   line-height: var(--lh-body);
-  color: var(--c-muted);
-}
-
-.hp-section--ink .hp-text {
-  color: var(--c-lightMuted);
+  color: var(--hp-fg-muted);
 }
 
 .hp-quote-mark {
@@ -566,7 +558,7 @@ html {
 /* ---------- Hero ---------- */
 .hp-hero {
   position: relative;
-  padding-top: calc(var(--nav-h) + var(--space-4));
+  padding-top: var(--space-5); /* the navbar spacer already reserves the nav height */
   padding-bottom: var(--space-8);
   background: var(--c-cream);
   color: var(--c-text);
@@ -575,7 +567,7 @@ html {
 
 @media (min-width: 1024px) {
   .hp-hero {
-    padding-top: calc(var(--nav-h-lg) + var(--space-6));
+    padding-top: var(--space-6);
     padding-bottom: var(--space-10);
   }
 }
@@ -1024,6 +1016,19 @@ html {
   gap: var(--space-2);
 }
 
+.hp-split__link {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px; /* touch target */
+}
+
+@media (min-width: 1024px) {
+  .hp-split__link {
+    align-self: flex-end;
+  }
+}
+
 .hp-gallery-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -1035,6 +1040,45 @@ html {
 
 .hp-gallery-grid__item {
   min-width: 0;
+}
+
+/* Gallery photo: a fixed frame that crops the photo, with the caption on it */
+.hp-gallery-card {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--c-paper);
+}
+
+.hp-gallery-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--d-slow) var(--ease);
+}
+
+.hp-gallery-card:hover img {
+  transform: scale(1.04);
+}
+
+.hp-gallery-card figcaption {
+  position: absolute;
+  left: var(--space-2);
+  bottom: var(--space-2);
+  max-width: calc(100% - var(--space-4));
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--r-sm);
+  background: var(--c-paper);
+  box-shadow: var(--shadow-soft);
+  font-family: var(--f-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: var(--c-text);
 }
 
 .hp-gallery-grid__item--1 {
@@ -1291,14 +1335,6 @@ html {
   flex-wrap: nowrap;
 }
 
-.hp-cta .hp-title-lg {
-  color: var(--c-light);
-}
-
-.hp-cta .hp-lead {
-  color: var(--c-lightMuted);
-}
-
 /* Larger, left-aligned paragraphs on large screens */
 @media (min-width: 1024px) {
   .hp-lead {
@@ -1362,31 +1398,6 @@ html {
   display: flex;
   align-items: center;
   gap: var(--space-1);
-}
-
-/* ---------- Size guard for homepage paragraphs ----------
-   Legacy mobile rules set paragraphs inside sections to 0.95rem / 0.875rem
-   with !important. These scoped rules keep the homepage text sizes (16px minimum). */
-main .hp-eyebrow {
-  font-size: max(1rem, var(--fs-eyebrow)) !important;
-}
-
-main .hp-lead {
-  font-size: var(--fs-lead) !important;
-}
-
-main .hp-text,
-main .hp-quote-card blockquote p {
-  font-size: var(--fs-body) !important;
-}
-
-main .hp-founder__quote {
-  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.5rem) !important;
-}
-
-main .hp-founder__sign,
-main .hp-founder__role {
-  font-size: 1rem !important;
 }
 
 /* ---------- List layout guard ----------
@@ -1619,58 +1630,4 @@ main .hp-founder__role {
   font-family: var(--f-body);
   font-size: 1rem;
   color: var(--c-muted);
-}
-
-/* ---------- Hero: cancel legacy [class*="hero"] rules (mobile-layout.css, hero-mobile.css) ---------- */
-section.hp-hero.hp-hero {
-  min-height: 0;
-  height: auto;
-  padding-top: var(--space-5) !important;
-  padding-bottom: var(--space-8) !important;
-  padding-inline: 0 !important;
-}
-
-/* Every element in the hero whose class contains "hero" (legacy rule sets min-height: 50vh) */
-.hp-hero [class*="hero"] {
-  min-height: 0;
-}
-
-.hp-hero .hp-hero__grid,
-.hp-hero .hp-hero__copy,
-.hp-hero .hp-hero__title,
-.hp-hero .hp-hero__media,
-.hp-hero .hp-hero__frame,
-.hp-hero .hp-hero__chip {
-  min-height: 0;
-  height: auto;
-}
-
-.hp-hero .hp-hero__grid {
-  display: grid;
-}
-
-/* Info card on the photo: size it to its content, in a row */
-.hp-hero .hp-hero__chip {
-  position: absolute;
-  top: auto;
-  right: auto;
-  left: 0;
-  bottom: var(--space-4);
-  height: auto;
-  flex-direction: row;
-  justify-content: flex-start;
-  align-items: center;
-}
-
-@media (min-width: 1024px) {
-  .hp-hero .hp-hero__chip {
-    left: calc(50% - 300px);
-  }
-}
-
-@media (min-width: 1024px) {
-  section.hp-hero.hp-hero {
-    padding-top: var(--space-6) !important;
-    padding-bottom: var(--space-10) !important;
-  }
 }

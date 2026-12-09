@@ -11,6 +11,7 @@ export const colors = {
   muted: '#5A5F6B',
   light: '#F5F5F5',
   lightMuted: '#C9CCD4',
+  textOnDark: '#FFFFFF', // all text on dark sections (ink)
   gold: '#D4AF37', // dark backgrounds and decorative use only
   goldSoft: '#E9D9A6',
   goldText: '#7D6108', // gold text on light backgrounds (5.6:1 on cream)

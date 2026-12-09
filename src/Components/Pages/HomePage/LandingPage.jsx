@@ -1,7 +1,8 @@
 import React from 'react';
 import Meta from '../../Meta';
 import SiteText from '../../../AppData/SiteText';
-import { ReducedMotionProvider } from './Reveal';
+import { ReducedMotionProvider } from '../../Sections/Reveal';
+import PageLayout from '../../Sections/PageLayout';
 import HeroBanner, { Marquee } from './HeroBanner';
 import OurServices from './OurServices';
 import OurCommitment from './OurCommitment';
@@ -14,7 +15,7 @@ import CTA from './CTA';
 const LandingPage = () => (
   <ReducedMotionProvider>
     <Meta title={SiteText.meta.title} description={SiteText.meta.description} />
-    <main>
+    <PageLayout>
       <HeroBanner />
       <Marquee />
       <OurServices />
@@ -24,7 +25,7 @@ const LandingPage = () => (
       <AboutFounder />
       <OurTestimonials />
       <CTA />
-    </main>
+    </PageLayout>
   </ReducedMotionProvider>
 );
 

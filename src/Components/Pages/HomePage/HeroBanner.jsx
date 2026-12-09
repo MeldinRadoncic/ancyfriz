@@ -1,6 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import Reveal from './Reveal';
+import Reveal from '../../Sections/Reveal';
 import ContactData from '../../../AppData/ContactData';
 import SiteText from '../../../AppData/SiteText';
 import { homeHeroImage } from '../../../AppData/HomeData';
