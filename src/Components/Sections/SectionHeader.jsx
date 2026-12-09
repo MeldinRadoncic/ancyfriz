@@ -1,5 +1,6 @@
 import React from 'react';
 import Heading from './Heading';
+import Paragraph from './Paragraph';
 import Reveal from './Reveal';
 
 // Shared heading block for homepage sections: eyebrow, title, lead, then optional
@@ -27,9 +28,9 @@ const SectionHeader = ({
 
   const text = (
     <>
-      {eyebrow && <p className='hp-eyebrow'>{eyebrow}</p>}
+      {eyebrow && <Paragraph variant='eyebrow'>{eyebrow}</Paragraph>}
       {title && <Heading level={2} id={titleId}>{title}</Heading>}
-      {lead && <p className='hp-lead'>{lead}</p>}
+      {lead && <Paragraph variant='lead'>{lead}</Paragraph>}
       {children}
     </>
   );

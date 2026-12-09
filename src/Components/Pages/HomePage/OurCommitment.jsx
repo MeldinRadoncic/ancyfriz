@@ -1,5 +1,7 @@
 import React from 'react';
 import Heading from '../../Sections/Heading';
+import Paragraph from '../../Sections/Paragraph';
+import Button from '../../Sections/Button';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
@@ -21,14 +23,14 @@ const OurCommitment = () => (
           <Reveal delay={index * 0.12}>
             <span className='hp-step__dot' aria-hidden='true'>{index + 1}</span>
             <Heading level={3}>{step.title}</Heading>
-            <p className='hp-text'>{step.text}</p>
+            <Paragraph>{step.text}</Paragraph>
           </Reveal>
         </li>
       ))}
     </ol>
 
     <div className='hp-actions'>
-      <a className='btn-hp btn-hp--gold' href={ContactData.contactPage}>{SiteText.commitment.cta}</a>
+      <Button variant='gold' href={ContactData.contactPage}>{SiteText.commitment.cta}</Button>
     </div>
   </PageSection>
 );

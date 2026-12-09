@@ -1,5 +1,7 @@
 import React from 'react';
 import Heading from '../../Sections/Heading';
+import Paragraph from '../../Sections/Paragraph';
+import Button from '../../Sections/Button';
 import { FaCut, FaTint, FaBrush, FaSun, FaMale, FaUserTie } from 'react-icons/fa';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
@@ -23,7 +25,7 @@ const OurServices = () => (
       lead={SiteText.services.lead}
       actions={(
         <div className='hp-actions'>
-          <a className='btn-hp btn-hp--primary' href={ContactData.contactPage}>{SiteText.services.cta}</a>
+          <Button variant='primary' href={ContactData.contactPage}>{SiteText.services.cta}</Button>
         </div>
       )}
     />
@@ -38,7 +40,7 @@ const OurServices = () => (
                 <span className='hp-service__num' aria-hidden='true'>{String(index + 1).padStart(2, '0')}</span>
                 <div className='hp-service__body'>
                   <Heading level={3}>{service.title}</Heading>
-                  <p className='hp-text'>{service.text}</p>
+                  <Paragraph>{service.text}</Paragraph>
                 </div>
                 <span className='hp-service__icon' aria-hidden='true'><Icon size={20} /></span>
               </article>

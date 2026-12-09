@@ -1,5 +1,6 @@
 import React from 'react';
 import Reveal from '../../Sections/Reveal';
+import Button from '../../Sections/Button';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
 import SiteText from '../../../AppData/SiteText';
@@ -19,10 +20,10 @@ const CTA = () => (
         lead={SiteText.cta.lead}
       />
       <div className='hp-actions'>
-        <a className='btn-hp btn-hp--gold' href={ContactData.contactPage}>{SiteText.cta.book}</a>
-        <a className='btn-hp btn-hp--light' href={ContactData.phoneHref} aria-label={SiteText.cta.phoneAria}>
+        <Button variant='gold' href={ContactData.contactPage}>{SiteText.cta.book}</Button>
+        <Button variant='light' href={ContactData.phoneHref} ariaLabel={SiteText.cta.phoneAria}>
           {SiteText.cta.call}
-        </a>
+        </Button>
       </div>
     </Reveal>
   </PageSection>

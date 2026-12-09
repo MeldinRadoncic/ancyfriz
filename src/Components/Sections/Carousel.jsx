@@ -1,5 +1,6 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { FaArrowLeft, FaArrowRight, FaPause, FaPlay } from 'react-icons/fa';
+import Button from './Button';
 import { useReducedMotion } from 'framer-motion';
 import SiteText from '../../AppData/SiteText';
 
@@ -70,34 +71,31 @@ const Carousel = ({ label, children }) => {
     <div className='carousel'>
       <div className='carousel__controls'>
         {showPause && (
-          <button
-            type='button'
-            className='btn-hp btn-hp--round'
+          <Button
+            variant='round'
             onClick={() => setPaused((value) => !value)}
-            aria-label={paused ? SiteText.carousel.play : SiteText.carousel.pause}
+            ariaLabel={paused ? SiteText.carousel.play : SiteText.carousel.pause}
             aria-pressed={paused}
           >
             {paused ? <FaPlay aria-hidden='true' /> : <FaPause aria-hidden='true' />}
-          </button>
+          </Button>
         )}
-        <button
-          type='button'
-          className='btn-hp btn-hp--round'
+        <Button
+          variant='round'
           onClick={() => scrollByPage(-1)}
           disabled={!canPrev}
-          aria-label={SiteText.carousel.prev}
+          ariaLabel={SiteText.carousel.prev}
         >
           <FaArrowLeft aria-hidden='true' />
-        </button>
-        <button
-          type='button'
-          className='btn-hp btn-hp--round'
+        </Button>
+        <Button
+          variant='round'
           onClick={() => scrollByPage(1)}
           disabled={!canNext}
-          aria-label={SiteText.carousel.next}
+          ariaLabel={SiteText.carousel.next}
         >
           <FaArrowRight aria-hidden='true' />
-        </button>
+        </Button>
       </div>
 
       <ul

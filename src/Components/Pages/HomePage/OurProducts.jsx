@@ -1,5 +1,6 @@
 import React from 'react';
 import PageSection from '../../Sections/PageSection';
+import Button from '../../Sections/Button';
 import SectionHeader from '../../Sections/SectionHeader';
 import Carousel from '../../Sections/Carousel';
 import SiteText from '../../../AppData/SiteText';
@@ -27,7 +28,7 @@ const OurProducts = () => (
     </Carousel>
 
     <div className='hp-actions'>
-      <a className='btn-hp btn-hp--outline' href={ContactData.contactPage}>{SiteText.products.cta}</a>
+      <Button variant='outline' href={ContactData.contactPage}>{SiteText.products.cta}</Button>
     </div>
   </PageSection>
 );

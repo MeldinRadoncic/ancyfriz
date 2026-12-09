@@ -1,6 +1,8 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import Reveal from '../../Sections/Reveal';
+import Paragraph from '../../Sections/Paragraph';
+import Button from '../../Sections/Button';
 import Heading from '../../Sections/Heading';
 import ContactData from '../../../AppData/ContactData';
 import SiteText from '../../../AppData/SiteText';
@@ -15,20 +17,19 @@ const HeroBanner = () => {
     <section className='hp-hero' aria-labelledby='hero-title'>
       <div className='hp-container hp-hero__grid'>
         <Reveal className='hp-stack hp-hero__copy'>
-          <p className='hp-eyebrow'>{SiteText.hero.eyebrow}</p>
+          <Paragraph variant='eyebrow'>{SiteText.hero.eyebrow}</Paragraph>
           <Heading level={1} id='hero-title' className='hp-hero__title'>
             <span>{SiteText.hero.title1}</span>
             <em>{SiteText.hero.title2}</em>
           </Heading>
-          <p className='hp-lead'>{SiteText.hero.lead}</p>
+          <Paragraph variant='lead'>{SiteText.hero.lead}</Paragraph>
           <div className='hp-actions'>
-            <a className='btn-hp btn-hp--primary' href={ContactData.contactPage}>
+            <Button variant='primary' href={ContactData.contactPage} icon='→'>
               {SiteText.hero.cta}
-              <span className='btn-hp__icon' aria-hidden='true'>→</span>
-            </a>
-            <a className='btn-hp btn-hp--outline' href={ContactData.phoneHref} aria-label={SiteText.cta.phoneAria}>
+            </Button>
+            <Button variant='outline' href={ContactData.phoneHref} ariaLabel={SiteText.cta.phoneAria}>
               {SiteText.hero.call}
-            </a>
+            </Button>
           </div>
         </Reveal>
 

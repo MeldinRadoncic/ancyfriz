@@ -1,6 +1,7 @@
 import React from 'react';
 import { FaStar } from 'react-icons/fa';
 import PageSection from '../../Sections/PageSection';
+import Paragraph from '../../Sections/Paragraph';
 import SectionHeader from '../../Sections/SectionHeader';
 import Carousel from '../../Sections/Carousel';
 import SiteText from '../../../AppData/SiteText';
@@ -23,7 +24,7 @@ const OurTestimonials = () => (
             ))}
           </div>
           <blockquote>
-            <p>“{testimonial.description}”</p>
+            <Paragraph variant='quote'>“{testimonial.description}”</Paragraph>
           </blockquote>
           <figcaption>
             <footer>

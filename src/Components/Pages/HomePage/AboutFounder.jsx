@@ -1,5 +1,7 @@
 import React from 'react';
 import Reveal from '../../Sections/Reveal';
+import Paragraph from '../../Sections/Paragraph';
+import Button from '../../Sections/Button';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
 import SiteText from '../../../AppData/SiteText';
@@ -27,13 +29,13 @@ const AboutFounder = () => (
       title={SiteText.founder.title}
       actions={(
         <div className='hp-actions'>
-          <a className='btn-hp btn-hp--primary' href='/anidaimamovic'>{SiteText.founder.cta}</a>
+          <Button variant='primary' href='/anidaimamovic'>{SiteText.founder.cta}</Button>
         </div>
       )}
     >
-      <p className='hp-founder__quote'>“{SiteText.founder.quote}”</p>
-      <p className='hp-founder__sign'>{SiteText.founder.name}</p>
-      <p className='hp-founder__role'>{SiteText.founder.role}</p>
+      <Paragraph variant='pullquote'>“{SiteText.founder.quote}”</Paragraph>
+      <Paragraph variant='strong'>{SiteText.founder.name}</Paragraph>
+      <Paragraph variant='muted'>{SiteText.founder.role}</Paragraph>
     </SectionHeader>
   </PageSection>
 );
