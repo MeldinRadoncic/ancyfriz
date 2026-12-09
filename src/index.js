@@ -1,6 +1,8 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import "./App.css";
+import "./styles/globals.css";
+import { applyTokens } from "./styles/styles";
 
 import App from "./App";
 import reportWebVitals from "./reportWebVitals";
@@ -11,6 +13,8 @@ import "slick-carousel/slick/slick-theme.css";  // Additional theme styles
 import {
   BrowserRouter } from "react-router-dom";
 
+applyTokens();
+
 const root = ReactDOM.createRoot(
   document.getElementById("root"),
 );
@@ -18,8 +22,7 @@ root.render(
   <React.StrictMode>
     {/* Here we wrap the whole app in the BrowserRouter component. */}
     <BrowserRouter>
-      {/* Here we are wraping whole app in the Layout component  */}
-        <App />
+      <App />
     </BrowserRouter>
   </React.StrictMode>,
 );

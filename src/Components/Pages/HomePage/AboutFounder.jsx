@@ -1,51 +1,35 @@
-import React from "react";
+import React from 'react';
+import Reveal from './Reveal';
+import SiteText from '../../../AppData/SiteText';
 
-import Section from "../../Section";
-import SecondaryTitle from "../../Titles/SecondaryTitle";
-import Button from "../../Button";
+const AboutFounder = () => (
+  <section className='hp-section hp-section--cream' aria-labelledby='founder-title'>
+    <div className='hp-container hp-founder'>
+      <Reveal className='hp-founder__portrait'>
+        <img
+          src='/images/AnidaPage/anidaimamovicsalon.webp'
+          alt={SiteText.founder.alt}
+          width={1000}
+          height={1250}
+          loading='lazy'
+          decoding='async'
+        />
+      </Reveal>
 
-const AboutFounder = () => {
-  return (
-    <Section>
-      <div className='flex flex-col md:flex-row justify-center items-center px-4 md:px-8'>
-        <div className='flex flex-col items-center md:items-start text-center md:text-left md:w-1/2'>
-          <SecondaryTitle
-            title='Ja sam Anida'
-            className='mb-4 text-2xl md:text-3xl font-semibold text-accent-rose-gold'
-          />
-          <p className='paragraph mb-6 text-sm sm:text-base md:text-lg lg:text-xl'>
-          Vaša kosa u sigurnim rukama
-          </p>
-          <div className='mt-12 drop-shadow-md w-full lg:w-1/2 mx-auto md:mx-0'>
-      
-      <Button
-        title='O Meni'
-        link='/anidaimamovic'
-        className='w-full bg-button-black text-white'
-      />
-
-      </div>
-
+      <Reveal delay={0.12} className='hp-stack'>
+        <p className='hp-eyebrow'>{SiteText.founder.eyebrow}</p>
+        <h2 id='founder-title' className='hp-title-lg'>{SiteText.founder.title}</h2>
+        <p className='hp-founder__quote'>“{SiteText.founder.quote}”</p>
+        <p className='hp-founder__sign'>{SiteText.founder.name}</p>
+        <p className='hp-founder__role'>{SiteText.founder.role}</p>
+        <div className='hp-actions'>
+          <a className='btn-hp btn-hp--primary' href='/anidaimamovic'>
+            {SiteText.founder.cta}
+          </a>
         </div>
-        <div className='mt-10 md:mt-0 md:w-1/2 w-full flex justify-center'>
-          <div className='relative w-full max-w-sm sm:max-w-md mx-auto'>
-            {/* Gold frame offset behind the portrait */}
-            <div className='absolute -inset-3 sm:-inset-4 border-2 border-accent-gold/40 rounded-2xl' aria-hidden='true'></div>
-
-            <img
-              src='/images/AnidaPage/anidaimamovicsalon.webp'
-              alt='Anida Imamović, vlasnica frizerskog salona AncyFriz u Sarajevu'
-              width={511}
-              height={880}
-              loading='lazy'
-              decoding='async'
-              className='relative z-10 w-full h-auto object-contain object-bottom'
-            />
-          </div>
-        </div>
-      </div>
-    </Section>
-  );
-};
+      </Reveal>
+    </div>
+  </section>
+);
 
 export default AboutFounder;

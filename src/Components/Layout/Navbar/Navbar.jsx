@@ -1,93 +1,128 @@
-import React, { useState } from "react";
+import React, { useEffect, useState } from 'react';
+import { NavLink } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
+import { FaBars, FaTimes } from 'react-icons/fa';
+import SiteText from '../../../AppData/SiteText';
+import ContactData from '../../../AppData/ContactData';
+import { motion as motionTokens } from '../../../styles/styles';
 
-import NavbarData from "../../../AppData/NavbarData";
-import NavItem from "./NavItem";
+const NAV_ITEMS = SiteText.nav.links;
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
 
-  const toggleDrawer = () => {
-    setIsOpen(!isOpen);
-  };
+  // Add a shadow once the page scrolls
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 8);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
-  const closeDrawer = () => {
-    setIsOpen(false);
-  };
+  // Close on Escape and lock background scroll while the drawer is open
+  useEffect(() => {
+    if (!isOpen) return undefined;
+    const onKey = (event) => {
+      if (event.key === 'Escape') setIsOpen(false);
+    };
+    document.addEventListener('keydown', onKey);
+    const previous = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.removeEventListener('keydown', onKey);
+      document.body.style.overflow = previous;
+    };
+  }, [isOpen]);
+
+  const closeMenu = () => setIsOpen(false);
 
   return (
     <>
-      <nav className='w-full bg-primary-dark px-4 sm:px-6 md:px-8 lg:px-10 md:fixed md:top-0 z-50'>
-        <div className='max-w-7xl mx-auto flex items-center justify-between py-2 md:py-4'>
-          {/* Logo */}
-          <a href='/' className='flex items-center'>
-            <img
-              src='/logo-dark.svg'
-              alt='Ancy Friz Logo'
-              width={110}
-              height={36}
-              className='md:w-[135px] md:h-[45px] w-[110px] h-[36px] transition-transform duration-300 hover:scale-105'
-            />
-          </a>
+      <header className={`nav${scrolled ? ' nav--scrolled' : ''}`}>
+        <div className='nav__inner'>
+          <NavLink to='/' className='nav__logo' aria-label='Ancy Friz – početna' onClick={closeMenu}>
+            <img src='/logo.svg' alt='Ancy Friz logo' width={72} height={72} />
+          </NavLink>
 
-          {/* Hamburger Button for mobile screens */}
-          <button
-            className='text-3xl md:text-4xl text-accent-gold cursor-pointer md:hidden transition-colors hover:text-emerald-glow p-2 rounded-lg hover:bg-primary-dark/80'
-            onClick={toggleDrawer}
-            aria-label={isOpen ? "Close menu" : "Open menu"}
-            aria-expanded={isOpen}
-            aria-controls="mobile-drawer">
-            {isOpen ? "✕" : "☰"}
-          </button>
+          <nav aria-label={SiteText.nav.menu} className='nav__desktop'>
+            <ul className='nav__links'>
+              {NAV_ITEMS.map((item) => (
+                <li key={item.to}>
+                  <NavLink to={item.to} className='nav__link' end={item.to === '/'}>
+                    {item.label}
+                  </NavLink>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-          {/* Desktop Links */}
-          <div className='hidden md:flex md:ml-auto items-center md:space-x-6 lg:space-x-8'>
-            {NavbarData.map((item) => (
-              <NavItem
-                key={item.id}
-                to={item.link}
-                label={item.title}
-                className='text-text-light hover:text-accent-gold font-medium transition-colors duration-300 relative group'
-              />
-            ))}
-          </div>
-        </div>
-
-        {/* Mobile Drawer */}
-        <div
-          id="mobile-drawer"
-          className={`fixed top-0 right-0 bg-primary-light transform transition-all duration-300 ease-in-out ${
-            isOpen
-              ? "translate-x-0 min-h-screen z-50"
-              : "translate-x-full"
-          } w-3/4 sm:w-1/2 md:hidden`}>
-          {/* Close Button */}
-          <div className='flex justify-end p-6'>
+          <div className='nav__actions'>
+            <a className='btn-hp btn-hp--primary nav__cta' href={ContactData.contactPage}>
+              {SiteText.nav.book}
+            </a>
             <button
-              className='text-3xl text-text-primary hover:text-accent-gold cursor-pointer transition-colors p-2 rounded-lg hover:bg-gray-100'
-              onClick={closeDrawer}
-              aria-label="Close menu">
-              ✕
+              type='button'
+              className='nav__toggle'
+              onClick={() => setIsOpen((open) => !open)}
+              aria-label={isOpen ? SiteText.nav.close : SiteText.nav.open}
+              aria-expanded={isOpen}
+              aria-controls='mobile-drawer'
+            >
+              {isOpen ? <FaTimes size={22} aria-hidden='true' /> : <FaBars size={22} aria-hidden='true' />}
             </button>
           </div>
-
-          {/* Drawer Links */}
-          <div className='flex flex-col items-start space-y-5 px-8 pb-8 text-text-primary'>
-            {NavbarData.map((item) => (
-              <NavItem
-                key={item.id}
-                to={item.link}
-                onClick={closeDrawer}
-                textColor='text-text-primary hover:text-accent-gold'
-                icon={item.icon}
-                label={item.title}
-              />
-            ))}
-          </div>
         </div>
-      </nav>
+      </header>
 
-      {/* Spacer for fixed navbar - only on desktop (matches actual navbar height) */}
-      <div className='hidden md:block h-20 bg-primary-dark'></div>
+      <div className='nav-spacer' aria-hidden='true' />
+
+      <AnimatePresence>
+        {isOpen && (
+          <>
+            <motion.div
+              className='nav__backdrop'
+              onClick={closeMenu}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: motionTokens.duration.fast }}
+              aria-hidden='true'
+            />
+            <motion.div
+              id='mobile-drawer'
+              className='nav__drawer'
+              role='dialog'
+              aria-modal='true'
+              aria-label={SiteText.nav.menu}
+              initial={{ x: '100%' }}
+              animate={{ x: 0 }}
+              exit={{ x: '100%' }}
+              transition={{ duration: motionTokens.duration.base, ease: motionTokens.ease }}
+            >
+              <ul className='nav__drawer-list'>
+                {NAV_ITEMS.map((item) => (
+                  <li key={item.to}>
+                    <NavLink
+                      to={item.to}
+                      className='nav__drawer-link'
+                      end={item.to === '/'}
+                      onClick={closeMenu}
+                    >
+                      {item.label}
+                    </NavLink>
+                  </li>
+                ))}
+              </ul>
+              <div className='nav__drawer-foot'>
+                <a className='btn-hp btn-hp--primary' href={ContactData.contactPage} onClick={closeMenu}>
+                  {SiteText.nav.book}
+                </a>
+              </div>
+            </motion.div>
+          </>
+        )}
+      </AnimatePresence>
     </>
   );
 };

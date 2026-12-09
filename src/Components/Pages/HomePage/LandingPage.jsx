@@ -1,22 +1,22 @@
-import Layout from "../../Layout/Layout";
+import React from 'react';
+import Meta from '../../Meta';
+import SiteText from '../../../AppData/SiteText';
+import { ReducedMotionProvider } from './Reveal';
+import HeroBanner, { Marquee } from './HeroBanner';
+import OurServices from './OurServices';
+import OurCommitment from './OurCommitment';
+import Gallery from './Gallery';
+import OurProducts from './OurProducts';
+import AboutFounder from './AboutFounder';
+import OurTestimonials from './OurTestimonials';
+import CTA from './CTA';
 
-import HeroBanner from "./HeroBanner";
-import OurServices from './OurServices'
-import OurCommitment from './OurCommitment'
-import Gallery from './Gallery'
-import OurProducts from './OurProducts'
-import AboutFounder from "./AboutFounder";
-import OurTestimonials from "./OurTestimonials";
-import CTA from './CTA'
-import Meta from "../../Meta";
-
-const LandingPage = () => {
-  return (
-    <>
-    <Meta />
-    <Layout>
-    
+const LandingPage = () => (
+  <ReducedMotionProvider>
+    <Meta title={SiteText.meta.title} description={SiteText.meta.description} />
+    <main>
       <HeroBanner />
+      <Marquee />
       <OurServices />
       <OurCommitment />
       <Gallery />
@@ -24,9 +24,8 @@ const LandingPage = () => {
       <AboutFounder />
       <OurTestimonials />
       <CTA />
-    </Layout>
-    </>
-  );
-};
+    </main>
+  </ReducedMotionProvider>
+);
 
 export default LandingPage;

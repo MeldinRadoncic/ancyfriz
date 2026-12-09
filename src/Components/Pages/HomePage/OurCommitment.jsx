@@ -1,42 +1,34 @@
-import Section from "../../Section";
-import SecondaryTitle from "../../Titles/SecondaryTitle";
-import Button from '../../Button'
+import React from 'react';
+import Reveal from './Reveal';
+import SiteText from '../../../AppData/SiteText';
+import ContactData from '../../../AppData/ContactData';
 
-const OurCommitment = () => {
-  return (
-    <Section className='bg-ourcommitment relative flex flex-col justify-center text-center py-20'>
-      <div className='max-w-screen-xl mx-auto px-6 lg:px-16 flex flex-col space-y-12 relative z-10'>
+const OurCommitment = () => (
+  <section className='hp-section hp-section--ink' aria-labelledby='commitment-title'>
+    <div className='hp-container'>
+      <Reveal className='hp-stack hp-section-head'>
+        <p className='hp-eyebrow'>{SiteText.commitment.eyebrow}</p>
+        <h2 id='commitment-title' className='hp-title-lg'>{SiteText.commitment.title}</h2>
+        <p className='hp-lead'>{SiteText.commitment.lead}</p>
+      </Reveal>
 
-        {/* Accent Indicator */}
-        <div className='inline-block mx-auto mb-4'>
-          <span className='text-accent-gold text-sm uppercase font-semibold tracking-widest'>Our Promise</span>
-        </div>
+      <ol className='hp-steps'>
+        {SiteText.commitment.steps.map((step, index) => (
+          <li key={step.title} className='hp-step'>
+            <Reveal delay={index * 0.12}>
+              <span className='hp-step__dot' aria-hidden='true'>{index + 1}</span>
+              <h3 className='hp-title-md'>{step.title}</h3>
+              <p className='hp-text'>{step.text}</p>
+            </Reveal>
+          </li>
+        ))}
+      </ol>
 
-        <SecondaryTitle
-          title='Committed to Excellence'
-          animation='fade-left'
-          className='text-text-light drop-shadow-lg'
-        />
-
-        <div className='luxury-divider mx-auto'></div>
-
-        <div className='mx-auto w-full lg:w-3/4 lg:px-4 z-50'>
-          <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl text-text-primary text-center'>
-            We are dedicated to providing exceptional services that enhance your natural beauty, with meticulous attention to detail and your satisfaction as our priority. Every client deserves premium care.
-          </p>
-        </div>
-
-        {/* CTA Button */}
-        <div className='mt-12 drop-shadow-lg w-full md:w-auto mx-auto flex justify-center'>
-          <Button
-            title='Learn More About Us'
-            link='/onama'
-            className='btn-primary px-12 py-4 text-lg'
-          />
-        </div>
+      <div className='hp-actions'>
+        <a className='btn-hp btn-hp--gold' href={ContactData.contactPage}>{SiteText.commitment.cta}</a>
       </div>
-    </Section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default OurCommitment;

@@ -1,72 +1,39 @@
-import React from "react";
+import React from 'react';
+import Reveal from './Reveal';
+import Carousel from './Carousel';
+import SiteText from '../../../AppData/SiteText';
+import ContactData from '../../../AppData/ContactData';
+import OurProductsData from '../../../AppData/OurProductsData';
 
-import OurProductsData from "../../../AppData/OurProductsData";
-import Section from "../../Section";
-import SecondaryTitle from "../../Titles/SecondaryTitle";
-import ThirdTitle from "../../Titles/ThirdTitle";
+const OurProducts = () => (
+  <section className='hp-section' aria-labelledby='products-title'>
+    <div className='hp-container'>
+      <Reveal className='hp-section-head'>
+        <div className='carousel__head'>
+          <div className='hp-stack'>
+            <p className='hp-eyebrow'>{SiteText.products.eyebrow}</p>
+            <h2 id='products-title' className='hp-title-lg'>{SiteText.products.title}</h2>
+            <p className='hp-lead'>{SiteText.products.lead}</p>
+          </div>
+        </div>
+      </Reveal>
 
-const OurProducts = () => {
-  return (
-    <Section className='bg-ourproducts relative'>
-      {/* Title */}
-      <div className='max-w-screen-xl mx-auto px-6 lg:px-16 flex flex-col py-12 '>
-      <div className='text-center'>
-      <SecondaryTitle
-        title='Samo Najbolje za Vašu Kosu'
-        className='text-neutral-gray text-center'
-      />
-      </div>
-      <div className='mx-auto w-full lg:w-3/4 lg:px-4 z-50'>
-      <p className='paragraph text-sm sm:text-base md:text-lg lg:text-xl text-neutral-gray text-center'>
-      Koristimo pažljivo odabrane, profesionalne proizvode renomiranih brendova kako bismo osigurali savršene rezultate za njegu i stiliziranje vaše kose.
-
-      </p>
-      </div>
-      </div>
-
-      {/* Products Grid */}
-      <div className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-8 px-4 px-6 sm:px-12 md:px-0  lg:px-12 xl:px-24'>
-        {OurProductsData.map(
-          (product, index) => (
-            <div
-              key={index}
-              className='relative rounded-lg shadow-xl overflow-hidden transition-transform hover:scale-105'>
-              {/* Product Image */}
-              <div
-                className='relative group'
-                animation='fade-up'>
-                <img
-                  src={product.img}
-                  alt={product.alt || product.title}
-                  className='w-full h-64 object-cover'
-                />
-                {/* Hover Effect (Eye Icon) */}
-                {/* <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition">
-                <a
-                  href={product.link}
-                  className="w-12 h-12 flex items-center justify-center bg-white rounded-full shadow-md"
-                  aria-label="View Product"
-                >
-                  <HiEye className="text-primary-charcoal text-2xl" />
-                </a>
-              </div> */}
-              </div>
-              {/* Product Title */}
-              <div className='mt-2 drop-shadow-md'>
-                <ThirdTitle
-                  title={product.title}
-                  className='text-neutral-gray uppercase'
-                />
-                <p className='paragraph text-sm sm:text-base md:text-base lg:text-base text-neutral-gray'>
-                  {product.description}
-                </p>
-              </div>
+      <Carousel label={SiteText.products.title}>
+        {OurProductsData.map((product) => (
+          <figure key={product.id} className='hp-product-card'>
+            <div className='hp-product-card__media'>
+              <img src={product.img} alt={product.alt || product.title} width={1000} height={1000} loading='lazy' decoding='async' />
             </div>
-          ),
-        )}
+            <figcaption>{product.title}</figcaption>
+          </figure>
+        ))}
+      </Carousel>
+
+      <div className='hp-actions'>
+        <a className='btn-hp btn-hp--outline' href={ContactData.contactPage}>{SiteText.products.cta}</a>
       </div>
-    </Section>
-  );
-};
+    </div>
+  </section>
+);
 
 export default OurProducts;
