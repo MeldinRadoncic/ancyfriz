@@ -40,7 +40,7 @@ export const homeServices = [
 ];
 
 export const homeGallery = [
-  { id: 1, src: '/images/landing/ancy-friz-zenski-dugi-slojeviti-rez.webp', alt: 'Dugi slojeviti ženski rez u salonu Ancy Friz', caption: 'Dugi slojevi' },
+  { id: 1, src: '/images/landing/ancy-friz-zenska-precizna-frizura-salon-sarajevo.webp', alt: 'Žena s modernom frizurom, ruke u kosi, u salonu Ancy Friz', caption: 'Moderni rez' },
   { id: 2, src: '/images/landing/ancy-friz-musko-sisanje-sarajevo.webp', alt: 'Muško šišanje u salonu Ancy Friz u Sarajevu', caption: 'Muško šišanje' },
   { id: 3, src: '/images/landing/ancy-friz-kratki-zenski-rez.webp', alt: 'Kratki ženski rez u salonu Ancy Friz', caption: 'Kratki rez' },
   { id: 4, src: '/images/landing/ancy-friz-dugi-zenski-rez-prirodni-slojevi.webp', alt: 'Dugi ženski rez s prirodnim slojevima', caption: 'Prirodni slojevi' },
@@ -48,7 +48,7 @@ export const homeGallery = [
 ];
 
 export const homeHeroImage = {
-  src: '/images/landing/ancy-friz-zenska-precizna-frizura-salon-sarajevo.webp',
-  width: 1200,
-  height: 1500,
+  src: '/images/landing/ancy-friz-zenski-dugi-slojeviti-rez.webp',
+  width: 1000,
+  height: 1501,
 };

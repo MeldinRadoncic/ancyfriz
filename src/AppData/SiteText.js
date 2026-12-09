@@ -27,7 +27,7 @@ export const SiteText = {
     lead: 'Pažljivo savjetovanje, precizan rez i njega koja traje. Svaka frizura prilagođena je vašem licu i načinu života.',
     cta: 'Zakaži termin',
     call: 'Pozovi nas',
-    alt: 'Žena s preciznom frizurom u salonu Ancy Friz u Sarajevu',
+    alt: 'Žena s dugom, uvijenom frizurom u salonu Ancy Friz u Sarajevu',
     chipTitle: 'Savjetovanje prije svake usluge',
     chipText: 'Svaki rez počinje razgovorom',
   },
