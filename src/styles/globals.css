@@ -111,7 +111,9 @@ html {
 
 .nav__link {
   position: relative;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
   padding-block: var(--space-1);
   font-family: var(--f-body);
   font-size: var(--fs-nav-link);
@@ -578,6 +580,7 @@ html {
 .hp-link {
   display: inline-flex;
   align-items: center;
+  min-height: var(--size-touch);
   gap: var(--space-1);
   font-family: var(--f-body);
   font-size: var(--fs-min);
@@ -1678,9 +1681,12 @@ html {
 }
 
 .site-footer__link {
+  display: inline-flex;
+  align-items: center;
+  min-height: var(--size-touch);
   font-family: var(--f-body);
-  font-size: 1rem;
-  font-weight: 600;
+  font-size: var(--fs-min);
+  font-weight: var(--fw-semibold);
   color: var(--c-ink);
   text-decoration: none;
   text-underline-offset: 4px;

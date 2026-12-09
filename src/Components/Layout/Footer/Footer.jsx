@@ -1,5 +1,5 @@
 import React from 'react';
-import { ContactData, FooterData, NavbarData, SocialMediaData } from '../../../AppData/Data';
+import { ContactData, FooterData, SocialMediaData } from '../../../AppData/Data';
 
 // Footer: every value comes from Data.js (FooterData, ContactData, NavbarData, SocialMediaData).
 const Footer = () => (
