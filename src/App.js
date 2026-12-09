@@ -13,6 +13,7 @@ import Footer from "./Components/Layout/Footer/Footer";
 import FooterBar from "./Components/Layout/Footer/FooterBar";
 import SiteCTA from "./Components/Layout/SiteCTA";
 import SiteLocation from "./Components/Layout/SiteLocation";
+import Meta from "./Components/Meta";
 
 function App() {
   // Initialize AOS library for animations
@@ -23,7 +24,8 @@ function App() {
 
   return (
     <>
-      
+      {/* Default metadata for every page. Pages override only what they pass in. */}
+      <Meta />
       {/* Navbar component contains the navigation links of the website. */}
       <Navbar />
       {/* Pages component contains all the routes of the website. */}

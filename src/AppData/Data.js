@@ -236,11 +236,6 @@ export const TestimonialsData = [
 
 // ---------- Site text: UI labels and copy (not contact details) ----------
 export const SiteText = {
-  meta: {
-    title: 'Ancy Friz – frizerski salon Sarajevo za žene i muškarce',
-    description: 'Precizno šišanje za žene i muškarce u Sarajevu. Savjetujemo prije svake usluge, a zatim zakažite termin u salonu Ancy Friz.',
-  },
-
   nav: {
     menu: 'Glavni meni',
     open: 'Otvori meni',

@@ -1,6 +1,5 @@
 import React from 'react';
 import Meta from '../../Meta';
-import { SiteText } from '../../../AppData/Data';
 import { ReducedMotionProvider } from '../../Sections/Reveal';
 import PageLayout from '../../Sections/PageLayout';
 import HeroBanner, { Marquee } from './HeroBanner';
@@ -13,7 +12,7 @@ import OurTestimonials from './OurTestimonials';
 
 const LandingPage = () => (
   <ReducedMotionProvider>
-    <Meta title={SiteText.meta.title} description={SiteText.meta.description} />
+    <Meta />
     <PageLayout>
       <HeroBanner />
       <Marquee />
