@@ -1,6 +1,7 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import Reveal from '../../Sections/Reveal';
+import Heading from '../../Sections/Heading';
 import ContactData from '../../../AppData/ContactData';
 import SiteText from '../../../AppData/SiteText';
 import { homeHeroImage } from '../../../AppData/HomeData';
@@ -15,10 +16,10 @@ const HeroBanner = () => {
       <div className='hp-container hp-hero__grid'>
         <Reveal className='hp-stack hp-hero__copy'>
           <p className='hp-eyebrow'>{SiteText.hero.eyebrow}</p>
-          <h1 id='hero-title' className='hp-title-xl hp-hero__title'>
+          <Heading level={1} id='hero-title' className='hp-hero__title'>
             <span>{SiteText.hero.title1}</span>
             <em>{SiteText.hero.title2}</em>
-          </h1>
+          </Heading>
           <p className='hp-lead'>{SiteText.hero.lead}</p>
           <div className='hp-actions'>
             <a className='btn-hp btn-hp--primary' href={ContactData.contactPage}>

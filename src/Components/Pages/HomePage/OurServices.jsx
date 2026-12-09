@@ -1,4 +1,5 @@
 import React from 'react';
+import Heading from '../../Sections/Heading';
 import { FaCut, FaTint, FaBrush, FaSun, FaMale, FaUserTie } from 'react-icons/fa';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
@@ -36,7 +37,7 @@ const OurServices = () => (
               <article className='hp-service'>
                 <span className='hp-service__num' aria-hidden='true'>{String(index + 1).padStart(2, '0')}</span>
                 <div className='hp-service__body'>
-                  <h3 className='hp-title-md'>{service.title}</h3>
+                  <Heading level={3}>{service.title}</Heading>
                   <p className='hp-text'>{service.text}</p>
                 </div>
                 <span className='hp-service__icon' aria-hidden='true'><Icon size={20} /></span>

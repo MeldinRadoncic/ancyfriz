@@ -1,4 +1,5 @@
 import React from 'react';
+import Heading from '../../Sections/Heading';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
@@ -19,7 +20,7 @@ const OurCommitment = () => (
         <li key={step.title} className='hp-step'>
           <Reveal delay={index * 0.12}>
             <span className='hp-step__dot' aria-hidden='true'>{index + 1}</span>
-            <h3 className='hp-title-md'>{step.title}</h3>
+            <Heading level={3}>{step.title}</Heading>
             <p className='hp-text'>{step.text}</p>
           </Reveal>
         </li>
