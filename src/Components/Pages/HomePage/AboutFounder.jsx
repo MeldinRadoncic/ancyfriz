@@ -6,14 +6,16 @@ const AboutFounder = () => (
   <section className='hp-section hp-section--cream' aria-labelledby='founder-title'>
     <div className='hp-container hp-founder'>
       <Reveal className='hp-founder__portrait'>
-        <img
-          src='/images/AnidaPage/anidaimamovicsalon.webp'
-          alt={SiteText.founder.alt}
-          width={1000}
-          height={1250}
-          loading='lazy'
-          decoding='async'
-        />
+        <div className='hp-founder__frame'>
+          <img
+            src='/images/AnidaPage/anidaimamovicsalon.webp'
+            alt={SiteText.founder.alt}
+            width={511}
+            height={650}
+            loading='lazy'
+            decoding='async'
+          />
+        </div>
       </Reveal>
 
       <Reveal delay={0.12} className='hp-stack'>

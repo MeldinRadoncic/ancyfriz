@@ -1141,24 +1141,31 @@ html {
   width: min(100%, 420px);
 }
 
-.hp-founder__portrait::before {
+.hp-founder__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 511 / 650;
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  background: var(--c-paper);
+  box-shadow: var(--shadow-elevated);
+}
+
+.hp-founder__frame::after {
   content: '';
   position: absolute;
-  inset: -14px -14px 14px 14px;
+  inset: 0;
+  border-radius: inherit;
   border: 1px solid var(--c-gold);
-  border-radius: 240px 240px var(--r-lg) var(--r-lg);
   pointer-events: none;
 }
 
-.hp-founder__portrait img {
-  position: relative;
+.hp-founder__frame img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: 240px 240px var(--r-lg) var(--r-lg);
-  box-shadow: var(--shadow-elevated);
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom center;
 }
 
 .hp-founder__quote {
