@@ -147,6 +147,7 @@ export const layout = {
   founderCols: '0.9fr 1.1fr',
   hoursCols: 'minmax(7.5rem, auto) auto',
   navGap: 'clamp(1.25rem, 1rem + 1.2vw, 2.75rem)',
+  locationCols: '1fr 1fr',
 };
 
 export const ratio = {
@@ -154,6 +155,7 @@ export const ratio = {
   landscape: '4 / 3',
   square: '1 / 1',
   founder: '511 / 650',
+  map: '4 / 3',
 };
 
 export const zIndex = {

@@ -32,6 +32,20 @@ export const SiteText = {
     chipText: 'Svaki rez počinje razgovorom',
   },
 
+  location: {
+    eyebrow: 'Lokacija',
+    title: 'Posjetite nas',
+    lead: 'Nalazimo se u srcu Dolac Malte. Svratite na konsultaciju ili nas pozovite prije dolaska.',
+    addressTitle: 'Adresa',
+    contactTitle: 'Kontakt',
+    hoursTitle: 'Radno vrijeme',
+    phoneLabel: 'Telefon',
+    emailLabel: 'Email',
+    mapsCta: 'Otvori u mapama',
+    mapTitle: 'Karta: lokacija salona Ancy Friz u Sarajevu',
+    mapsAria: 'Otvori adresu salona u Google mapama (otvara se u novom prozoru)',
+  },
+
   marquee: ['Šišanje', 'Balayage', 'Farbanje', 'Pramenovi', 'Svečane frizure', 'Njega kose'],
 
   services: {

@@ -12,6 +12,7 @@ import Navbar from "./Components/Layout/Navbar/Navbar";
 import Footer from "./Components/Layout/Footer/Footer";
 import FooterBar from "./Components/Layout/Footer/FooterBar";
 import SiteCTA from "./Components/Layout/SiteCTA";
+import SiteLocation from "./Components/Layout/SiteLocation";
 
 function App() {
   // Initialize AOS library for animations
@@ -27,6 +28,8 @@ function App() {
       <Navbar />
       {/* Pages component contains all the routes of the website. */}
       <Pages />
+      {/* SiteLocation shows the salon address, contact and hours on every page. */}
+      <SiteLocation />
       {/* SiteCTA is the closing call to action, shown on every page. */}
       <SiteCTA />
       {/* Footer component contains the footer of the website. */}

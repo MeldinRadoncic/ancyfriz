@@ -46,9 +46,9 @@ const Footer = () => (
         <div className='site-footer__col'>
           <h3 className='site-footer__heading'>Radno vrijeme</h3>
           <ul className='site-footer__hours'>
-            <li><span>Pon – Sub</span> 9:00 – 18:00</li>
-            <li><span>Nedjelja</span> 10:00 – 14:00</li>
-            <li><span>Utorak</span> Zatvoreno</li>
+            {ContactData.hours.map((row) => (
+              <li key={row.days}><span>{row.days}</span> {row.time}</li>
+            ))}
           </ul>
         </div>
 

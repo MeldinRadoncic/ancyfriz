@@ -1440,6 +1440,102 @@ html {
   display: block;
 }
 
+/* ---------- Location section ---------- */
+/* Centred below lg: info blocks, then the map. Info left and map right from lg up. */
+.hp-location__grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--space-6);
+  margin-top: var(--space-4);
+  justify-items: center;
+  text-align: center;
+}
+
+.hp-location__info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-5);
+  width: 100%;
+}
+
+.hp-location__block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  width: 100%;
+  max-width: var(--layout-text);
+}
+
+.hp-location__address {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  font-style: normal;
+}
+
+.hp-location__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hp-location__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-2);
+  padding-block: var(--space-1);
+  border-bottom: var(--border-width) solid var(--c-border);
+}
+
+.hp-location__map {
+  position: relative;
+  width: 100%;
+  aspect-ratio: var(--ratio-map);
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.hp-location__map iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+@media (min-width: 1024px) {
+  .hp-location__grid {
+    grid-template-columns: var(--layout-location-cols);
+    justify-items: stretch;
+    align-items: start;
+    gap: var(--space-8);
+    margin-top: var(--space-6);
+    text-align: left;
+  }
+
+  .hp-location__info {
+    align-items: flex-start;
+  }
+
+  .hp-location__block {
+    align-items: flex-start;
+    max-width: none;
+  }
+
+  .hp-location__block .btn-hp {
+    align-self: flex-start;
+  }
+}
+
 /* ---------- Footer (white) ---------- */
 .site-footer {
   background: var(--c-paper);
