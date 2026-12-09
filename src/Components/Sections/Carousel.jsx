@@ -2,7 +2,7 @@ import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { FaArrowLeft, FaArrowRight, FaPause, FaPlay } from 'react-icons/fa';
 import Button from './Button';
 import { useReducedMotion } from 'framer-motion';
-import SiteText from '../../AppData/SiteText';
+import { SiteText } from '../../AppData/Data';
 
 const AUTOPLAY_MS = 5000;
 

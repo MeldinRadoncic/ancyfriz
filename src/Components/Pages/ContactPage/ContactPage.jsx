@@ -10,7 +10,7 @@ import Input from "../../Input";
 import Button from "../../Button";
 import Loading from "../../Loading";
 import validateFormFields from "../../../utils/validateFormFields";
-import SocialMediaData from "../../../AppData/SocialMediaData";
+import { SocialMediaData } from "../../../AppData/Data";
 import Meta from "../../Meta";
 
 const ContactPage = () => {

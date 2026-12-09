@@ -2,9 +2,9 @@ import React from 'react';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
-import SiteText from '../../../AppData/SiteText';
-import ContactData from '../../../AppData/ContactData';
-import { homeGallery } from '../../../AppData/HomeData';
+import { SiteText } from '../../../AppData/Data';
+import { ContactData } from '../../../AppData/Data';
+import { GalleryData  } from '../../../AppData/Data';
 
 // Gallery: a static editorial grid (not a carousel), so every photo is seen at once.
 const Gallery = () => (
@@ -29,7 +29,7 @@ const Gallery = () => (
     />
 
     <ul className='hp-gallery-grid'>
-      {homeGallery.map((item, index) => (
+      {GalleryData.map((item, index) => (
         <li key={item.id} className={`hp-gallery-grid__item hp-gallery-grid__item--${index + 1}`}>
           <Reveal delay={index * 0.08} className='hp-gallery-grid__reveal'>
             <figure className='hp-gallery-card'>

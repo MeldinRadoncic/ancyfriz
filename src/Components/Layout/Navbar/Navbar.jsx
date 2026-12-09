@@ -3,11 +3,10 @@ import { NavLink } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { FaBars, FaPhone, FaTimes } from 'react-icons/fa';
 import Button from '../../Sections/Button';
-import SiteText from '../../../AppData/SiteText';
-import ContactData from '../../../AppData/ContactData';
+import { ContactData, NavbarData, SiteText } from '../../../AppData/Data';
 import { motion as motionTokens } from '../../../styles/styles';
 
-const NAV_ITEMS = SiteText.nav.links;
+const NAV_ITEMS = NavbarData;
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);

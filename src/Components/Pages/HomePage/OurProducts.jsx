@@ -3,9 +3,9 @@ import PageSection from '../../Sections/PageSection';
 import Button from '../../Sections/Button';
 import SectionHeader from '../../Sections/SectionHeader';
 import Carousel from '../../Sections/Carousel';
-import SiteText from '../../../AppData/SiteText';
-import ContactData from '../../../AppData/ContactData';
-import OurProductsData from '../../../AppData/OurProductsData';
+import { SiteText } from '../../../AppData/Data';
+import { ContactData } from '../../../AppData/Data';
+import { ProductsData } from '../../../AppData/Data';
 
 const OurProducts = () => (
   <PageSection labelledBy='products-title'>
@@ -17,7 +17,7 @@ const OurProducts = () => (
     />
 
     <Carousel label={SiteText.products.title}>
-      {OurProductsData.map((product) => (
+      {ProductsData.map((product) => (
         <figure key={product.id} className='hp-product-card'>
           <div className='hp-product-card__media'>
             <img src={product.img} alt={product.alt || product.title} width={1000} height={1000} loading='lazy' decoding='async' />

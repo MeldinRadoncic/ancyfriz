@@ -5,8 +5,8 @@ import Heading from './Heading';
 import Paragraph from './Paragraph';
 import PageSection from './PageSection';
 import SectionHeader from './SectionHeader';
-import SiteText from '../../AppData/SiteText';
-import ContactData from '../../AppData/ContactData';
+import { SiteText } from '../../AppData/Data';
+import { ContactData } from '../../AppData/Data';
 
 // Salon location: address, phone, email and opening hours. Every value comes from
 // ContactData, so a change there updates this section and the footer.

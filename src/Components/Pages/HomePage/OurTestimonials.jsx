@@ -4,8 +4,8 @@ import PageSection from '../../Sections/PageSection';
 import Paragraph from '../../Sections/Paragraph';
 import SectionHeader from '../../Sections/SectionHeader';
 import Carousel from '../../Sections/Carousel';
-import SiteText from '../../../AppData/SiteText';
-import OurTestimonialsData from '../../../AppData/OurTestimonialsData';
+import { SiteText } from '../../../AppData/Data';
+import { TestimonialsData } from '../../../AppData/Data';
 
 const OurTestimonials = () => (
   <PageSection labelledBy='testimonials-title'>
@@ -16,7 +16,7 @@ const OurTestimonials = () => (
     />
 
     <Carousel label={SiteText.testimonials.title}>
-      {OurTestimonialsData.map((testimonial) => (
+      {TestimonialsData.map((testimonial) => (
         <figure key={testimonial.id} className='hp-quote-card'>
           <div className='hp-quote-card__stars' role='img' aria-label={SiteText.testimonials.stars}>
             {Array.from({ length: testimonial.stars }).map((_, i) => (

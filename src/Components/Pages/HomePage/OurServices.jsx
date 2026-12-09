@@ -6,9 +6,9 @@ import { FaCut, FaTint, FaBrush, FaSun, FaMale, FaUserTie } from 'react-icons/fa
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
-import SiteText from '../../../AppData/SiteText';
-import ContactData from '../../../AppData/ContactData';
-import { homeServices } from '../../../AppData/HomeData';
+import { SiteText } from '../../../AppData/Data';
+import { ContactData } from '../../../AppData/Data';
+import { ServicesData  } from '../../../AppData/Data';
 
 const ICONS = { cut: FaCut, tint: FaTint, brush: FaBrush, sun: FaSun, male: FaMale, beard: FaUserTie };
 
@@ -31,7 +31,7 @@ const OurServices = () => (
     />
 
     <ol className='hp-services__list'>
-      {homeServices.map((service, index) => {
+      {ServicesData.map((service, index) => {
         const Icon = ICONS[service.icon];
         return (
           <li key={service.id} className='hp-services__row'>

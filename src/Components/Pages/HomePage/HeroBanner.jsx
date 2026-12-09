@@ -4,9 +4,9 @@ import Reveal from '../../Sections/Reveal';
 import Paragraph from '../../Sections/Paragraph';
 import Button from '../../Sections/Button';
 import Heading from '../../Sections/Heading';
-import ContactData from '../../../AppData/ContactData';
-import SiteText from '../../../AppData/SiteText';
-import { homeHeroImage } from '../../../AppData/HomeData';
+import { ContactData } from '../../../AppData/Data';
+import { SiteText } from '../../../AppData/Data';
+import { HeroImageData  } from '../../../AppData/Data';
 
 const HeroBanner = () => {
   const frameRef = useRef(null);
@@ -36,10 +36,10 @@ const HeroBanner = () => {
         <Reveal delay={0.15} className='hp-hero__media'>
           <div className='hp-hero__frame' ref={frameRef}>
             <motion.img
-              src={homeHeroImage.src}
+              src={HeroImageData.src}
               alt={SiteText.hero.alt}
-              width={homeHeroImage.width}
-              height={homeHeroImage.height}
+              width={HeroImageData.width}
+              height={HeroImageData.height}
               fetchpriority='high'
               decoding='async'
               style={{ y: imageY }}

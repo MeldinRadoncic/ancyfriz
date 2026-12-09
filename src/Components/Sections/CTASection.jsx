@@ -3,8 +3,8 @@ import Reveal from './Reveal';
 import Button from './Button';
 import PageSection from './PageSection';
 import SectionHeader from './SectionHeader';
-import SiteText from '../../AppData/SiteText';
-import ContactData from '../../AppData/ContactData';
+import { SiteText } from '../../AppData/Data';
+import { ContactData } from '../../AppData/Data';
 
 // Closing call to action. Works on any page with no props: it uses the default
 // text and contact links from AppData. A page can override any of them.

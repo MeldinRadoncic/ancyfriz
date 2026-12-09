@@ -1,6 +1,6 @@
 import React from 'react';
 import Meta from '../../Meta';
-import SiteText from '../../../AppData/SiteText';
+import { SiteText } from '../../../AppData/Data';
 import { ReducedMotionProvider } from '../../Sections/Reveal';
 import PageLayout from '../../Sections/PageLayout';
 import HeroBanner, { Marquee } from './HeroBanner';

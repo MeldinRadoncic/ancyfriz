@@ -4,7 +4,7 @@ import Paragraph from '../../Sections/Paragraph';
 import Button from '../../Sections/Button';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
-import SiteText from '../../../AppData/SiteText';
+import { SiteText } from '../../../AppData/Data';
 
 const AboutFounder = () => (
   <PageSection tone='cream' labelledBy='founder-title' innerClassName='hp-founder'>

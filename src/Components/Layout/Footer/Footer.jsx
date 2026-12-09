@@ -1,17 +1,14 @@
 import React from 'react';
-import SocialMediaData from '../../../AppData/SocialMediaData';
-import NavbarData from '../../../AppData/NavbarData';
-import ContactData from '../../../AppData/ContactData';
+import { ContactData, FooterData, NavbarData, SocialMediaData } from '../../../AppData/Data';
 
+// Footer: every value comes from Data.js (FooterData, ContactData, NavbarData, SocialMediaData).
 const Footer = () => (
   <footer className='site-footer'>
     <div className='site-footer__inner'>
       <div className='site-footer__grid'>
         <div className='site-footer__col'>
-          <h2 className='site-footer__brand'>Ancy Friz</h2>
-          <p className='site-footer__text'>
-            Frizerski salon u Sarajevu za žene i muškarce. Savjetujemo prije svake usluge.
-          </p>
+          <h2 className='site-footer__brand'>{FooterData.brand}</h2>
+          <p className='site-footer__text'>{FooterData.tagline}</p>
           <ul className='site-footer__social'>
             {SocialMediaData.map((social) => (
               <li key={social.id}>
@@ -24,7 +21,7 @@ const Footer = () => (
         </div>
 
         <div className='site-footer__col'>
-          <h3 className='site-footer__heading'>Posjetite nas</h3>
+          <h3 className='site-footer__heading'>{FooterData.visitTitle}</h3>
           <address className='site-footer__text site-footer__address'>
             <span>{ContactData.street}</span>
             <span>{ContactData.district}</span>
@@ -33,18 +30,18 @@ const Footer = () => (
           </address>
           <div className='site-footer__contact'>
             <div>
-              <p className='site-footer__label'>Telefon</p>
+              <p className='site-footer__label'>{FooterData.phoneLabel}</p>
               <a className='site-footer__link' href={ContactData.phoneHref}>{ContactData.phone}</a>
             </div>
             <div>
-              <p className='site-footer__label'>Email</p>
+              <p className='site-footer__label'>{FooterData.emailLabel}</p>
               <a className='site-footer__link site-footer__email' href={`mailto:${ContactData.email}`}>{ContactData.email}</a>
             </div>
           </div>
         </div>
 
         <div className='site-footer__col'>
-          <h3 className='site-footer__heading'>Radno vrijeme</h3>
+          <h3 className='site-footer__heading'>{FooterData.hoursTitle}</h3>
           <ul className='site-footer__hours'>
             {ContactData.hours.map((row) => (
               <li key={row.days}><span>{row.days}</span> {row.time}</li>
@@ -53,11 +50,11 @@ const Footer = () => (
         </div>
 
         <div className='site-footer__col'>
-          <h3 className='site-footer__heading'>Brze veze</h3>
+          <h3 className='site-footer__heading'>{FooterData.quickLinksTitle}</h3>
           <ul className='site-footer__links'>
-            {NavbarData.slice(0, 4).map((page) => (
-              <li key={page.id}>
-                <a className='site-footer__link' href={page.link}>{page.title}</a>
+            {FooterData.quickLinks.map((item) => (
+              <li key={item.id}>
+                <a className='site-footer__link' href={item.to}>{item.label}</a>
               </li>
             ))}
           </ul>

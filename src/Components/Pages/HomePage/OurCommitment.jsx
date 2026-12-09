@@ -5,8 +5,8 @@ import Button from '../../Sections/Button';
 import Reveal from '../../Sections/Reveal';
 import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
-import SiteText from '../../../AppData/SiteText';
-import ContactData from '../../../AppData/ContactData';
+import { SiteText } from '../../../AppData/Data';
+import { ContactData } from '../../../AppData/Data';
 
 const OurCommitment = () => (
   <PageSection tone='ink' labelledBy='commitment-title'>
