@@ -10,7 +10,6 @@ import Gallery from './Gallery';
 import OurProducts from './OurProducts';
 import AboutFounder from './AboutFounder';
 import OurTestimonials from './OurTestimonials';
-import CTA from './CTA';
 
 const LandingPage = () => (
   <ReducedMotionProvider>
@@ -24,7 +23,6 @@ const LandingPage = () => (
       <OurProducts />
       <AboutFounder />
       <OurTestimonials />
-      <CTA />
     </PageLayout>
   </ReducedMotionProvider>
 );

@@ -11,6 +11,7 @@ import Pages from "./Components/Routes/Pages";
 import Navbar from "./Components/Layout/Navbar/Navbar";
 import Footer from "./Components/Layout/Footer/Footer";
 import FooterBar from "./Components/Layout/Footer/FooterBar";
+import SiteCTA from "./Components/Layout/SiteCTA";
 
 function App() {
   // Initialize AOS library for animations
@@ -26,6 +27,8 @@ function App() {
       <Navbar />
       {/* Pages component contains all the routes of the website. */}
       <Pages />
+      {/* SiteCTA is the closing call to action, shown on every page. */}
+      <SiteCTA />
       {/* Footer component contains the footer of the website. */}
       <Footer />
       {/* FooterBar component contains the footer bar of the website. */}

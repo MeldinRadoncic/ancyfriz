@@ -3,7 +3,6 @@ import React from "react";
 import Layout from "../../Layout/Layout";
 import Section from "../../Section";
 import ReusableBanner from "../../ReusableBanner";
-import CTA from "../../../Components/Pages/HomePage/CTA";
 import ImageTextBlock from "../../../Components/ImageTextBlock";
 import Card from "../../../Components/Card";
 import {AboutPageData, AboutPageDataCards} from "../../../AppData/AboutPage/AboutPageData";
@@ -55,7 +54,6 @@ const AboutPage = () => {
           {/* CTA Section */}
           <div className="mt-16 text-center"></div>
         </div>
-        <CTA />
             
       </Section>
     </Layout>

@@ -128,7 +128,7 @@ html {
   right: 0;
   bottom: 0;
   height: var(--space-hairline);
-  background: var(--c-goldText);
+  background: var(--c-gold-text);
   transform: scaleX(0);
   transform-origin: right;
   transition: transform var(--d-base) var(--ease);
@@ -246,7 +246,7 @@ html {
 }
 
 .nav__drawer-link[aria-current='page'] {
-  color: var(--c-goldText);
+  color: var(--c-gold-text);
 }
 
 .nav__drawer-foot {
@@ -289,7 +289,7 @@ html {
   /* Colour roles. Light sections use the defaults; dark sections switch them. */
   --hp-fg: var(--c-text);
   --hp-fg-muted: var(--c-muted);
-  --hp-accent: var(--c-goldText);
+  --hp-accent: var(--c-gold-text);
 }
 
 .hp-section {
@@ -304,8 +304,8 @@ html {
 }
 
 .hp-section--ink {
-  --hp-fg: var(--c-textOnDark);
-  --hp-fg-muted: var(--c-textOnDark);
+  --hp-fg: var(--c-text-on-dark);
+  --hp-fg-muted: var(--c-text-on-dark);
   --hp-accent: var(--c-gold);
   background: var(--c-ink);
   overflow: hidden;
@@ -511,7 +511,7 @@ html {
 }
 
 .btn-hp--gold:hover {
-  background: var(--c-goldSoft);
+  background: var(--c-gold-soft);
 }
 
 .btn-hp--outline {
@@ -664,7 +664,7 @@ html {
 
 .hp-hero__title em {
   font-style: italic;
-  color: var(--c-goldText);
+  color: var(--c-gold-text);
 }
 
 .hp-hero__media {
@@ -875,7 +875,7 @@ html {
   font-size: var(--fs-title-sm);
   font-style: italic;
   line-height: var(--lh-snug);
-  color: var(--c-goldText);
+  color: var(--c-gold-text);
   min-width: 2.25ch;
 }
 
@@ -1511,7 +1511,7 @@ html {
   font-weight: 700;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--c-goldText);
+  color: var(--c-gold-text);
 }
 
 .site-footer__text,
@@ -1593,7 +1593,7 @@ html {
 }
 
 .site-footer__link:hover {
-  color: var(--c-goldText);
+  color: var(--c-gold-text);
   text-decoration: underline;
 }
 

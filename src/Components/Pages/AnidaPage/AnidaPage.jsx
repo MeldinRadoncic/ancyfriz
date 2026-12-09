@@ -4,7 +4,6 @@ import Section from "../../Section";
 import AnidaPageData from "../../../AppData/AnidaPageData";
 import ReusableBanner from "../../ReusableBanner";
 import ImageTextBlock from "../../ImageTextBlock";
-import CTA from "../../../Components/Pages/HomePage/CTA";
 import Meta from "../../Meta";
 
 const AnidaPage = () => {
@@ -39,7 +38,6 @@ const AnidaPage = () => {
         {/* CTA Section */}
         <div className='mt-16 text-center'></div>
 
-        <CTA />
       </Section>
     </>
   );
