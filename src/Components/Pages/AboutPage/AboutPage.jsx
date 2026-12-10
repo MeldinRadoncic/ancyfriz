@@ -43,7 +43,7 @@ const AboutPage = () => (
     />
     <PageLayout>
       <PageSection tone='light' labelledBy='about-hero-title'>
-        <div className='hp-about-hero'>
+        <div className='hp-intro-split'>
           <Reveal className='hp-stack'>
             <Paragraph variant='eyebrow'>O nama · Sarajevo</Paragraph>
             <Heading level={1} id='about-hero-title'>Frizura koja pristaje vama.</Heading>
@@ -51,7 +51,7 @@ const AboutPage = () => (
               Ancy Friz je frizerski salon na Dolac Malti, gdje svaka usluga počinje razgovorom o vama, vašoj kosi i vašem stilu.
             </Paragraph>
           </Reveal>
-          <div className='hp-about-media'>
+          <div className='hp-media'>
             <img
               src='/images/AboutPage/frizerski-salon-ancy-friz-sarajevo.webp'
               alt='Unutrašnjost frizerskog salona Ancy Friz u Sarajevu, na Dolac Malti, s foteljama za šišanje'
@@ -107,7 +107,7 @@ const AboutPage = () => (
           title='Ono u čemu smo dosljedni.'
           layout='split'
           actions={(
-            <div className='hp-about-media'>
+            <div className='hp-media'>
               <img
                 src='/images/AboutPage/proizvodi-za-njegu-kose-ancy-friz.webp'
                 alt='Profesionalni proizvodi za njegu kose koje koristi frizerski salon Ancy Friz u Sarajevu'
