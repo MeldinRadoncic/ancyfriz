@@ -10,7 +10,7 @@ import { motion } from '../../../styles/styles';
 
 // Page-only copy lives in this file. Photos are placeholders from the salon's own work
 // and will be replaced with new images later.
-const HERO_IMAGE = '/images/ServicesPage/usluge-hero-ancy-friz-sarajevo.webp';
+const HERO_IMAGE = '/images/ServicesPage/sisanje-duga-i-kratka-kosa-zene-ancy-friz-sarajevo.webp';
 
 const SERVICES = [
   {
@@ -18,10 +18,10 @@ const SERVICES = [
     title: 'Šišanje za žene',
     text: 'Od kratkih do dugih frizura. Prvo savjetujemo, pa biramo oblik koji prati vaše lice i tip kose.',
     tags: ['Slojevi', 'Stepenaste frizure', 'Paž', 'Šiške'],
-    image: '/images/ServicesPage/zensko-sisanje-ancy-friz-sarajevo.webp',
-    alt: 'Ženska frizura s mekim slojevima u frizerskom salonu Ancy Friz u Sarajevu',
-    width: 1000,
-    height: 1250,
+    image: '/images/ServicesPage/frizer-sekcionira-balayage-kosu-ancy-friz-sarajevo.webp',
+    alt: 'Frizer sekcionira kosu klijentice češljem prije šišanja u salonu Ancy Friz u Sarajevu',
+    width: 900,
+    height: 1125,
   },
   {
     id: 'musko-sisanje',
@@ -38,20 +38,20 @@ const SERVICES = [
     title: 'Balayage',
     text: 'Prirodni preljevi boje koji daju dubinu i svjetlost. Nijansu prilagođavamo tonu kože i stanju kose.',
     tags: ['Topli tonovi', 'Preljevi', 'Osvijetljeni vrhovi'],
-    image: '/images/ServicesPage/balayage-ancy-friz-sarajevo.webp',
-    alt: 'Balayage duge kose sa svijetlim preljevima u salonu Ancy Friz u Sarajevu',
+    image: '/images/ServicesPage/balayage-zlatno-plava-kosa-puna-volumena-ancy-friz-sarajevo.webp',
+    alt: 'Balayage zlatno-plave kose s prirodnim valovima i punim volumenom u salonu Ancy Friz u Sarajevu',
     width: 900,
-    height: 1116,
+    height: 1125,
   },
   {
     id: 'farbanje',
     title: 'Farbanje kose',
     text: 'Pune nijanse, od toplih bakrenih do hladnih plavih tonova. Prvo analiziramo kosu, pa tek onda biramo boju.',
     tags: ['Puno farbanje', 'Bakreni tonovi', 'Nijansiranje'],
-    image: '/images/ServicesPage/farbanje-kose-ancy-friz-sarajevo.webp',
-    alt: 'Farbana duga kosa u toplim bakrenim nijansama u salonu Ancy Friz u Sarajevu',
+    image: '/images/ServicesPage/farbanje-mijesanje-boje-na-radnom-stolu-ancy-friz-sarajevo.webp',
+    alt: 'Frizerka miješa boju za farbanje kose na radnom stolu s tubama i kistovima u salonu Ancy Friz u Sarajevu',
     width: 900,
-    height: 1110,
+    height: 1125,
   },
   {
     id: 'pletenice',
@@ -102,9 +102,9 @@ const ServicesPage = () => (
           <div className='hp-media'>
             <img
               src={HERO_IMAGE}
-              alt='Žena s dugom, sjajnom frizurom u salonu Ancy Friz u Sarajevu'
+              alt='Žena s dugom, valovitom frizurom u toplom svjetlu, Ancy Friz Sarajevo'
               width={900}
-              height={1101}
+              height={1125}
               loading='eager'
               decoding='async'
             />
