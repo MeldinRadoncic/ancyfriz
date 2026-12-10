@@ -1756,3 +1756,35 @@ html {
   font-size: 1rem;
   color: var(--c-muted);
 }
+
+/* About page: photo frame for the hero and products images. Sizes come from tokens. */
+.hp-about-media {
+  overflow: hidden;
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-soft);
+}
+
+.hp-about-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--ratio-portrait);
+  object-fit: cover;
+}
+
+.hp-about-hero {
+  display: grid;
+  gap: var(--space-6);
+  align-items: center;
+  justify-items: center;
+  text-align: center;
+}
+
+@media (min-width: 1024px) {
+  .hp-about-hero {
+    grid-template-columns: var(--layout-hero-cols);
+    gap: var(--space-10);
+    justify-items: stretch;
+    text-align: left;
+  }
+}

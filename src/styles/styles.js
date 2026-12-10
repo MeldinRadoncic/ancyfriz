@@ -216,6 +216,7 @@ export const motion = {
   marquee: '38s',
   revealOffset: 24, // px a block travels up when it reveals
   revealMargin: '-60px', // viewport margin before a reveal starts
+  stagger: 0.12, // seconds between items that reveal one after another
   distance: {
     nudge: '4px',
     lift: '-2px',

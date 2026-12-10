@@ -12,7 +12,7 @@ export const ContactData = {
   street: 'Paromlinska 33',
   district: 'Dolac Malta',
   city: 'Sarajevo 71000',
-  country: 'Bosnia and Herzegovina',
+  country: 'Bosna i Hercegovina',
   address: 'Paromlinska 33, 71000 Sarajevo',
   instagram: 'https://www.instagram.com/ancyfriz',
   facebook: 'https://www.facebook.com/ancyfriz',
@@ -67,7 +67,7 @@ export const SocialMediaData = [
     id: 5,
     icon: <FaPhone size={socialIconSize} />,
     link: 'tel:+38762741146',
-    title: 'Call Us',
+    title: 'Pozovite nas',
   },
 ];
 

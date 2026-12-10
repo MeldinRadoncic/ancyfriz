@@ -7,6 +7,7 @@ import PageSection from '../../Sections/PageSection';
 import SectionHeader from '../../Sections/SectionHeader';
 import { SiteText } from '../../../AppData/Data';
 import { ContactData } from '../../../AppData/Data';
+import { motion } from '../../../styles/styles';
 
 const OurCommitment = () => (
   <PageSection tone='ink' labelledBy='commitment-title'>
@@ -20,7 +21,7 @@ const OurCommitment = () => (
     <ol className='hp-steps'>
       {SiteText.commitment.steps.map((step, index) => (
         <li key={step.title} className='hp-step'>
-          <Reveal delay={index * 0.12}>
+          <Reveal delay={index * motion.stagger}>
             <span className='hp-step__dot' aria-hidden='true'>{index + 1}</span>
             <Heading level={3}>{step.title}</Heading>
             <Paragraph>{step.text}</Paragraph>

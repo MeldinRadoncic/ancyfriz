@@ -11,7 +11,7 @@ const iconColor = "#B78E74"; // accent-rose-gold
 const AboutPageData = [
   {
     id: 1,
-    imageSrc: "./images/AboutPage/ancyfrizsalon.avif",
+    imageSrc: "./images/AboutPage/frizerski-salon-ancy-friz-sarajevo.webp",
     altText: "O nama - frizerski salon AncyFriz",
     title: "Naša Priča",
     description:
@@ -19,7 +19,7 @@ const AboutPageData = [
   },
   {
     id: 2,
-    imageSrc: "./images/AboutPage/Products.webp",
+    imageSrc: "./images/AboutPage/proizvodi-za-njegu-kose-ancy-friz.webp",
     altText: "Pregled naših proizvoda",
     title: "Koristimo samo najbolje proizvode",
     description:
