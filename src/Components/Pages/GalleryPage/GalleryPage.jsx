@@ -32,7 +32,7 @@ const PHOTOS = [
 
 const LIGHTBOX_ITEMS = PHOTOS.map((photo) => ({ ...photo, width: 800 }));
 
-const HERO_PHOTO = { src: '/images/GalleryPage/duga-ravna-kosa-smeda-osmijeh-ancy-friz-sarajevo.webp', alt: 'Žena s dugom ravnom smeđom kosom u salonu Ancy Friz u Sarajevu', width: 800, height: 979 };
+const HERO_PHOTO = { src: '/images/GalleryPage/duga-valovita-balayage-kosa-zena-ancy-friz-sarajevo.webp', alt: 'Žena s dugom valovitom balayage kosom u toplim zlatnim nijansama, u kremastoj jakni, Ancy Friz Sarajevo', width: 900, height: 1125 };
 
 const GalleryPage = () => {
   const [openIndex, setOpenIndex] = useState(null);
