@@ -11,7 +11,7 @@ const AboutFounder = () => (
     <Reveal className='hp-founder__portrait'>
       <div className='hp-founder__frame'>
         <img
-          src='/images/AnidaPage/anidaimamovicsalon.webp'
+          src='/images/AboutPage/anida-vlasnica-frizerski-salon-sarajevo.webp'
           alt={SiteText.founder.alt}
           width={511}
           height={650}
@@ -29,7 +29,7 @@ const AboutFounder = () => (
       title={SiteText.founder.title}
       actions={(
         <div className='hp-actions'>
-          <Button variant='primary' href='/anidaimamovic'>{SiteText.founder.cta}</Button>
+          <Button variant='primary' href='/anida'>{SiteText.founder.cta}</Button>
         </div>
       )}
     >

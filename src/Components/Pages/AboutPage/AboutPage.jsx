@@ -95,7 +95,7 @@ const AboutPage = () => (
           <Paragraph variant='pullquote'>“{SiteText.founder.quote}”</Paragraph>
           <Paragraph variant='strong'>{FOUNDER_FIRST_NAME}</Paragraph>
           <div className='hp-actions'>
-            <Button variant='light' href='/anidaimamovic'>{SiteText.founder.cta}</Button>
+            <Button variant='light' href='/anida'>{SiteText.founder.cta}</Button>
           </div>
         </Reveal>
       </PageSection>

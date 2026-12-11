@@ -2,6 +2,7 @@ import React from "react";
 import {
   Routes,
   Route,
+  Navigate,
 } from "react-router-dom";
 
 import LandingPage from "../Pages/HomePage/LandingPage.jsx";
@@ -24,7 +25,9 @@ const Pages = () => {
       <Route path='/onama/' element={<AboutUs />} />
       <Route path='/usluge' element={<ServicesPage />} />
       <Route path='/galerija' element={<GalleryPage />} />
-            <Route path='/anidaimamovic' element={<AnidaPage />}/> 
+            <Route path='/anida' element={<AnidaPage />}/>
+            {/* Old founder URL: production redirects it with vercel.json; this keeps it working locally too. */}
+            <Route path='/anidaimamovic' element={<Navigate to='/anida' replace />}/>
             <Route path='/kontakt' element={<ContactPage />}/> 
             <Route path='/privacy-policy' element={<PrivacyPolicyPage />}/>
       <Route path='*' element={<NoMatchPage />} /> 
