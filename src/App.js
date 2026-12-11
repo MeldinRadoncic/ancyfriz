@@ -25,7 +25,7 @@ function App() {
   return (
     <>
       {/* Default metadata for every page. Pages override only what they pass in. */}
-      <Meta />
+      <Meta canonical={false} />
       {/* Navbar component contains the navigation links of the website. */}
       <Navbar />
       {/* Pages component contains all the routes of the website. */}

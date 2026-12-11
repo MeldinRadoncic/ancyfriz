@@ -67,6 +67,7 @@ const Meta = ({
   description = metaDefaults.description,
   keywords = metaDefaults.keywords,
   index = metaDefaults.robots.index,
+  canonical = true, // App.js turns this off for its global Meta so a page's own Meta decides
   follow = metaDefaults.robots.follow,
   image = metaDefaults.ogImage,
   structuredData = true,
@@ -89,7 +90,7 @@ const Meta = ({
       <meta name='author' content={metaDefaults.author} />
       <meta name='robots' content={`${index}, ${follow}`} />
       <meta name='theme-color' content={metaDefaults.themeColor} />
-      {index !== 'noindex' && <link rel='canonical' href={url} />}
+      {canonical && index !== 'noindex' && <link rel='canonical' href={url} />}
       <link rel='icon' href={metaDefaults.favicon} />
       {verification.google && <meta name='google-site-verification' content={verification.google} />}
       {verification.bing && <meta name='msvalidate.01' content={verification.bing} />}

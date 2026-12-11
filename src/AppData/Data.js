@@ -344,3 +344,41 @@ export const LightboxText = {
   prev: 'Prethodna fotografija',
   next: 'Sljedeća fotografija',
 };
+
+// ---------- Privacy policy text (used only by the privacy policy page) ----------
+export const PrivacyPolicyData = {
+  intro: 'Ovo je politika privatnosti web stranice',
+  effectiveDate: '11/12/2026',
+  sections: [
+    {
+      title: '1. Prikupljanje ličnih podataka',
+      paragraphs: ['Naša web stranica, Ancy Friz, prikuplja određene lične podatke putem kontakt forme na web stranici. Ovi podaci uključuju:'],
+      items: ['Ime', 'Email adresa', 'Broj telefona', 'Korisničko pitanje ili komentar'],
+    },
+    {
+      title: '2. Svrha prikupljanja podataka',
+      paragraphs: ['Prikupljeni lični podaci koriste se isključivo za slanje odgovora na korisničke upite i poboljšanje kvaliteta naše web stranice putem Google Analytics-a.'],
+    },
+    {
+      title: '3. Korištenje i dijeljenje podataka',
+      paragraphs: ['Svi prikupljeni lični podaci tretirat će se kao povjerljivi i neće biti dijeljeni s trećim stranama bez izričitog pristanka korisnika. Podaci se koriste samo za potrebe odgovaranja na upite i analize web stranice.'],
+    },
+    {
+      title: '4. Zaštita podataka',
+      paragraphs: ['Osiguravamo da su lični podaci korisnika zaštićeni od neovlaštenog pristupa i zloupotrebe. Podaci iz kontakt forme šalju se putem sigurne veze (HTTPS) i sigurno se pohranjuju.'],
+    },
+    {
+      title: '5. Kolačići',
+      paragraphs: ['Naša web stranica može koristiti kolačiće za poboljšanje korisničkog iskustva i analizu prometa. Korisnici mogu upravljati postavkama kolačića u svojim preglednicima.'],
+    },
+    {
+      title: '6. Korisnička prava',
+      paragraphs: ['Korisnici imaju pravo pristupa, ispravke i brisanja svojih ličnih podataka. Također imaju pravo prigovora na obradu tih podataka.'],
+    },
+    {
+      title: '7. Kontakt',
+      paragraphs: ['Za pitanja ili ostvarivanje prava vezanih za privatnost, korisnici se mogu obratiti vlasnici salona Ancy Friz na broj telefona ili putem emaila:'],
+      showContact: true,
+    },
+  ],
+};
