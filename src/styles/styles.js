@@ -22,6 +22,7 @@ export const colors = {
   ringEmerald: 'rgba(45, 90, 61, 0.15)', // status dot halo
   goldLine: 'rgba(212, 175, 55, 0.35)', // thin gold rule
   lightLine: 'rgba(245, 245, 245, 0.4)', // outline on dark backgrounds
+  overlay: 'rgba(15, 17, 23, 0.94)', // full-screen photo zoom window
 };
 
 export const fonts = {
@@ -163,6 +164,7 @@ export const zIndex = {
   backdrop: '55',
   drawer: '58',
   nav: '60',
+  lightbox: '70',
 };
 
 export const blur = {

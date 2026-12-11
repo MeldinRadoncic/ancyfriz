@@ -19,7 +19,8 @@ The project is being cleaned up now, and the whole website will be redesigned la
 
 ## Where things live
 
-- Page content: `src/AppData/*` (services, products, gallery, testimonials, navbar, social links). Edit content here, not in JSX.
+- Homepage content: `src/AppData/Data.js` only. Edit homepage text and data here.
+- Other pages (About, Services, Gallery, etc.): their content lives directly in the page file, `src/Components/Pages/<Name>/<Name>.jsx`. Do not add their content to `src/AppData/`.
 - Pages: `src/Components/Pages/<Name>/`. Homepage sections: `src/Components/Pages/HomePage/`.
 - Reusable components: `src/Components/` (Button, Section, Card, Titles, etc.)
 - Styles: `src/App.css` and `src/styles/*.css`. Brand colours and fonts are Tailwind tokens in `tailwind.config.js`.

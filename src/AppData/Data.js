@@ -337,3 +337,10 @@ export const SiteText = {
     play: 'Pokreni automatsko izmjenjivanje',
   },
 };
+
+// ---------- Photo zoom window labels (shared by every page with a lightbox) ----------
+export const LightboxText = {
+  close: 'Zatvori',
+  prev: 'Prethodna fotografija',
+  next: 'Sljedeća fotografija',
+};

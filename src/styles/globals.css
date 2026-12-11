@@ -1855,3 +1855,122 @@ html {
     order: 2;
   }
 }
+
+/* ---------- Photo zoom window (Lightbox) ---------- */
+/* The page locks its scroll while the window is open. */
+html.hp-scroll-lock,
+html.hp-scroll-lock body {
+  overflow: hidden;
+}
+
+.hp-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-lightbox);
+  display: grid;
+  place-items: center;
+  padding: var(--space-12) var(--space-4);
+  background: var(--c-overlay);
+}
+
+.hp-lightbox__figure {
+  display: grid;
+  justify-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  max-width: 100%;
+}
+
+.hp-lightbox__figure img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: calc(100vh - var(--space-16) * 2);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-elevated);
+}
+
+.hp-lightbox__figure figcaption {
+  font-family: var(--f-display);
+  font-size: var(--fs-title-sm);
+  line-height: var(--lh-snug);
+  color: var(--c-text-on-dark);
+  text-align: center;
+}
+
+.hp-lightbox__btn {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--size-touch);
+  min-height: var(--size-touch);
+  padding: 0;
+  border: var(--border-width) solid var(--c-light-line);
+  border-radius: var(--r-circle);
+  background: transparent;
+  color: var(--c-text-on-dark);
+  cursor: pointer;
+  transition: background var(--d-base) var(--ease), border-color var(--d-base) var(--ease);
+}
+
+.hp-lightbox__btn:hover {
+  background: var(--c-ink2);
+  border-color: var(--c-gold);
+}
+
+.hp-lightbox__btn:focus-visible {
+  outline: var(--focus-width) solid var(--c-gold);
+  outline-offset: var(--focus-offset);
+}
+
+.hp-lightbox__close {
+  top: var(--space-3);
+  right: var(--space-3);
+}
+
+.hp-lightbox__nav {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.hp-lightbox__nav--prev {
+  left: var(--space-3);
+}
+
+.hp-lightbox__nav--next {
+  right: var(--space-3);
+}
+
+@media (min-width: 1024px) {
+  .hp-lightbox__close {
+    top: var(--space-6);
+    right: var(--space-6);
+  }
+
+  .hp-lightbox__nav--prev {
+    left: var(--space-6);
+  }
+
+  .hp-lightbox__nav--next {
+    right: var(--space-6);
+  }
+}
+
+/* Clickable gallery photo: the button fills the card and keeps the same frame. */
+.hp-gallery-open {
+  display: block;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+}
+
+.hp-gallery-open:focus-visible {
+  outline: var(--focus-width) solid var(--c-gold);
+  outline-offset: calc(var(--focus-offset) * -1);
+}
