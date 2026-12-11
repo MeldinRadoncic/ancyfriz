@@ -1974,3 +1974,173 @@ html.hp-scroll-lock body {
   outline: var(--focus-width) solid var(--c-gold);
   outline-offset: calc(var(--focus-offset) * -1);
 }
+
+/* ---------- Contact page ---------- */
+.hp-contact__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.hp-form-card {
+  display: grid;
+  gap: var(--space-3);
+  width: 100%;
+  max-width: var(--layout-text);
+  margin: var(--space-6) auto 0;
+  padding: var(--space-4);
+  border: var(--border-width) solid var(--c-border);
+  border-radius: var(--r-lg);
+  background: var(--c-paper);
+  box-shadow: var(--shadow-soft);
+}
+
+.hp-form {
+  display: grid;
+  gap: var(--space-3);
+}
+
+.hp-field {
+  display: grid;
+  gap: var(--space-1);
+  min-width: 0;
+  text-align: left;
+}
+
+.hp-field__label {
+  font-family: var(--f-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+  color: var(--c-text);
+}
+
+.hp-field__input {
+  width: 100%;
+  min-height: var(--size-control);
+  padding: var(--space-1) var(--space-2);
+  border: var(--border-width) solid var(--c-border);
+  border-radius: var(--r-md);
+  background: var(--c-paper);
+  color: var(--c-text);
+  font-family: var(--f-body);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  transition: border-color var(--d-base) var(--ease);
+}
+
+.hp-field__input--area {
+  min-height: calc(var(--size-control) * 2.5);
+  resize: vertical;
+}
+
+.hp-field__input:hover {
+  border-color: var(--c-muted);
+}
+
+.hp-field__input:focus-visible {
+  outline: var(--focus-width) solid var(--c-ink);
+  outline-offset: var(--focus-offset);
+}
+
+.hp-field__input[aria-invalid='true'] {
+  border-color: var(--c-danger);
+}
+
+.hp-field__error {
+  margin: 0;
+  font-family: var(--f-body);
+  font-size: var(--fs-min);
+  color: var(--c-danger);
+}
+
+.hp-form__footer {
+  display: grid;
+  gap: var(--space-2);
+  justify-items: center;
+}
+
+.hp-form__status {
+  min-height: var(--space-4);
+  text-align: center;
+}
+
+.hp-form__message {
+  margin: 0;
+  font-family: var(--f-body);
+  font-size: var(--fs-body);
+  font-weight: var(--fw-semibold);
+}
+
+.hp-form__message--success {
+  color: var(--c-emerald);
+}
+
+.hp-form__message--error {
+  color: var(--c-danger);
+}
+
+@media (min-width: 1024px) {
+  .hp-form-card {
+    padding: var(--space-6);
+  }
+
+  .hp-form__footer {
+    justify-items: start;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+  }
+
+  .hp-form__status {
+    text-align: left;
+  }
+}
+
+/* Rebuilt pages keep buttons at the 16px minimum. A legacy mobile rule in
+   hero-mobile.css sets "section button" to 0.95rem, so this wins by specificity. */
+.hp-page .btn-hp {
+  font-size: var(--fs-min) !important;
+}
+
+/* Social media icon links (from SocialMediaData in Data.js) */
+.hp-social {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.hp-social__link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--size-touch);
+  min-height: var(--size-touch);
+  border: var(--border-width) solid var(--c-border);
+  border-radius: var(--r-circle);
+  background: var(--c-paper);
+  color: var(--c-text);
+  transition: background var(--d-base) var(--ease), color var(--d-base) var(--ease), border-color var(--d-base) var(--ease);
+}
+
+.hp-social__link:hover {
+  background: var(--c-ink);
+  border-color: var(--c-ink);
+  color: var(--c-text-on-dark);
+}
+
+.hp-social__link:focus-visible {
+  outline: var(--focus-width) solid var(--c-ink);
+  outline-offset: var(--focus-offset);
+}
+
+@media (min-width: 1024px) {
+  .hp-contact__actions {
+    justify-content: flex-start;
+  }
+}

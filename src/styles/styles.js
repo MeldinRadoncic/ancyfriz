@@ -23,6 +23,7 @@ export const colors = {
   goldLine: 'rgba(212, 175, 55, 0.35)', // thin gold rule
   lightLine: 'rgba(245, 245, 245, 0.4)', // outline on dark backgrounds
   overlay: 'rgba(15, 17, 23, 0.94)', // full-screen photo zoom window
+  danger: '#A4262C', // form error text on light backgrounds (7:1 on white)
 };
 
 export const fonts = {
